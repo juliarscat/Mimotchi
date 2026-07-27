@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "minigames": [
+    {
+      "id": "pattern_echo",
+      "kind": "pattern",
+      "action_id": "play",
+      "phase_min": "imitation",
+      "phase_max": "autonomy",
+      "prompt_key": "minigame.pattern.prompt",
+      "input_key": "minigame.pattern.input",
+      "success_key": "minigame.pattern.success",
+      "failure_key": "minigame.pattern.failure",
+      "success_label_key": "minigame.pattern.label.success",
+      "failure_label_key": "minigame.pattern.label.failure",
+      "success_consequence_key": "consequence.minigame.pattern.success",
+      "failure_consequence_key": "consequence.minigame.pattern.failure",
+      "sequence_lengths": {
+        "imitation": 3,
+        "questioning": 4,
+        "autonomy": 5
+      },
+      "tokens": [
+        {
+          "id": "bowl",
+          "label_key": "minigame.pattern.token.bowl"
+        },
+        {
+          "id": "door",
+          "label_key": "minigame.pattern.token.door"
+        },
+        {
+          "id": "hand",
+          "label_key": "minigame.pattern.token.hand"
+        },
+        {
+          "id": "light",
+          "label_key": "minigame.pattern.token.light"
+        }
+      ],
+      "success_state_deltas": {
+        "stimulation": 4,
+        "curiosity": 2,
+        "autonomy": 2,
+        "trust": 1
+      },
+      "failure_state_deltas": {
+        "stimulation": 1,
+        "fear": 1,
+        "trust": -1
+      },
+      "success_rule_evidence": {
+        "care_can_include_choice": 0.35,
+        "boundaries_can_survive_love": 0.2
+      },
+      "failure_rule_evidence": {
+        "protection_overrides_consent": 0.25
+      },
+      "success_memory_tags": [
+        "game",
+        "pattern",
+        "imitation",
+        "listening",
+        "choice"
+      ],
+      "failure_memory_tags": [
+        "game",
+        "pattern",
+        "imitation",
+        "mistake",
+        "pressure"
+      ]
+    },
+    {
+      "id": "room_order",
+      "kind": "order",
+      "action_id": "play",
+      "phase_min": "questioning",
+      "phase_max": "autonomy",
+      "prompt_key": "minigame.room_order.prompt",
+      "input_key": "minigame.room_order.input",
+      "empty_input_key": "minigame.room_order.input.empty",
+      "clear_key": "minigame.room_order.clear",
+      "leave_key": "minigame.room_order.leave",
+      "left_key": "minigame.room_order.left",
+      "success_key": "minigame.room_order.success",
+      "failure_key": "minigame.room_order.failure",
+      "success_label_key": "minigame.room_order.label.success",
+      "failure_label_key": "minigame.room_order.label.failure",
+      "success_consequence_key": "consequence.minigame.room_order.success",
+      "failure_consequence_key": "consequence.minigame.room_order.failure",
+      "target_order": [
+        "bowl",
+        "blanket",
+        "archive",
+        "door"
+      ],
+      "tokens": [
+        {
+          "id": "door",
+          "label_key": "minigame.room_order.token.door"
+        },
+        {
+          "id": "archive",
+          "label_key": "minigame.room_order.token.archive"
+        },
+        {
+          "id": "bowl",
+          "label_key": "minigame.room_order.token.bowl"
+        },
+        {
+          "id": "blanket",
+          "label_key": "minigame.room_order.token.blanket"
+        }
+      ],
+      "success_state_deltas": {
+        "stimulation": 3,
+        "curiosity": 2,
+        "autonomy": 3,
+        "comfort": 1
+      },
+      "failure_state_deltas": {
+        "stimulation": 2,
+        "resentment": 1,
+        "trust": -1
+      },
+      "success_rule_evidence": {
+        "care_can_include_choice": 0.45,
+        "boundaries_can_survive_love": 0.25
+      },
+      "failure_rule_evidence": {
+        "protection_overrides_consent": 0.25,
+        "reasons_can_excuse_harm": 0.15
+      },
+      "success_memory_tags": [
+        "game",
+        "objects",
+        "order",
+        "room",
+        "choice"
+      ],
+      "failure_memory_tags": [
+        "game",
+        "objects",
+        "order",
+        "room",
+        "mistake",
+        "pressure"
+      ]
+    },
+    {
+      "id": "door_path",
+      "kind": "path",
+      "action_id": "play",
+      "phase_min": "questioning",
+      "phase_max": "autonomy",
+      "prompt_key": "minigame.door_path.prompt",
+      "input_key": "minigame.door_path.input",
+      "empty_input_key": "minigame.door_path.input.empty",
+      "clear_key": "minigame.door_path.clear",
+      "leave_key": "minigame.door_path.leave",
+      "left_key": "minigame.door_path.left",
+      "success_key": "minigame.door_path.success",
+      "failure_key": "minigame.door_path.failure",
+      "success_label_key": "minigame.door_path.label.success",
+      "failure_label_key": "minigame.door_path.label.failure",
+      "success_consequence_key": "consequence.minigame.door_path.success",
+      "failure_consequence_key": "consequence.minigame.door_path.failure",
+      "target_order": [
+        "left",
+        "up",
+        "right",
+        "up"
+      ],
+      "tokens": [
+        {
+          "id": "up",
+          "label_key": "minigame.door_path.token.up"
+        },
+        {
+          "id": "left",
+          "label_key": "minigame.door_path.token.left"
+        },
+        {
+          "id": "right",
+          "label_key": "minigame.door_path.token.right"
+        },
+        {
+          "id": "down",
+          "label_key": "minigame.door_path.token.down"
+        }
+      ],
+      "success_state_deltas": {
+        "stimulation": 3,
+        "curiosity": 3,
+        "autonomy": 3,
+        "fear": -1
+      },
+      "failure_state_deltas": {
+        "stimulation": 2,
+        "curiosity": 1,
+        "fear": 1,
+        "trust": -1
+      },
+      "success_rule_evidence": {
+        "care_can_include_choice": 0.35,
+        "boundaries_can_survive_love": 0.35
+      },
+      "failure_rule_evidence": {
+        "protection_overrides_consent": 0.2,
+        "reasons_can_excuse_harm": 0.2
+      },
+      "success_memory_tags": [
+        "game",
+        "door",
+        "path",
+        "maze",
+        "autonomy",
+        "choice"
+      ],
+      "failure_memory_tags": [
+        "game",
+        "door",
+        "path",
+        "maze",
+        "mistake",
+        "pressure"
+      ]
+    },
+    {
+      "id": "promise_threads",
+      "action_id": "play",
+      "kind": "order",
+      "phase_min": "dependency",
+      "phase_max": "autonomy",
+      "requirements": {
+        "promise_status_min": {
+          "strained": 1
+        }
+      },
+      "prompt_key": "minigame.promise_threads.prompt",
+      "input_key": "minigame.promise_threads.input",
+      "empty_input_key": "minigame.promise_threads.input.empty",
+      "clear_key": "minigame.promise_threads.clear",
+      "leave_key": "minigame.promise_threads.leave",
+      "left_key": "minigame.promise_threads.left",
+      "success_key": "minigame.promise_threads.success",
+      "failure_key": "minigame.promise_threads.failure",
+      "success_label_key": "minigame.promise_threads.label.success",
+      "failure_label_key": "minigame.promise_threads.label.failure",
+      "success_consequence_key": "consequence.minigame.promise_threads.success",
+      "failure_consequence_key": "consequence.minigame.promise_threads.failure",
+      "success_fulfills_promise_id": "return_after_rest",
+      "success_repairs_tags": [
+        "promise",
+        "return"
+      ],
+      "target_order": [
+        "notice",
+        "name",
+        "return",
+        "rest"
+      ],
+      "tokens": [
+        {
+          "id": "notice",
+          "label_key": "minigame.promise_threads.token.notice"
+        },
+        {
+          "id": "name",
+          "label_key": "minigame.promise_threads.token.name"
+        },
+        {
+          "id": "return",
+          "label_key": "minigame.promise_threads.token.return"
+        },
+        {
+          "id": "rest",
+          "label_key": "minigame.promise_threads.token.rest"
+        }
+      ],
+      "success_state_deltas": {
+        "trust": 3,
+        "repair_confidence": 3,
+        "fear": -2,
+        "openness": 1
+      },
+      "failure_state_deltas": {
+        "trust": -1,
+        "fear": 1,
+        "resentment": 1,
+        "repair_confidence": -1
+      },
+      "success_rule_evidence": {
+        "harm_can_be_repaired": 0.9,
+        "boundaries_can_survive_love": 0.35
+      },
+      "failure_rule_evidence": {
+        "reasons_can_excuse_harm": 0.35
+      },
+      "success_memory_tags": [
+        "game",
+        "promise",
+        "repair",
+        "return",
+        "thread"
+      ],
+      "failure_memory_tags": [
+        "game",
+        "promise",
+        "repair",
+        "mistake",
+        "avoidance"
+      ]
+    }
+  ]
+}

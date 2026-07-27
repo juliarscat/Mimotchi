@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "project_n1.ending.schema.json",
+  "title": "Project N1 Ending Rule",
+  "type": "object",
+  "required": [
+    "id",
+    "priority",
+    "requirements",
+    "components"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "integer"
+    },
+    "requirements": {
+      "type": "object"
+    },
+    "components": {
+      "type": "object",
+      "required": [
+        "opening_key",
+        "action_key",
+        "fate_key",
+        "closing_key"
+      ],
+      "properties": {
+        "opening_key": {
+          "type": "string"
+        },
+        "action_key": {
+          "type": "string"
+        },
+        "fate_key": {
+          "type": "string"
+        },
+        "closing_key": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

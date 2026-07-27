@@ -1,0 +1,37 @@
+name: Validació
+
+# Mimotchi no té proves d'interfície automatitzades: caldria Godot i una
+# pantalla. El que sí que es pot verificar sense obrir l'editor és el que més mal
+# fa si es trenca: que el contingut sigui coherent i que el joc continuï sent
+# jugable.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  contingut:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dades i referències
+        run: python tools/validate_data.py
+
+      - name: Catàlegs d'idioma sincronitzats
+        run: python tools/sync_lang_from_pot.py --check
+
+      - name: Finals, regles i inversions assolibles
+        run: python tools/simulate_endings.py --check
+
+      - name: Capçaleres de llicència a tot el codi
+        run: python tools/add_license_headers.py --check .
+
+      - name: Proves
+        run: python -m unittest discover tests

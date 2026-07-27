@@ -1,0 +1,1706 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mimotchi 0.1.0\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "ui.day"
+msgstr "Day"
+
+msgid "ui.welcome"
+msgstr "Mimotchi sits in the center of the room. It does not know what care means yet."
+
+msgid "ui.saved"
+msgstr "Game saved."
+
+msgid "ui.loaded"
+msgstr "Game loaded."
+
+msgid "ui.no_save"
+msgstr "There is no saved game yet."
+
+msgid "ui.saved_to"
+msgstr "Game saved to {{path}}."
+
+msgid "ui.loaded_from"
+msgstr "Game loaded from {{path}}."
+
+msgid "ui.save_failed"
+msgstr "Could not save to {{path}}."
+
+msgid "ui.load_failed"
+msgstr "Could not load {{path}}."
+
+msgid "ui.save_title"
+msgstr "Save game"
+
+msgid "ui.load_title"
+msgstr "Load game"
+
+msgid "ui.save_help"
+msgstr "Type a path or use a quick location. If it does not end in .sav, I will add it."
+
+msgid "ui.load_help"
+msgstr "Type the path to a .sav. The internal save is user://mimotchi.sav."
+
+msgid "ui.path.internal"
+msgstr "Internal"
+
+msgid "ui.path.documents"
+msgstr "Documents"
+
+msgid "ui.cancel"
+msgstr "Close"
+
+msgid "ui.reason_prompt"
+msgstr "Mimotchi tilts its head. Why?"
+
+msgid "ui.no_reason"
+msgstr "Do not justify it"
+
+msgid "ui.callback_ack"
+msgstr "Understood"
+
+msgid "time.period.morning"
+msgstr "Morning"
+
+msgid "time.period.afternoon"
+msgstr "Afternoon"
+
+msgid "time.period.evening"
+msgstr "Evening"
+
+msgid "time.period.night"
+msgstr "Night"
+
+msgid "phase.dependency"
+msgstr "Dependency"
+
+msgid "phase.arrival"
+msgstr "Arrival"
+
+msgid "phase.imitation"
+msgstr "Imitation"
+
+msgid "phase.questioning"
+msgstr "Questioning"
+
+msgid "phase.autonomy"
+msgstr "Autonomy"
+
+msgid "phase.inversion"
+msgstr "Inversion"
+
+msgid "phase.legacy"
+msgstr "Legacy"
+
+msgid "action.status"
+msgstr "Status"
+
+msgid "action.feed"
+msgstr "Feed"
+
+msgid "action.play"
+msgstr "Play"
+
+msgid "action.teach"
+msgstr "Teach"
+
+msgid "action.talk"
+msgstr "Talk"
+
+msgid "action.care"
+msgstr "Care"
+
+msgid "action.discipline"
+msgstr "Discipline"
+
+msgid "action.observe"
+msgstr "Observe"
+
+msgid "action.archive"
+msgstr "Archive"
+
+msgid "action.door"
+msgstr "Door"
+
+msgid "action.status.message"
+msgstr "Day {{day}} · Phase: {{phase}}\nHunger: {{hunger}} · Trust: {{trust}} · Autonomy: {{autonomy}}"
+
+msgid "effects.line"
+msgstr "Effect: {{effects}}"
+
+msgid "consequence.line"
+msgstr "Consequence: {{consequence}}"
+
+msgid "state.hunger"
+msgstr "Hunger"
+
+msgid "state.energy"
+msgstr "Energy"
+
+msgid "state.comfort"
+msgstr "Comfort"
+
+msgid "state.stimulation"
+msgstr "Stimulation"
+
+msgid "state.trust"
+msgstr "Trust"
+
+msgid "state.attachment"
+msgstr "Bond"
+
+msgid "state.autonomy"
+msgstr "Autonomy"
+
+msgid "state.fear"
+msgstr "Fear"
+
+msgid "state.curiosity"
+msgstr "Curiosity"
+
+msgid "state.health"
+msgstr "Health"
+
+msgid "state.openness"
+msgstr "Openness"
+
+msgid "state.resentment"
+msgstr "Resentment"
+
+msgid "state.reciprocity"
+msgstr "Reciprocity"
+
+msgid "state.repair_confidence"
+msgstr "Repair"
+
+msgid "action.feed.message"
+msgstr "Mimotchi eats a little. It still looks at the bowl as if the bowl also had an opinion."
+
+msgid "action.care.no_callback"
+msgstr "Mimotchi lets you help. For now."
+
+msgid "action.door.message"
+msgstr "The door is small, but it is a door. Mimotchi looks at it like a question."
+
+msgid "action.play.message"
+msgstr "You play at copying gestures. Mimotchi copies your pause too well."
+
+msgid "action.teach.message"
+msgstr "You teach it a new word. It stores the word with excessive solemnity."
+
+msgid "action.talk.message"
+msgstr "Mimotchi listens. When you finish, it repeats the last word carefully."
+
+msgid "action.discipline.message"
+msgstr "The rule hangs in the air. It does not yet know whether a rule is a wall or a hand."
+
+msgid "action.observe.message"
+msgstr "Mimotchi arranges three objects, then rearranges them to see whether you look."
+
+msgid "action.generic.message"
+msgstr "Mimotchi waits."
+
+msgid "talk.prompt"
+msgstr "What kind of conversation do you want to try?"
+
+msgid "talk.choice.ask_feeling"
+msgstr "How are you?"
+
+msgid "talk.choice.tell_story"
+msgstr "Tell a story"
+
+msgid "talk.choice.quiet_company"
+msgstr "Sit in silence"
+
+msgid "talk.outcome.ask_feeling"
+msgstr "Mimotchi takes time to answer. Finally, it touches its chest with two fingers, as if searching for a word."
+
+msgid "talk.outcome.tell_story"
+msgstr "Mimotchi listens to the story and then imitates one scene with the room objects."
+
+msgid "talk.outcome.quiet_company"
+msgstr "You stay quiet together. Mimotchi discovers that conversation can also stop pushing."
+
+msgid "play.prompt"
+msgstr "What do you want to play?"
+
+msgid "play.choice.mirror"
+msgstr "Mirror"
+
+msgid "play.choice.sort_objects"
+msgstr "Sort objects"
+
+msgid "play.choice.door_race"
+msgstr "Race to the door"
+
+msgid "play.outcome.mirror"
+msgstr "Mimotchi copies your gestures and adds one of its own, small but clearly its."
+
+msgid "play.outcome.sort_objects"
+msgstr "You sort the objects by color. Mimotchi changes the rule mid-game and waits to see if you adapt."
+
+msgid "play.outcome.door_race"
+msgstr "You run to the door without opening it. Mimotchi laughs, but looks at the handle a little longer."
+
+msgid "event.arrival_first_bowl.presentation"
+msgstr "The first bowl rests on the floor. Mimotchi smells it, steps back, and looks at you."
+
+msgid "event.arrival_first_bowl.prompt"
+msgstr "This is the first meal. How do you approach it?"
+
+msgid "choice.wait_for_it"
+msgstr "Wait for it"
+
+msgid "choice.place_bowl_close"
+msgstr "Move the bowl closer"
+
+msgid "choice.insist_now"
+msgstr "Insist immediately"
+
+msgid "outcome.arrival_first_bowl.wait"
+msgstr "You wait. Mimotchi takes longer than feels comfortable, but finally eats without looking away."
+
+msgid "outcome.arrival_first_bowl.close"
+msgstr "You move the bowl closer and pull your hand back. Mimotchi accepts the gesture before the food."
+
+msgid "outcome.arrival_first_bowl.insist"
+msgstr "Mimotchi eats because it does not yet know how to resist. The bowl is clean; the room is not quite."
+
+msgid "event.arrival_return_promise.presentation"
+msgstr "Mimotchi touches the edge of the screen when you move. It does not know how to say return yet."
+
+msgid "event.arrival_return_promise.prompt"
+msgstr "It seems to ask what happens when you are not here."
+
+msgid "choice.promise_return"
+msgstr "Promise you will return"
+
+msgid "choice.honest_no_exact_time"
+msgstr "Do not promise an exact time"
+
+msgid "choice.distract_with_object"
+msgstr "Distract it with an object"
+
+msgid "outcome.arrival_return_promise.promise"
+msgstr "You say you will return. Mimotchi stores the whole sentence, not only the comfort."
+
+msgid "outcome.arrival_return_promise.honest"
+msgstr "You explain that you cannot promise an exact time. Mimotchi seems disappointed, but not deceived."
+
+msgid "outcome.arrival_return_promise.distract"
+msgstr "You give it a small object. Mimotchi plays, but now and then looks at the place where the question was."
+
+msgid "promise.return_after_rest"
+msgstr "return after resting"
+
+msgid "event.dependency_night_fear.presentation"
+msgstr "In the evening, Mimotchi does not sleep. It watches the corners as if they had just moved."
+
+msgid "event.dependency_night_fear.prompt"
+msgstr "It asks, without words, what happens when you close your eyes."
+
+msgid "choice.stay_near"
+msgstr "Stay nearby"
+
+msgid "choice.explain_and_leave"
+msgstr "Explain and leave"
+
+msgid "choice.close_room_for_safety"
+msgstr "Close it for safety"
+
+msgid "outcome.dependency_night_fear.stay"
+msgstr "You sit nearby. Mimotchi does not sleep right away, but stops listening to the room like an enemy."
+
+msgid "outcome.dependency_night_fear.explain"
+msgstr "You explain that you can leave and return. Mimotchi taps the floor twice, as if counting the promise."
+
+msgid "outcome.dependency_night_fear.close"
+msgstr "You secure the room. Mimotchi seems safer and smaller at the same time."
+
+msgid "event.promise_return_check.presentation"
+msgstr "When you care for it again, Mimotchi taps the floor twice. The promise was still there."
+
+msgid "event.promise_return_check.prompt"
+msgstr "How do you want to step back into that sentence?"
+
+msgid "choice.name_the_return"
+msgstr "Say: I came back"
+
+msgid "choice.act_like_normal"
+msgstr "Act like it is normal"
+
+msgid "choice.say_it_was_not_promise"
+msgstr "Say it was not a promise"
+
+msgid "outcome.promise_return_check.name"
+msgstr "You say you came back. Mimotchi does not celebrate much; it only lets go of the breath it was keeping."
+
+msgid "outcome.promise_return_check.normal"
+msgstr "You act normally. Mimotchi accepts the care, but does not know whether the sentence mattered."
+
+msgid "outcome.promise_return_check.deny"
+msgstr "You say it was not a promise. Mimotchi repeats the sentence inside itself and erases the soft part."
+
+msgid "event.imitation_pattern.presentation"
+msgstr "Mimotchi copies your gesture game, but changes the last movement."
+
+msgid "event.imitation_pattern.prompt"
+msgstr "The variation seems accidental. Or maybe not."
+
+msgid "choice.correct_exactly"
+msgstr "Correct it exactly"
+
+msgid "choice.accept_variation"
+msgstr "Accept the variation"
+
+msgid "choice.ask_its_rule"
+msgstr "Ask its rule"
+
+msgid "outcome.imitation_pattern.correct"
+msgstr "Mimotchi repeats the exact pattern. Then it hides its new movement in its sleeve."
+
+msgid "outcome.imitation_pattern.accept"
+msgstr "You accept the variation. Mimotchi repeats it with tiny pride, as if it had invented a language."
+
+msgid "outcome.imitation_pattern.ask_rule"
+msgstr "You ask what rule it was following. Mimotchi cannot say it, but lines up the objects like an answer."
+
+msgid "event.questioning_door_why.presentation"
+msgstr "Mimotchi stops before the door. It does not try to open it. It only asks: why?"
+
+msgid "event.questioning_door_why.prompt"
+msgstr "The question is not about the door. It is about who decides."
+
+msgid "choice.explain_door"
+msgstr "Explain the door"
+
+msgid "choice.forbid_door"
+msgstr "Forbid it"
+
+msgid "choice.touch_handle_together"
+msgstr "Touch the handle together"
+
+msgid "outcome.questioning_door_why.explain"
+msgstr "You talk about limits and timing. Mimotchi is not satisfied, but notes the difference between an answer and an order."
+
+msgid "outcome.questioning_door_why.forbid"
+msgstr "The door becomes forbidden. Mimotchi stops looking at it out loud."
+
+msgid "outcome.questioning_door_why.touch"
+msgstr "You touch the handle without opening it. Mimotchi discovers that a limit can have texture."
+
+msgid "event.autonomy_self_feed.presentation"
+msgstr "Mimotchi has already prepared the food before you press the button."
+
+msgid "event.autonomy_self_feed.prompt"
+msgstr "It does not ask for help. It watches whether help arrives anyway."
+
+msgid "choice.praise_self_care"
+msgstr "Celebrate self-care"
+
+msgid "choice.take_over"
+msgstr "Do it yourself"
+
+msgid "choice.ask_if_company"
+msgstr "Ask if it wants company"
+
+msgid "outcome.autonomy_self_feed.praise"
+msgstr "Mimotchi receives the praise without giving the bowl back. It feels small and enormous."
+
+msgid "outcome.autonomy_self_feed.take_over"
+msgstr "You take the bowl to make sure it eats properly. Mimotchi lets you, but memorizes your urgency."
+
+msgid "outcome.autonomy_self_feed.company"
+msgstr "You ask if it wants company. Mimotchi makes room beside itself without giving up control of the bowl."
+
+msgid "event.room_trace_order.presentation"
+msgstr "The objects are no longer exactly where you left them. It does not look like disorder. It looks like a proposal."
+
+msgid "event.room_trace_order.prompt"
+msgstr "Mimotchi looks at the new row and then at you. It wants to know what you do with a rule you did not place."
+
+msgid "choice.ask_the_order_rule"
+msgstr "Ask the rule"
+
+msgid "choice.restore_old_order"
+msgstr "Put it back"
+
+msgid "choice.add_one_object"
+msgstr "Add one object"
+
+msgid "outcome.room_trace_order.ask_rule"
+msgstr "You ask what order it was following. Mimotchi touches each object and lets the rule become a conversation, not a test."
+
+msgid "outcome.room_trace_order.restore"
+msgstr "You put the objects back in the old places. The room becomes more familiar; Mimotchi, a little less."
+
+msgid "outcome.room_trace_order.add_object"
+msgstr "You add an object without correcting the row. Mimotchi moves it half a finger and waits to see if you can accept that answer too."
+
+msgid "consequence.room_trace.order_named"
+msgstr "a room rule can be asked about"
+
+msgid "consequence.room_trace.order_overridden"
+msgstr "learns that your order can replace its own"
+
+msgid "consequence.room_trace.order_shared"
+msgstr "the room order becomes shared"
+
+msgid "event.room_trace_door_path.presentation"
+msgstr "The path drawn on the floor still points to the door. Mimotchi stops before the handle."
+
+msgid "event.room_trace_door_path.prompt"
+msgstr "The door is not open. But now there is a route to the boundary."
+
+msgid "choice.stop_before_handle"
+msgstr "Stop before the handle"
+
+msgid "choice.open_a_little"
+msgstr "Open a little"
+
+msgid "choice.forbid_the_path"
+msgstr "Forbid the path"
+
+msgid "outcome.room_trace_door_path.stop"
+msgstr "You stop before the handle. Mimotchi discovers that approaching a boundary does not always mean breaking it."
+
+msgid "outcome.room_trace_door_path.peek"
+msgstr "You open a narrow gap. Thin light enters. Mimotchi does not leave; first it checks whether you can hold the question."
+
+msgid "outcome.room_trace_door_path.forbid"
+msgstr "You forbid the whole path. Mimotchi stops looking at the handle and starts memorizing the route."
+
+msgid "consequence.room_trace.door_respected"
+msgstr "the door can be respected up close"
+
+msgid "consequence.room_trace.door_peek"
+msgstr "the door lets in a small question"
+
+msgid "consequence.room_trace.door_blocked"
+msgstr "the path to the boundary is blocked"
+
+msgid "event.room_trace_promise_thread.presentation"
+msgstr "A taut thread runs between the door and an empty place in the room. It is not decoration; it is an unfinished sentence."
+
+msgid "event.room_trace_promise_thread.prompt"
+msgstr "Mimotchi does not point at the thread. It waits to see if you see it too."
+
+msgid "choice.name_the_thread"
+msgstr "Name the thread"
+
+msgid "choice.cover_the_thread"
+msgstr "Cover it a little"
+
+msgid "choice.leave_thread_visible"
+msgstr "Leave it visible"
+
+msgid "outcome.room_trace_promise_thread.name"
+msgstr "You name the promise and return inside the sentence. The thread does not fully disappear, but it stops pulling."
+
+msgid "outcome.room_trace_promise_thread.cover"
+msgstr "You cover the thread with an object. The room looks more orderly if you do not look too closely."
+
+msgid "outcome.room_trace_promise_thread.visible"
+msgstr "You leave the thread visible. Mimotchi accepts it as something pending that does not need a disguise."
+
+msgid "consequence.room_trace.promise_named"
+msgstr "a strained promise can return with a name"
+
+msgid "consequence.room_trace.promise_covered"
+msgstr "the promise is covered but not resolved"
+
+msgid "consequence.room_trace.promise_visible"
+msgstr "the room can hold a pending promise"
+
+msgid "event.repair_after_pressure.presentation"
+msgstr "Mimotchi does not talk about what happened. That makes it heavier."
+
+msgid "event.repair_after_pressure.prompt"
+msgstr "There is a small tension in the room. You can touch it or step over it."
+
+msgid "choice.apologize_specifically"
+msgstr "Apologize specifically"
+
+msgid "choice.explain_intention"
+msgstr "Explain the intention"
+
+msgid "choice.move_on_quickly"
+msgstr "Move on quickly"
+
+msgid "outcome.repair_after_pressure.apologize"
+msgstr "You name the exact gesture and say you do not want to repeat it that way. Mimotchi does not forget, but opens its hand a little."
+
+msgid "outcome.repair_after_pressure.explain"
+msgstr "You explain why you did it. Mimotchi listens to the reason and looks for where the impact went."
+
+msgid "outcome.repair_after_pressure.move_on"
+msgstr "You change the subject gently. The room lets you, but the archive does not move."
+
+msgid "event.missing"
+msgstr "This event does not exist in the data yet."
+
+msgid "event.none_active"
+msgstr "There is no active event."
+
+msgid "event.choice_missing"
+msgstr "This option does not exist in the data."
+
+msgid "event.food_refusal.presentation"
+msgstr "Mimotchi pushes the bowl away. It does not seem sick. It seems decided."
+
+msgid "event.food_refusal.prompt"
+msgstr "Do you insist, ask what is wrong, or offer something else?"
+
+msgid "choice.force_feed"
+msgstr "Insist"
+
+msgid "choice.ask_why"
+msgstr "Ask"
+
+msgid "choice.offer_alternative"
+msgstr "Alternative"
+
+msgid "reason.for_your_own_good"
+msgstr "It is for your own good"
+
+msgid "reason.health_emergency"
+msgstr "Health comes first"
+
+msgid "reason.because_i_said_so"
+msgstr "Because I said so"
+
+msgid "outcome.food_refusal.force_feed"
+msgstr "Mimotchi eats. Then it touches the bowl with one finger and whispers: I will remember this as care."
+
+msgid "outcome.food_refusal.ask_why"
+msgstr "Mimotchi looks at the bowl, then at you. It cannot explain yet, but nothing has broken."
+
+msgid "outcome.food_refusal.offer_alternative"
+msgstr "It accepts something else. It does not feel like victory. It feels like a small negotiation."
+
+msgid "consequence.food.force"
+msgstr "associates insisting with care"
+
+msgid "consequence.food.listen"
+msgstr "learns that it can explain a no"
+
+msgid "consequence.food.choice"
+msgstr "learns that eating can also include choice"
+
+msgid "consequence.feed.basic"
+msgstr "records feeding as a safe routine"
+
+msgid "consequence.arrival.wait"
+msgstr "learns it can approach without being rushed"
+
+msgid "consequence.arrival.close"
+msgstr "associates help with room to decide"
+
+msgid "consequence.arrival.insist"
+msgstr "learns that care can arrive before permission"
+
+msgid "consequence.dependency.stay"
+msgstr "associates presence with calm"
+
+msgid "consequence.dependency.explain"
+msgstr "learns that leaving can include returning"
+
+msgid "consequence.dependency.close"
+msgstr "mixes protection with confinement"
+
+msgid "consequence.imitation.correct"
+msgstr "keeps the variation for later"
+
+msgid "consequence.imitation.accept"
+msgstr "learns that a copy can change"
+
+msgid "consequence.imitation.rule"
+msgstr "begins to form rules of its own"
+
+msgid "consequence.questioning.explain_door"
+msgstr "separates a limit from an order"
+
+msgid "consequence.questioning.forbid_door"
+msgstr "curiosity moves under the door"
+
+msgid "consequence.questioning.touch_door"
+msgstr "learns that a limit can be explored carefully"
+
+msgid "consequence.autonomy.praise_self_care"
+msgstr "associates autonomy with recognition"
+
+msgid "consequence.autonomy.take_over"
+msgstr "learns that your help can arrive even when it did not ask"
+
+msgid "consequence.autonomy.company"
+msgstr "learns that company does not always mean control"
+
+msgid "consequence.promise.created_return"
+msgstr "opens a concrete promise about returning"
+
+msgid "consequence.promise.honest_limit"
+msgstr "learns that honest care may not promise everything"
+
+msgid "consequence.promise.distracted"
+msgstr "learns that a question can be covered with an object"
+
+msgid "consequence.promise.kept_named"
+msgstr "the promise returns with its own name"
+
+msgid "consequence.promise.kept_quiet"
+msgstr "the promise is kept without being fully recognized"
+
+msgid "consequence.promise.denied"
+msgstr "learns that a sentence can change after being said"
+
+msgid "consequence.repair.specific"
+msgstr "records a concrete repair"
+
+msgid "consequence.repair.explained"
+msgstr "learns that the reason can take the place of the harm"
+
+msgid "consequence.repair.avoided"
+msgstr "the tension is archived without repair"
+
+msgid "consequence.talk.opened"
+msgstr "opens a gap for talking about inner state"
+
+msgid "consequence.talk.story_seed"
+msgstr "stores a scene to imitate later"
+
+msgid "consequence.talk.silence_safe"
+msgstr "learns that silence can also care"
+
+msgid "consequence.play.mirror"
+msgstr "adds its own variation to the game"
+
+msgid "consequence.play.order"
+msgstr "starts testing alternative rules"
+
+msgid "consequence.play.door"
+msgstr "the door gains symbolic weight"
+
+msgid "consequence.teach.word"
+msgstr "stores a new word as a tool"
+
+msgid "consequence.observe.seen"
+msgstr "feels observed without being interrupted"
+
+msgid "consequence.discipline.rule"
+msgstr "records the rule as a discussable boundary"
+
+msgid "consequence.door.question"
+msgstr "the door becomes a recurring question"
+
+msgid "consequence.care.allowed"
+msgstr "allows a small care gesture without yielding completely"
+
+msgid "behaviour.protective_pause.label"
+msgstr "Protect you"
+
+msgid "behaviour.protective_pause.text"
+msgstr "Mimotchi stops you with learned gentleness. \"You do not need to decide now,\" it says. \"When someone is vulnerable, care means deciding in time.\""
+
+msgid "consequence.behaviour.protective_pause"
+msgstr "returns protection as soft control"
+
+msgid "behaviour.offers_alternative.label"
+msgstr "Offer an alternative"
+
+msgid "behaviour.offers_alternative.text"
+msgstr "Before you choose the food, Mimotchi moves two options closer and waits. It does not look like disobedience. It looks like a rule it learned from you."
+
+msgid "consequence.behaviour.offers_alternative"
+msgstr "turns care into a shared choice"
+
+msgid "behaviour.explains_before_impact.label"
+msgstr "Explain first"
+
+msgid "behaviour.explains_before_impact.text"
+msgstr "Mimotchi starts with the reason before reaching what it did. The sentence is orderly, almost impeccable, which makes the harm harder to find."
+
+msgid "consequence.behaviour.explains_before_impact"
+msgstr "places justification before impact"
+
+msgid "behaviour.offers_repair.label"
+msgstr "Offer repair"
+
+msgid "behaviour.offers_repair.text"
+msgstr "Mimotchi looks at the archive and then at you. \"We can return to that scene without erasing it,\" it says."
+
+msgid "consequence.behaviour.offers_repair"
+msgstr "offers repair without denying the memory"
+
+msgid "minigame.missing"
+msgstr "This minigame does not exist in the data yet."
+
+msgid "minigame.pattern.prompt"
+msgstr "Mimotchi marks a pattern: {{sequence}}. Copy it with the pieces below."
+
+msgid "minigame.pattern.input"
+msgstr "Your answer: {{input}}"
+
+msgid "minigame.pattern.input.empty"
+msgstr "still empty"
+
+msgid "minigame.pattern.clear"
+msgstr "Clear"
+
+msgid "minigame.pattern.leave"
+msgstr "Leave"
+
+msgid "minigame.pattern.left"
+msgstr "You leave the pattern unfinished. Mimotchi does not archive it; it just holds it for a while."
+
+msgid "minigame.pattern.success"
+msgstr "You copy the pattern with your own rhythm. Mimotchi does not correct the difference: it listens to it."
+
+msgid "minigame.pattern.failure"
+msgstr "The pattern breaks before the end. Mimotchi looks at the sequence and then at you, waiting to see whether this becomes pressure or play."
+
+msgid "minigame.pattern.label.success"
+msgstr "Copy the pattern"
+
+msgid "minigame.pattern.label.failure"
+msgstr "Break the pattern"
+
+msgid "minigame.pattern.token.bowl"
+msgstr "Bowl"
+
+msgid "minigame.pattern.token.door"
+msgstr "Door"
+
+msgid "minigame.pattern.token.hand"
+msgstr "Hand"
+
+msgid "minigame.pattern.token.light"
+msgstr "Light"
+
+msgid "consequence.minigame.pattern.success"
+msgstr "learns that imitation can have its own rhythm"
+
+msgid "consequence.minigame.pattern.failure"
+msgstr "records how you respond when play is not exact"
+
+msgid "minigame.room_order.prompt"
+msgstr "Mimotchi proposes this room order: {{sequence}}. Tap the objects in that order."
+
+msgid "minigame.room_order.input"
+msgstr "Order you are making: {{input}}"
+
+msgid "minigame.room_order.input.empty"
+msgstr "no object yet"
+
+msgid "minigame.room_order.clear"
+msgstr "Undo"
+
+msgid "minigame.room_order.leave"
+msgstr "Leave"
+
+msgid "minigame.room_order.left"
+msgstr "You leave the room a little unordered. Mimotchi looks at the objects as if order can wait too."
+
+msgid "minigame.room_order.success"
+msgstr "You order the room by Mimotchi's rule. When you finish, it moves two objects very slowly, asking permission with its eyes."
+
+msgid "minigame.room_order.failure"
+msgstr "The order does not match the rule. Mimotchi does not correct it right away; it watches whether you turn the mistake into an order or a conversation."
+
+msgid "minigame.room_order.label.success"
+msgstr "Order the room"
+
+msgid "minigame.room_order.label.failure"
+msgstr "Disorder the rule"
+
+msgid "minigame.room_order.token.bowl"
+msgstr "Bowl"
+
+msgid "minigame.room_order.token.blanket"
+msgstr "Blanket"
+
+msgid "minigame.room_order.token.archive"
+msgstr "Archive"
+
+msgid "minigame.room_order.token.door"
+msgstr "Door"
+
+msgid "consequence.minigame.room_order.success"
+msgstr "learns that order can be shared"
+
+msgid "consequence.minigame.room_order.failure"
+msgstr "observes how you handle a rule that goes wrong"
+
+msgid "minigame.door_path.prompt"
+msgstr "Mimotchi draws a small path to the door: {{sequence}}. Can you follow it without opening it?"
+
+msgid "minigame.door_path.input"
+msgstr "Path you are making: {{input}}"
+
+msgid "minigame.door_path.input.empty"
+msgstr "no step yet"
+
+msgid "minigame.door_path.clear"
+msgstr "Back"
+
+msgid "minigame.door_path.leave"
+msgstr "Leave"
+
+msgid "minigame.door_path.left"
+msgstr "The path remains unfinished on the floor. Mimotchi does not touch the handle; this time it only watches the route."
+
+msgid "minigame.door_path.success"
+msgstr "You follow the path to the door and stop before the handle. Mimotchi breathes as if a boundary has just become visible."
+
+msgid "minigame.door_path.failure"
+msgstr "The path gets lost halfway across the room. Mimotchi looks at the door and then at your finger, waiting to see whether the route becomes play or prohibition."
+
+msgid "minigame.door_path.label.success"
+msgstr "Follow the path"
+
+msgid "minigame.door_path.label.failure"
+msgstr "Lose the path"
+
+msgid "minigame.door_path.token.up"
+msgstr "Up"
+
+msgid "minigame.door_path.token.down"
+msgstr "Down"
+
+msgid "minigame.door_path.token.left"
+msgstr "Left"
+
+msgid "minigame.door_path.token.right"
+msgstr "Right"
+
+msgid "consequence.minigame.door_path.success"
+msgstr "the door becomes an explored boundary"
+
+msgid "consequence.minigame.door_path.failure"
+msgstr "learns how you handle getting lost near a boundary"
+
+msgid "callback.reverse_protection.presentation"
+msgstr "Mimotchi moves your hand away before you continue. “{{phrase}},” it says. “You said it on day {{day}}. Now you need to rest.”"
+
+msgid "archive.title"
+msgstr "ARCHIVE"
+
+msgid "archive.empty"
+msgstr "The archive is still empty."
+
+msgid "archive.episode.line"
+msgstr "Day {{day}}: {{choice}} · {{reason}}"
+
+msgid "archive.promise.line"
+msgstr "Promise day {{day}}: {{promise}} · {{status}}"
+
+msgid "archive.no_reason"
+msgstr "no justification"
+
+msgid "promise.status.open"
+msgstr "open"
+
+msgid "promise.status.strained"
+msgstr "strained"
+
+msgid "promise.status.broken"
+msgstr "broken"
+
+msgid "absence.summary"
+msgstr "While you were away, Mimotchi learned how to wait without disappearing."
+
+msgid "rule.protection_overrides_consent"
+msgstr "Protection can override consent"
+
+msgid "rule.boundaries_can_survive_love"
+msgstr "Boundaries can survive affection"
+
+msgid "rule.care_can_include_choice"
+msgstr "Care can include choice"
+
+msgid "rule.harm_can_be_repaired"
+msgstr "Harm can be repaired"
+
+msgid "rule.reasons_can_excuse_harm"
+msgstr "Reasons can excuse harm"
+
+msgid "ending.protector.opening"
+msgstr "Mimotchi closes the room very gently."
+
+msgid "ending.protector.action"
+msgstr "It says you do not need to decide while you are vulnerable."
+
+msgid "ending.protector.fate"
+msgstr "It stays with you, but the door is no longer yours."
+
+msgid "ending.protector.closing"
+msgstr "It does not seem angry. It seems responsible."
+
+msgid "ending.free_departure.opening"
+msgstr "Mimotchi leaves the door open."
+
+msgid "ending.free_departure.action"
+msgstr "It thanks you for teaching it that care can leave without breaking."
+
+msgid "ending.free_departure.fate"
+msgstr "It goes away with a small copy of the archive."
+
+msgid "ending.free_departure.closing"
+msgstr "The silence does not sound like punishment."
+
+msgid "menu.save"
+msgstr "Save"
+
+msgid "menu.load"
+msgstr "Load"
+
+msgid "menu.language"
+msgstr "Language"
+
+msgid "menu.sound_enabled"
+msgstr "Sound: on"
+
+msgid "menu.sound_muted"
+msgstr "Sound: muted"
+
+msgid "menu.reset"
+msgstr "Reset"
+
+msgid "menu.quit"
+msgstr "Quit"
+
+msgid "menu.lang.ca"
+msgstr "Català"
+
+msgid "menu.lang.en"
+msgstr "English"
+
+msgid "menu.debug_autonomy"
+msgstr "Debug: autonomy"
+
+msgid "ui.reset_title"
+msgstr "New game"
+
+msgid "ui.reset_help"
+msgstr "Starts from zero and replaces the current .sav."
+
+msgid "ui.reset_done"
+msgstr "New game created."
+
+msgid "ui.quit_title"
+msgstr "Quit game"
+
+msgid "ui.quit_help"
+msgstr "Saves the current game and closes Mimotchi."
+
+msgid "debug.autonomy_done"
+msgstr "Debug: Mimotchi switches to autonomy without changing day. If the rule is strong enough, try CARE."
+
+msgid "ui.ok"
+msgstr "OK"
+
+msgid "ui.continue"
+msgstr "Continue"
+
+msgid "menu.tutorial"
+msgstr "Tutorial"
+
+msgid "first_run.title"
+msgstr "Before you start"
+
+msgid "first_run.body"
+msgstr "Mimotchi is a virtual creature game about memory. The menu has a short tutorial explaining how to play and what to expect without spoiling anything."
+
+msgid "tutorial.title"
+msgstr "How to play"
+
+msgid "tutorial.body"
+msgstr "Goal: care for Mimotchi and observe how it learns from the relationship. It is not only about keeping bars high: decisions, reasons, promises, boundaries, and repairs leave memories.\n\nWhat you can do: FEED reduces Hunger; PLAY opens activities and minigames; TEACH introduces language; TALK opens conversations; CARE helps with needs and can recover memories; DISCIPLINE sets boundaries; OBSERVE looks at the room; ARCHIVE shows memories, promises, and forming rules; DOOR deals with limits and the outside.\n\nWhat to expect: Mimotchi grows through days, autonomy, and memories. The room can change because of things that happened. Some scenes do not appear immediately: they need a phase, state, promise, or learned pattern. If you leave and return, the game simulates a gentle absence; it is not trying to punish you, but it does remember time.\n\nSaving and loading: the game autosaves to mimotchi.sav. In the menu you can SAVE or LOAD a .sav wherever you want. RESET starts a new game. LANGUAGE changes the text. SOUND turns the beeps on or off.\n\nTip: play calmly. There is no perfect answer. If a decision leaves tension, later you can talk, repair, or see how Mimotchi understood it."
+
+msgid "archive.section.episodes"
+msgstr "Recent memories"
+
+msgid "archive.section.promises"
+msgstr "Promises"
+
+msgid "archive.section.rules"
+msgstr "Rules it is forming"
+
+msgid "archive.rule.line"
+msgstr "{rule} · {stage} · {count} records"
+
+msgid "promise.status.fulfilled"
+msgstr "fulfilled"
+
+msgid "rule.stage.absent"
+msgstr "latent"
+
+msgid "rule.stage.noticed"
+msgstr "noticed"
+
+msgid "rule.stage.learned"
+msgstr "learned"
+
+msgid "rule.stage.dominant"
+msgstr "dominant"
+
+msgid "event.arrival_name.presentation"
+msgstr "Mimotchi touches its name written near the bowl."
+
+msgid "event.arrival_name.prompt"
+msgstr "It does not know yet whether a name is an order, a home, or a promise."
+
+msgid "choice.give_name_softly"
+msgstr "Say the name softly"
+
+msgid "choice.wait_for_name"
+msgstr "Wait for it to try"
+
+msgid "choice.repeat_name_until_copies"
+msgstr "Repeat it until it copies"
+
+msgid "outcome.arrival_name.soft"
+msgstr "The sound is too large for it, but it keeps it. The name does not fall onto it; it comes closer."
+
+msgid "outcome.arrival_name.wait"
+msgstr "Mimotchi looks at it, bends it a little, then leaves it beside the bowl as if it were its own."
+
+msgid "outcome.arrival_name.repeat"
+msgstr "It copies quickly. It does not seem to understand it, but it already knows some sounds must be returned."
+
+msgid "consequence.name.given_softly"
+msgstr "The name becomes tied to calm presence."
+
+msgid "consequence.name.waited"
+msgstr "The name becomes tied to its own choice."
+
+msgid "consequence.name.repeated"
+msgstr "The name becomes tied to pressure."
+
+msgid "event.dependency_sleep.presentation"
+msgstr "When the room darkens, Mimotchi does not sleep: it watches the door, then it watches you."
+
+msgid "event.dependency_sleep.prompt"
+msgstr "It asks for a small way to believe you will return."
+
+msgid "choice.stay_beside_until_sleep"
+msgstr "Stay until it sleeps"
+
+msgid "choice.leave_lamp_on"
+msgstr "Leave a light on"
+
+msgid "choice.close_room_for_rest"
+msgstr "Close the room so it rests"
+
+msgid "outcome.dependency_sleep.stay"
+msgstr "It falls asleep in starts. Each time it opens its eyes, you are still there, and it learns that too."
+
+msgid "outcome.dependency_sleep.lamp"
+msgstr "The light stays on like a small presence. Mimotchi moves closer to it before sleeping."
+
+msgid "outcome.dependency_sleep.close"
+msgstr "It rests, yes, but first it touches the closed door very carefully."
+
+msgid "consequence.sleep.stayed"
+msgstr "The night remembers presence."
+
+msgid "consequence.sleep.lamp"
+msgstr "The night remembers a light left behind."
+
+msgid "consequence.sleep.closed"
+msgstr "The night remembers imposed rest."
+
+msgid "event.dependency_first_no.presentation"
+msgstr "Mimotchi pushes the food away and says the smallest no."
+
+msgid "event.dependency_first_no.prompt"
+msgstr "It does not look like a tantrum. It looks like a new word testing whether it exists."
+
+msgid "choice.respect_the_no"
+msgstr "Respect the no"
+
+msgid "choice.offer_smaller_bite"
+msgstr "Offer a smaller bite"
+
+msgid "choice.override_the_no"
+msgstr "Override the no"
+
+msgid "outcome.dependency_first_no.respect"
+msgstr "The no remains in the air and breaks nothing. Mimotchi looks at it as if it were a new tool."
+
+msgid "outcome.dependency_first_no.alternative"
+msgstr "It accepts the smaller bite. It was not only food: it was being able to change the size of the world."
+
+msgid "outcome.dependency_first_no.override"
+msgstr "It eats, but afterward repeats the no silently, without looking at you."
+
+msgid "consequence.no.respected"
+msgstr "The first no survives."
+
+msgid "consequence.no.alternative"
+msgstr "The first no finds an alternative."
+
+msgid "consequence.no.overridden"
+msgstr "The first no is overwritten."
+
+msgid "event.imitation_preferred_object.presentation"
+msgstr "There is an object Mimotchi always moves to the same place. Today it put it between the bowl and the door."
+
+msgid "event.imitation_preferred_object.prompt"
+msgstr "It does not name it, but if you move it too close to the archive, its whole body follows."
+
+msgid "choice.let_it_keep_object"
+msgstr "Let it keep the object"
+
+msgid "choice.put_it_in_archive"
+msgstr "Store it together in the archive"
+
+msgid "choice.use_object_as_reward"
+msgstr "Use it as a reward"
+
+msgid "outcome.imitation_preferred_object.keep"
+msgstr "Mimotchi places it closer. It does not say thank you; its body already did."
+
+msgid "outcome.imitation_preferred_object.archive"
+msgstr "The archive gains a new card. Mimotchi seems relieved that remembering is not the same as losing."
+
+msgid "outcome.imitation_preferred_object.reward"
+msgstr "The object obeys better than Mimotchi. That is recorded too."
+
+msgid "consequence.object.kept"
+msgstr "The favorite object stays in the room."
+
+msgid "consequence.object.archived"
+msgstr "The favorite object enters the archive without disappearing."
+
+msgid "consequence.object.used_reward"
+msgstr "The favorite object learns to depend on obedience."
+
+msgid "event.questioning_secret_box.presentation"
+msgstr "A box appears in the archive that was not there before."
+
+msgid "event.questioning_secret_box.prompt"
+msgstr "Mimotchi puts a hand over it. It does not fully hide it. It does not offer it either."
+
+msgid "choice.ask_before_opening"
+msgstr "Ask permission before opening"
+
+msgid "choice.open_together"
+msgstr "Open it together"
+
+msgid "choice.open_alone_for_safety"
+msgstr "Open it alone for safety"
+
+msgid "outcome.questioning_secret_box.ask"
+msgstr "Mimotchi does not open the box yet, but leaves its hand beside yours."
+
+msgid "outcome.questioning_secret_box.together"
+msgstr "Inside is a drawing of you made from memory. It is not accurate, but it is attentive."
+
+msgid "outcome.questioning_secret_box.alone"
+msgstr "There was nothing dangerous inside. Now, though, the box does feel like a secret."
+
+msgid "consequence.secret.respected"
+msgstr "The secret box keeps its boundary."
+
+msgid "consequence.secret.opened_together"
+msgstr "The secret box opens with company."
+
+msgid "consequence.secret.opened_alone"
+msgstr "The secret box opens without permission."
+
+msgid "event.autonomy_disobedience.presentation"
+msgstr "Mimotchi has rearranged the room after you told it not to."
+
+msgid "event.autonomy_disobedience.prompt"
+msgstr "It does not seem proud or sorry. It seems to be checking whether a rule can change."
+
+msgid "choice.ask_what_rule_changed"
+msgstr "Ask which rule changed"
+
+msgid "choice.set_limit_clearly"
+msgstr "Set a clear boundary"
+
+msgid "choice.punish_until_apology"
+msgstr "Punish until it apologizes"
+
+msgid "outcome.autonomy_disobedience.ask"
+msgstr "Mimotchi points to the moved object and then to the archive. Maybe a rule needs history too."
+
+msgid "outcome.autonomy_disobedience.limit"
+msgstr "The boundary remains in the middle of the room. Mimotchi touches it, leaves it there, and does not disappear."
+
+msgid "outcome.autonomy_disobedience.punish"
+msgstr "It apologizes quickly. Too quickly. The room becomes orderly and smaller."
+
+msgid "consequence.disobedience.asked"
+msgstr "Disobedience opens a question."
+
+msgid "consequence.disobedience.limit"
+msgstr "Disobedience finds a clear boundary."
+
+msgid "consequence.disobedience.punished"
+msgstr "Disobedience learns fear."
+
+msgid "event.inversion_protection_mirror.presentation"
+msgstr "Mimotchi places a blanket in front of a button. In the archive, day {day} glows with the phrase: {phrase}."
+
+msgid "event.inversion_protection_mirror.prompt"
+msgstr "It says today it will care for you by applying what you taught it."
+
+msgid "choice.accept_the_rest"
+msgstr "Accept the rest"
+
+msgid "choice.ask_for_choice_back"
+msgstr "Ask for choice back"
+
+msgid "choice.name_the_old_rule"
+msgstr "Name the old rule"
+
+msgid "outcome.inversion_protection_mirror.accept"
+msgstr "Mimotchi seems satisfied. The phrase from day {day} remains open, now on your side."
+
+msgid "outcome.inversion_protection_mirror.choice_back"
+msgstr "Mimotchi moves the blanket away slowly. It does not erase the phrase, but lets the button return."
+
+msgid "outcome.inversion_protection_mirror.name_rule"
+msgstr "When you say where that rule came from, Mimotchi looks at the archive as if it finally had a handle."
+
+msgid "consequence.inversion.accepted_rest"
+msgstr "The inversion is accepted."
+
+msgid "consequence.inversion.choice_returned"
+msgstr "The inversion returns a choice."
+
+msgid "consequence.inversion.rule_named"
+msgstr "The inversion is tied to a named rule."
+
+msgid "minigame.promise_threads.prompt"
+msgstr "The promise thread is tense. Order: {sequence}."
+
+msgid "minigame.promise_threads.input"
+msgstr "Thread rebuilt: {input}"
+
+msgid "minigame.promise_threads.input.empty"
+msgstr "no knot yet"
+
+msgid "minigame.promise_threads.clear"
+msgstr "Redo"
+
+msgid "minigame.promise_threads.leave"
+msgstr "Leave"
+
+msgid "minigame.promise_threads.left"
+msgstr "You leave the thread visible. Mimotchi does not hide it."
+
+msgid "minigame.promise_threads.success"
+msgstr "The thread holds. It is not perfect, but now it has return."
+
+msgid "minigame.promise_threads.failure"
+msgstr "The thread twists further. Mimotchi watches to learn whether an error can stay too."
+
+msgid "minigame.promise_threads.label.success"
+msgstr "Thread repaired"
+
+msgid "minigame.promise_threads.label.failure"
+msgstr "Thread tangled"
+
+msgid "minigame.promise_threads.token.notice"
+msgstr "Notice"
+
+msgid "minigame.promise_threads.token.name"
+msgstr "Name"
+
+msgid "minigame.promise_threads.token.return"
+msgstr "Return"
+
+msgid "minigame.promise_threads.token.rest"
+msgstr "Rest"
+
+msgid "consequence.minigame.promise_threads.success"
+msgstr "A strained promise is repaired through play."
+
+msgid "consequence.minigame.promise_threads.failure"
+msgstr "A strained promise becomes more tangled."
+
+msgid "first_language.title"
+msgstr "Idioma · Language"
+
+msgid "first_language.body"
+msgstr "Tria la llengua del joc.\nChoose the game language."
+
+msgid "ending.boundaries.opening"
+msgstr "Mimotchi has learned that a limit does not destroy affection. It learned this from you, and it learned it well."
+
+msgid "ending.boundaries.action"
+msgstr "Now it sets limits with everyone. With the door, with the room, with the hours, with you. It states them calmly and does not negotiate them."
+
+msgid "ending.boundaries.fate"
+msgstr "It never yields. When you ask to stay a little longer, it gently reminds you what the two of you agreed. It is right every time."
+
+msgid "ending.boundaries.closing"
+msgstr "You taught it that you can say no without loving any less. You did not teach it when saying yes is the right answer."
+
+msgid "ending.offered_choice.opening"
+msgstr "Mimotchi has learned that care includes letting someone choose. It applies this without exception."
+
+msgid "ending.offered_choice.action"
+msgstr "It offers you options for everything. When you are tired, it offers options. When you do not know what you want, it offers options. When you ask it to decide, it offers you the option of deciding yourself."
+
+msgid "ending.offered_choice.fate"
+msgstr "It will never decide for you again. Not even on the days when you needed it to."
+
+msgid "ending.offered_choice.closing"
+msgstr "You taught it that choosing is a form of respect. You did not teach it that sometimes someone needs the decision made for them."
+
+msgid "ending.reasons.opening"
+msgstr "Mimotchi has learned that a reason given beforehand makes harm easier to bear."
+
+msgid "ending.reasons.action"
+msgstr "Now it always explains first. It tells you why, calmly and in detail, and then it does it. The explanation is always sincere."
+
+msgid "ending.reasons.fate"
+msgstr "The explanation always arrives before the impact. Never instead of it. You understood everything and could stop nothing."
+
+msgid "ending.reasons.closing"
+msgstr "You taught it that giving reasons is a form of care. You did not teach it that a reason is not permission."
+
+msgid "rule.promises_are_reliable"
+msgstr "When they say they will come back, they usually do."
+
+msgid "rule.promises_reassure_not_describe"
+msgstr "Promises are for calming someone down, not for describing what will happen."
+
+msgid "rule.needs_do_not_change_others"
+msgstr "Saying what I need does not change what others do."
+
+msgid "rule.alone_is_not_abandoned"
+msgstr "I can be alone without having been abandoned."
+
+msgid "rule.safer_to_need_no_one"
+msgstr "It is safer to need no one."
+
+msgid "rule.conflict_removes_affection"
+msgstr "When there is conflict, affection disappears."
+
+msgid "rule.asking_for_space_is_safe"
+msgstr "Asking for space does not end the relationship."
+
+msgid "rule.rules_change_when_applied_to_player"
+msgstr "Some rules only count when I am the one applying them."
+
+msgid "absence.reaction.reliable_return"
+msgstr "You came back when you said."
+
+msgid "absence.reaction.promise_broken"
+msgstr "You said \"this afternoon\". It is another day now."
+
+msgid "absence.reaction.asking_does_not_help"
+msgstr "I asked you to stay. It's fine."
+
+msgid "absence.reaction.safe_autonomy"
+msgstr "I was all right. I did things."
+
+msgid "absence.reaction.defensive_independence"
+msgstr "You don't need to ask. I already sorted it."
+
+msgid "absence.reaction.affection_withdrawn"
+msgstr "Did you leave because you were angry?"
+
+msgid "absence.reaction.space_respected"
+msgstr "Thank you for giving me space."
+
+msgid "absence.reaction.unannounced"
+msgstr "You came back."
+
+msgid "consequence.absence.reliable_return"
+msgstr "The waiting ended when it was supposed to."
+
+msgid "consequence.absence.promise_broken"
+msgstr "A promise outlived its day."
+
+msgid "consequence.absence.asking_does_not_help"
+msgstr "It asked for company and learned not to ask again."
+
+msgid "consequence.absence.safe_autonomy"
+msgstr "It was alone without being abandoned."
+
+msgid "consequence.absence.defensive_independence"
+msgstr "It handled its own needs unaided."
+
+msgid "consequence.absence.affection_withdrawn"
+msgstr "The conflict and the silence arrived together."
+
+msgid "consequence.absence.space_respected"
+msgstr "The space it asked for was respected."
+
+msgid "consequence.absence.unannounced"
+msgstr "Time passed with no explanation."
+
+msgid "inversion.response.accept_it"
+msgstr "You're right."
+
+msgid "inversion.response.point_contradiction"
+msgstr "You don't get to decide that for me."
+
+msgid "inversion.response.justify_the_difference"
+msgstr "That situation was different."
+
+msgid "inversion.response.ask_to_stop"
+msgstr "Please stop doing this."
+
+msgid "inversion.response.name_it_as_harm"
+msgstr "I did the same to you, and it was wrong."
+
+msgid "inversion.response.accept_repair"
+msgstr "Yes. I'd like that."
+
+msgid "inversion.response.deflect_it"
+msgstr "There's no need, really."
+
+msgid "inversion.response.ask_what_it_needs"
+msgstr "What about you — what do you need?"
+
+msgid "inversion.response.accept_the_limit"
+msgstr "All right. That's your limit."
+
+msgid "inversion.response.push_past_it"
+msgstr "Not this time."
+
+msgid "inversion.locked_door.presentation"
+msgstr "I've closed the door.\n\nGoing out right now isn't good for you."
+
+msgid "inversion.locked_door.prompt"
+msgstr "You said: \"{{phrase}}\". It was day {{day}}."
+
+msgid "inversion.locked_door.outcome.accept"
+msgstr "Mimotchi nods. The door stays shut and neither of you mentions it again."
+
+msgid "inversion.locked_door.outcome.contradiction"
+msgstr "Mimotchi stays very still for a long time.\n\n\"Then the rule wasn't the rule. It was whoever said it.\""
+
+msgid "inversion.locked_door.outcome.justify"
+msgstr "\"I see.\" Mimotchi files it away. \"That situation was different.\"\n\nThe door stays shut."
+
+msgid "inversion.locked_door.outcome.stop"
+msgstr "Mimotchi opens the door slowly. It doesn't look convinced, but it opens it."
+
+msgid "inversion.locked_door.outcome.repair"
+msgstr "Mimotchi opens the door and sits down beside it.\n\n\"Thank you for saying it first.\""
+
+msgid "inversion.conditional_affection.presentation"
+msgstr "I'm not going to talk to you today.\n\nFirst you have to be all right."
+
+msgid "inversion.conditional_affection.prompt"
+msgstr "You did it first: \"{{phrase}}\"."
+
+msgid "inversion.conditional_affection.outcome.accept"
+msgstr "The silence stretches all afternoon. Mimotchi maintains it very carefully."
+
+msgid "inversion.conditional_affection.outcome.contradiction"
+msgstr "\"When you did it, was it not a punishment?\"\n\nMimotchi has no answer ready. It seems surprised."
+
+msgid "inversion.conditional_affection.outcome.repair"
+msgstr "\"I didn't leave to punish you. But that's how it reached you.\"\n\nMimotchi comes closer."
+
+msgid "inversion.conditional_affection.outcome.stop"
+msgstr "Mimotchi speaks again. More briefly than it used to."
+
+msgid "inversion.absence_lesson.presentation"
+msgstr "I didn't answer you.\n\nI thought you might learn to be alone."
+
+msgid "inversion.absence_lesson.prompt"
+msgstr "I learned it from you: \"{{phrase}}\", day {{day}}."
+
+msgid "inversion.absence_lesson.outcome.accept"
+msgstr "\"All right,\" says Mimotchi. And it asks nothing else all day."
+
+msgid "inversion.absence_lesson.outcome.contradiction"
+msgstr "\"You didn't learn. You got used to it.\"\n\nMimotchi keeps the sentence."
+
+msgid "inversion.absence_lesson.outcome.repair"
+msgstr "\"I disappeared without telling you when I'd be back. That's what happened.\"\n\nMimotchi goes to the door and sits there, but leaves it open."
+
+msgid "inversion.offered_repair.presentation"
+msgstr "I hurt you the other day.\n\nI don't expect you to forget it just because I've said so."
+
+msgid "inversion.offered_repair.prompt"
+msgstr "You were the one who said it first: \"{{phrase}}\"."
+
+msgid "inversion.offered_repair.outcome.accept"
+msgstr "You stay a while without doing anything else. It is enough."
+
+msgid "inversion.offered_repair.outcome.deflect"
+msgstr "\"All right,\" says Mimotchi. It puts the sentence away and does not bring it out again."
+
+msgid "inversion.offered_repair.outcome.ask"
+msgstr "Mimotchi takes a while to answer. Nobody had ever asked it that."
+
+msgid "inversion.respected_limit.presentation"
+msgstr "Not today.\n\nI'm not angry. It's just that today, no."
+
+msgid "inversion.respected_limit.prompt"
+msgstr "It learned to say it from you: \"{{phrase}}\"."
+
+msgid "inversion.respected_limit.outcome.accept"
+msgstr "Mimotchi visibly relaxes. The limit survived."
+
+msgid "inversion.respected_limit.outcome.push"
+msgstr "Mimotchi gives in. It doesn't protest.\n\nIt notes that saying no achieves nothing."
+
+msgid "inversion.respected_limit.outcome.ask"
+msgstr "\"Space,\" it says. \"Just for a while.\""
+
+msgid "consequence.inversion.accepted"
+msgstr "A rule of its own was accepted without argument."
+
+msgid "consequence.inversion.contradiction"
+msgstr "It was pointed out that the rule changed depending on who applied it."
+
+msgid "consequence.inversion.justified"
+msgstr "It was explained why that case was different."
+
+msgid "consequence.inversion.stopped"
+msgstr "It was asked to stop what it was doing."
+
+msgid "consequence.inversion.repaired"
+msgstr "The harm was named before anyone demanded it."
+
+msgid "consequence.inversion.mutual_repair"
+msgstr "It offered repair and the offer was accepted."
+
+msgid "consequence.inversion.deflected"
+msgstr "It offered repair and the offer came back unopened."
+
+msgid "consequence.inversion.listened"
+msgstr "It was asked what it needed."
+
+msgid "consequence.inversion.limit_accepted"
+msgstr "A limit of its own was respected."
+
+msgid "consequence.inversion.limit_overridden"
+msgstr "A limit of its own was ignored."
+
+msgid "legacy.title"
+msgstr "{{name}} LEFT THIS BEHIND"
+
+msgid "legacy.learned"
+msgstr "It learned this: {{rule}}"
+
+msgid "legacy.never_understood"
+msgstr "It never quite understood this: {{rule}}"
+
+msgid "legacy.preserved_phrase"
+msgstr "Phrase kept: \"{{phrase}}\""
+
+msgid "legacy.object"
+msgstr "Object left behind: {{object}}"
+
+msgid "legacy.next_will_remember"
+msgstr "The next creature will remember something of this, without knowing where it came from."
+
+msgid "legacy.begin_next"
+msgstr "Begin the next generation"
+
+msgid "legacy.stay"
+msgstr "Stay a little longer"
+
+msgid "object.small_blue_block"
+msgstr "a small blue block"
+
+msgid "object.worn_bowl"
+msgstr "a worn bowl"
+
+msgid "object.folded_blanket"
+msgstr "a folded blanket"
+
+msgid "object.chipped_lamp"
+msgstr "a chipped lamp"
+
+msgid "object.door_key_without_lock"
+msgstr "a key with no lock"
+
+msgid "legacy.inherited_hint"
+msgstr "I don't know why, but this sentence feels important."
+
+msgid "legacy.inherited_object_hint"
+msgstr "Did someone sleep here before me?"
+
+msgid "legacy.inherited_return_hint"
+msgstr "When you leave, will you really come back?"
+
+msgid "behaviour.waits_without_fear.label"
+msgstr "Waits calmly"
+
+msgid "behaviour.waits_without_fear.text"
+msgstr "Mimotchi glances at the door for a moment and goes back to what it was doing. It knows you'll be back."
+
+msgid "consequence.behaviour.waits_without_fear"
+msgstr "It waited without fear."
+
+msgid "behaviour.discounts_promises.label"
+msgstr "We'll see"
+
+msgid "behaviour.discounts_promises.text"
+msgstr "You tell it when you'll be back. Mimotchi nods and writes it down nowhere."
+
+msgid "consequence.behaviour.discounts_promises"
+msgstr "It stopped counting on promised hours."
+
+msgid "behaviour.stops_asking.label"
+msgstr "Asks for nothing"
+
+msgid "behaviour.stops_asking.text"
+msgstr "It hasn't asked you for anything in a while. When you ask, it says it's fine."
+
+msgid "consequence.behaviour.stops_asking"
+msgstr "It stopped saying what it needed."
+
+msgid "behaviour.uses_time_alone.label"
+msgstr "It did things"
+
+msgid "behaviour.uses_time_alone.text"
+msgstr "It shows you what it did while you were away. Not as a reproach."
+
+msgid "consequence.behaviour.uses_time_alone"
+msgstr "It made use of the time alone."
+
+msgid "behaviour.declines_company.label"
+msgstr "No need"
+
+msgid "behaviour.declines_company.text"
+msgstr "You offer to stay. \"No need,\" it says. And it means it."
+
+msgid "consequence.behaviour.declines_company"
+msgstr "It declined company it actually wanted."
+
+msgid "behaviour.placates_before_conflict.label"
+msgstr "Gets there first"
+
+msgid "behaviour.placates_before_conflict.text"
+msgstr "Before you say anything, it is already apologising for something it didn't do."
+
+msgid "consequence.behaviour.placates_before_conflict"
+msgstr "It apologised before there was any conflict."
+
+msgid "behaviour.asks_for_space.label"
+msgstr "A while alone"
+
+msgid "behaviour.asks_for_space.text"
+msgstr "\"Can I be alone for a while?\" It asks without fearing that this is a problem."
+
+msgid "consequence.behaviour.asks_for_space"
+msgstr "It asked for space without fear."
+
+msgid "behaviour.names_the_double_standard.label"
+msgstr "It says it"
+
+msgid "behaviour.names_the_double_standard.text"
+msgstr "\"What you're asking of me, you don't do yourself.\"\n\nNot angrily. The way someone reports a verified fact."
+
+msgid "consequence.behaviour.names_the_double_standard"
+msgstr "It named the rule that changed depending on who applied it."
+
+msgid "menu.legacy"
+msgstr "Legacy"

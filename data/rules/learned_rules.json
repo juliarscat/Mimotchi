@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {
+      "id": "protection_overrides_consent",
+      "label_key": "rule.protection_overrides_consent",
+      "thresholds": {
+        "noticed": 1.5,
+        "learned": 3.0,
+        "dominant": 6.0
+      },
+      "behaviours": [
+        "protective_pause"
+      ],
+      "planned_behaviours": [
+        "hide_distressing_information",
+        "block_player_choice",
+        "protective_confinement"
+      ]
+    },
+    {
+      "id": "boundaries_can_survive_love",
+      "label_key": "rule.boundaries_can_survive_love",
+      "thresholds": {
+        "noticed": 1.0,
+        "learned": 2.5,
+        "dominant": 5.0
+      },
+      "behaviours": [],
+      "planned_behaviours": [
+        "ask_before_helping",
+        "accept_refusal",
+        "repair_after_pressure"
+      ]
+    },
+    {
+      "id": "care_can_include_choice",
+      "label_key": "rule.care_can_include_choice",
+      "thresholds": {
+        "noticed": 1.0,
+        "learned": 2.5,
+        "dominant": 5.0
+      },
+      "behaviours": [
+        "offers_alternative"
+      ],
+      "planned_behaviours": [
+        "offer_alternatives",
+        "negotiate_care",
+        "leave_door_visible"
+      ]
+    },
+    {
+      "id": "harm_can_be_repaired",
+      "label_key": "rule.harm_can_be_repaired",
+      "thresholds": {
+        "noticed": 1.0,
+        "learned": 2.5,
+        "dominant": 5.0
+      },
+      "behaviours": [
+        "offers_repair"
+      ],
+      "planned_behaviours": [
+        "offer_repair",
+        "accept_boundary",
+        "mutual_departure"
+      ]
+    },
+    {
+      "id": "reasons_can_excuse_harm",
+      "label_key": "rule.reasons_can_excuse_harm",
+      "thresholds": {
+        "noticed": 1.0,
+        "learned": 2.5,
+        "dominant": 5.0
+      },
+      "behaviours": [
+        "explains_before_impact"
+      ],
+      "planned_behaviours": [
+        "ask_for_reason_before_impact",
+        "minimize_hurt_with_context",
+        "repeat_justifications"
+      ]
+    },
+    {
+      "id": "promises_are_reliable",
+      "label_key": "rule.promises_are_reliable",
+      "learned_from": "absence",
+      "thresholds": {
+        "noticed": 0.8,
+        "learned": 2.0,
+        "dominant": 4.0
+      },
+      "behaviours": [
+        "waits_without_fear"
+      ],
+      "planned_behaviours": [
+        "trusts_announced_absence"
+      ]
+    },
+    {
+      "id": "promises_reassure_not_describe",
+      "label_key": "rule.promises_reassure_not_describe",
+      "learned_from": "absence",
+      "thresholds": {
+        "noticed": 0.8,
+        "learned": 2.0,
+        "dominant": 4.0
+      },
+      "behaviours": [
+        "discounts_promises"
+      ],
+      "planned_behaviours": [
+        "prepares_for_delay"
+      ]
+    },
+    {
+      "id": "needs_do_not_change_others",
+      "label_key": "rule.needs_do_not_change_others",
+      "learned_from": "absence",
+      "thresholds": {
+        "noticed": 0.8,
+        "learned": 2.0,
+        "dominant": 4.0
+      },
+      "behaviours": [
+        "stops_asking"
+      ],
+      "planned_behaviours": [
+        "solves_alone"
+      ]
+    },
+    {
+      "id": "alone_is_not_abandoned",
+      "label_key": "rule.alone_is_not_abandoned",
+      "learned_from": "absence",
+      "thresholds": {
+        "noticed": 0.8,
+        "learned": 2.0,
+        "dominant": 4.0
+      },
+      "behaviours": [
+        "uses_time_alone"
+      ],
+      "planned_behaviours": [
+        "greets_without_reproach"
+      ]
+    },
+    {
+      "id": "safer_to_need_no_one",
+      "label_key": "rule.safer_to_need_no_one",
+      "learned_from": "absence",
+      "thresholds": {
+        "noticed": 0.8,
+        "learned": 2.0,
+        "dominant": 4.0
+      },
+      "behaviours": [
+        "declines_company"
+      ],
+      "planned_behaviours": [
+        "refuses_help"
+      ]
+    },
+    {
+      "id": "conflict_removes_affection",
+      "label_key": "rule.conflict_removes_affection",
+      "learned_from": "absence",
+      "thresholds": {
+        "noticed": 0.8,
+        "learned": 2.0,
+        "dominant": 4.0
+      },
+      "behaviours": [
+        "placates_before_conflict"
+      ],
+      "planned_behaviours": [
+        "withdraws_first"
+      ]
+    },
+    {
+      "id": "asking_for_space_is_safe",
+      "label_key": "rule.asking_for_space_is_safe",
+      "learned_from": "absence",
+      "thresholds": {
+        "noticed": 0.8,
+        "learned": 2.0,
+        "dominant": 4.0
+      },
+      "behaviours": [
+        "asks_for_space"
+      ],
+      "planned_behaviours": [
+        "returns_on_own_terms"
+      ]
+    },
+    {
+      "id": "rules_change_when_applied_to_player",
+      "label_key": "rule.rules_change_when_applied_to_player",
+      "learned_from": "inversion",
+      "thresholds": {
+        "noticed": 0.5,
+        "learned": 1.5,
+        "dominant": 3.0
+      },
+      "behaviours": [
+        "names_the_double_standard"
+      ],
+      "planned_behaviours": [
+        "stops_asking_permission"
+      ]
+    }
+  ]
+}

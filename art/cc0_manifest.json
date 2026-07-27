@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "license": "CC0-1.0",
+  "source": "Original placeholder sprites created for Mimotchi.",
+  "assets": [
+    "art/creature/mimotchi_idle.svg",
+    "art/creature/mimotchi_blink.svg",
+    "art/room/room_base.svg",
+    "art/room/door_closed.svg",
+    "art/room/props_base.svg",
+    "art/ui/actions/archive.svg",
+    "art/ui/actions/care.svg",
+    "art/ui/actions/debug.svg",
+    "art/ui/actions/discipline.svg",
+    "art/ui/actions/door.svg",
+    "art/ui/actions/feed.svg",
+    "art/ui/actions/lang.svg",
+    "art/ui/actions/load.svg",
+    "art/ui/actions/menu.svg",
+    "art/ui/actions/observe.svg",
+    "art/ui/actions/play.svg",
+    "art/ui/actions/quit.svg",
+    "art/ui/actions/reset.svg",
+    "art/ui/actions/save.svg",
+    "art/ui/actions/status.svg",
+    "art/ui/actions/talk.svg",
+    "art/ui/actions/teach.svg",
+    "art/icon/mimotchi_icon.svg"
+  ]
+}

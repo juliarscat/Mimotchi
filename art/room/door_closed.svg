@@ -1,0 +1,8 @@
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="64" viewBox="0 0 32 64" shape-rendering="crispEdges">
+  <rect width="32" height="64" fill="none"/>
+  <rect x="5" y="5" width="22" height="54" fill="#2f2437"/>
+  <rect x="8" y="9" width="16" height="46" fill="#3d2f49"/>
+  <rect x="21" y="31" width="3" height="3" fill="#f1c453"/>
+  <rect x="4" y="58" width="24" height="3" fill="#171019"/>
+</svg>

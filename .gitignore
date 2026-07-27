@@ -1,0 +1,44 @@
+# Cau local i importació de Godot
+.godot/
+.import/
+_godot_user/
+
+# Exportacions locals
+build/
+builds/
+export/
+exports/
+web/
+export_templates/
+*.exe
+*.apk
+*.aab
+*.dmg
+*.app/
+*.x86_64
+*.wasm
+*.pck
+*.zip
+
+# Configuració local de l'editor
+export_presets.cfg
+feature_profiles/
+script_templates/
+text_editor_themes/
+
+# Fitxers del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Entorn local
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Desaments locals del joc
+*.sav
+*.sav.backup

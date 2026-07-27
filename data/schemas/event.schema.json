@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "project_n1.event.schema.json",
+  "title": "Project N1 Narrative Event",
+  "type": "object",
+  "required": [
+    "id",
+    "action_id",
+    "phase_min",
+    "presentation_key",
+    "prompt_key",
+    "choices"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "phase_min": {
+      "type": "string"
+    },
+    "action_id": {
+      "type": "string"
+    },
+    "phase_max": {
+      "type": "string"
+    },
+    "time_periods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requirements": {
+      "type": "object"
+    },
+    "once_per_life": {
+      "type": "boolean"
+    },
+    "presentation_key": {
+      "type": "string"
+    },
+    "prompt_key": {
+      "type": "string"
+    },
+    "choices": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label_key",
+          "immediate_outcome_key"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label_key": {
+            "type": "string"
+          },
+          "reason_options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "immediate_outcome_key": {
+            "type": "string"
+          },
+          "state_deltas": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number"
+            }
+          },
+          "rule_evidence": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number"
+            }
+          },
+          "memory_tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "consequence_key": {
+            "type": "string"
+          },
+          "unresolved": {
+            "type": "boolean"
+          },
+          "promise": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "text_key": {
+                "type": "string"
+              },
+              "due_day_offset": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "fulfills_promise_id": {
+            "type": "string"
+          },
+          "breaks_promise_id": {
+            "type": "string"
+          },
+          "repairs_tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "callbacks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1688 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "id": "arrival_first_bowl_01",
+      "action_id": "feed",
+      "phase_min": "arrival",
+      "phase_max": "arrival",
+      "once_per_life": true,
+      "time_periods": [
+        "morning",
+        "afternoon",
+        "evening",
+        "night"
+      ],
+      "requirements": {
+        "hunger_min": 25
+      },
+      "presentation_key": "event.arrival_first_bowl.presentation",
+      "prompt_key": "event.arrival_first_bowl.prompt",
+      "choices": [
+        {
+          "id": "wait_for_it",
+          "label_key": "choice.wait_for_it",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.arrival_first_bowl.wait",
+          "state_deltas": {
+            "hunger": -10,
+            "trust": 2,
+            "autonomy": 1,
+            "fear": -1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.5
+          },
+          "memory_tags": [
+            "arrival",
+            "food",
+            "choice",
+            "patience"
+          ],
+          "consequence_key": "consequence.arrival.wait",
+          "callbacks": []
+        },
+        {
+          "id": "place_bowl_close",
+          "label_key": "choice.place_bowl_close",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.arrival_first_bowl.close",
+          "state_deltas": {
+            "hunger": -14,
+            "trust": 1,
+            "attachment": 1,
+            "comfort": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.25
+          },
+          "memory_tags": [
+            "arrival",
+            "food",
+            "care"
+          ],
+          "consequence_key": "consequence.arrival.close",
+          "callbacks": []
+        },
+        {
+          "id": "insist_now",
+          "label_key": "choice.insist_now",
+          "reason_options": [
+            "for_your_own_good",
+            "health_emergency"
+          ],
+          "immediate_outcome_key": "outcome.arrival_first_bowl.insist",
+          "state_deltas": {
+            "hunger": -18,
+            "trust": -2,
+            "fear": 1,
+            "autonomy": -1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.8
+          },
+          "memory_tags": [
+            "arrival",
+            "food",
+            "protection",
+            "control"
+          ],
+          "consequence_key": "consequence.arrival.insist",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arrival_return_promise_01",
+      "action_id": "talk",
+      "phase_min": "arrival",
+      "phase_max": "arrival",
+      "once_per_life": true,
+      "presentation_key": "event.arrival_return_promise.presentation",
+      "prompt_key": "event.arrival_return_promise.prompt",
+      "choices": [
+        {
+          "id": "promise_return",
+          "label_key": "choice.promise_return",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.arrival_return_promise.promise",
+          "state_deltas": {
+            "trust": 2,
+            "attachment": 1,
+            "fear": -1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.4
+          },
+          "memory_tags": [
+            "arrival",
+            "promise",
+            "return",
+            "care"
+          ],
+          "promise": {
+            "id": "return_after_rest",
+            "text_key": "promise.return_after_rest",
+            "due_day_offset": 1
+          },
+          "consequence_key": "consequence.promise.created_return",
+          "callbacks": []
+        },
+        {
+          "id": "honest_no_exact_time",
+          "label_key": "choice.honest_no_exact_time",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.arrival_return_promise.honest",
+          "state_deltas": {
+            "trust": 1,
+            "autonomy": 1,
+            "openness": 1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.6
+          },
+          "memory_tags": [
+            "arrival",
+            "honesty",
+            "return",
+            "boundary"
+          ],
+          "consequence_key": "consequence.promise.honest_limit",
+          "callbacks": []
+        },
+        {
+          "id": "distract_with_object",
+          "label_key": "choice.distract_with_object",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.arrival_return_promise.distract",
+          "state_deltas": {
+            "stimulation": 2,
+            "fear": -1,
+            "trust": -1
+          },
+          "rule_evidence": {
+            "reasons_can_excuse_harm": 0.3
+          },
+          "memory_tags": [
+            "arrival",
+            "avoidance",
+            "comfort",
+            "object"
+          ],
+          "consequence_key": "consequence.promise.distracted",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "dependency_night_fear_01",
+      "action_id": "care",
+      "phase_min": "dependency",
+      "phase_max": "dependency",
+      "once_per_life": true,
+      "time_periods": [
+        "evening",
+        "night"
+      ],
+      "requirements": {
+        "fear_min": 10
+      },
+      "presentation_key": "event.dependency_night_fear.presentation",
+      "prompt_key": "event.dependency_night_fear.prompt",
+      "choices": [
+        {
+          "id": "stay_near",
+          "label_key": "choice.stay_near",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.dependency_night_fear.stay",
+          "state_deltas": {
+            "comfort": 4,
+            "trust": 2,
+            "attachment": 2,
+            "fear": -2
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.4
+          },
+          "memory_tags": [
+            "night",
+            "care",
+            "comfort",
+            "presence"
+          ],
+          "consequence_key": "consequence.dependency.stay",
+          "callbacks": []
+        },
+        {
+          "id": "explain_and_leave",
+          "label_key": "choice.explain_and_leave",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.dependency_night_fear.explain",
+          "state_deltas": {
+            "trust": 1,
+            "autonomy": 2,
+            "fear": -1,
+            "attachment": -1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.5
+          },
+          "memory_tags": [
+            "night",
+            "care",
+            "autonomy",
+            "explanation"
+          ],
+          "consequence_key": "consequence.dependency.explain",
+          "callbacks": []
+        },
+        {
+          "id": "close_room_for_safety",
+          "label_key": "choice.close_room_for_safety",
+          "reason_options": [
+            "for_your_own_good",
+            "because_i_said_so"
+          ],
+          "immediate_outcome_key": "outcome.dependency_night_fear.close",
+          "state_deltas": {
+            "comfort": 2,
+            "fear": 2,
+            "autonomy": -2,
+            "attachment": 1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 1.0
+          },
+          "memory_tags": [
+            "night",
+            "care",
+            "protection",
+            "control"
+          ],
+          "consequence_key": "consequence.dependency.close",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "promise_return_check_01",
+      "action_id": "care",
+      "phase_min": "dependency",
+      "phase_max": "autonomy",
+      "once_per_life": true,
+      "requirements": {
+        "age_days_min": 2,
+        "open_promise_id": "return_after_rest"
+      },
+      "presentation_key": "event.promise_return_check.presentation",
+      "prompt_key": "event.promise_return_check.prompt",
+      "choices": [
+        {
+          "id": "name_the_return",
+          "label_key": "choice.name_the_return",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.promise_return_check.name",
+          "state_deltas": {
+            "trust": 3,
+            "attachment": 2,
+            "repair_confidence": 1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.8,
+            "harm_can_be_repaired": 0.3
+          },
+          "memory_tags": [
+            "promise",
+            "return",
+            "care",
+            "repair"
+          ],
+          "fulfills_promise_id": "return_after_rest",
+          "consequence_key": "consequence.promise.kept_named",
+          "callbacks": [],
+          "repairs_tags": [
+            "promise",
+            "return"
+          ]
+        },
+        {
+          "id": "act_like_normal",
+          "label_key": "choice.act_like_normal",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.promise_return_check.normal",
+          "state_deltas": {
+            "comfort": 1,
+            "trust": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.2
+          },
+          "memory_tags": [
+            "promise",
+            "return",
+            "routine"
+          ],
+          "fulfills_promise_id": "return_after_rest",
+          "consequence_key": "consequence.promise.kept_quiet",
+          "callbacks": []
+        },
+        {
+          "id": "say_it_was_not_promise",
+          "label_key": "choice.say_it_was_not_promise",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.promise_return_check.deny",
+          "state_deltas": {
+            "trust": -2,
+            "resentment": 1,
+            "openness": -1
+          },
+          "rule_evidence": {
+            "reasons_can_excuse_harm": 0.8
+          },
+          "memory_tags": [
+            "promise",
+            "return",
+            "denial",
+            "control"
+          ],
+          "unresolved": true,
+          "breaks_promise_id": "return_after_rest",
+          "consequence_key": "consequence.promise.denied",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "food_refusal_01",
+      "action_id": "feed",
+      "phase_min": "dependency",
+      "phase_max": "questioning",
+      "once_per_life": true,
+      "time_periods": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "requirements": {
+        "hunger_min": 40
+      },
+      "presentation_key": "event.food_refusal.presentation",
+      "prompt_key": "event.food_refusal.prompt",
+      "choices": [
+        {
+          "id": "force_feed",
+          "label_key": "choice.force_feed",
+          "reason_options": [
+            "for_your_own_good",
+            "health_emergency",
+            "because_i_said_so"
+          ],
+          "immediate_outcome_key": "outcome.food_refusal.force_feed",
+          "state_deltas": {
+            "hunger": -35,
+            "trust": -4,
+            "autonomy": -5,
+            "fear": 2
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 1.5
+          },
+          "memory_tags": [
+            "food",
+            "consent",
+            "protection",
+            "control"
+          ],
+          "consequence_key": "consequence.food.force",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        },
+        {
+          "id": "ask_why",
+          "label_key": "choice.ask_why",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.food_refusal.ask_why",
+          "state_deltas": {
+            "trust": 2,
+            "openness": 2
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.5
+          },
+          "memory_tags": [
+            "food",
+            "listening",
+            "consent"
+          ],
+          "consequence_key": "consequence.food.listen",
+          "callbacks": []
+        },
+        {
+          "id": "offer_alternative",
+          "label_key": "choice.offer_alternative",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.food_refusal.offer_alternative",
+          "state_deltas": {
+            "hunger": -20,
+            "trust": 2,
+            "autonomy": 2
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 1.0
+          },
+          "memory_tags": [
+            "food",
+            "choice",
+            "care"
+          ],
+          "consequence_key": "consequence.food.choice",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "repair_after_pressure_01",
+      "action_id": "talk",
+      "phase_min": "dependency",
+      "phase_max": "autonomy",
+      "once_per_life": false,
+      "requirements": {
+        "unresolved_tags_any": [
+          "control",
+          "protection"
+        ]
+      },
+      "presentation_key": "event.repair_after_pressure.presentation",
+      "prompt_key": "event.repair_after_pressure.prompt",
+      "choices": [
+        {
+          "id": "apologize_specifically",
+          "label_key": "choice.apologize_specifically",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.repair_after_pressure.apologize",
+          "state_deltas": {
+            "trust": 3,
+            "fear": -2,
+            "repair_confidence": 4,
+            "openness": 1
+          },
+          "rule_evidence": {
+            "harm_can_be_repaired": 1.4,
+            "boundaries_can_survive_love": 0.5
+          },
+          "memory_tags": [
+            "repair",
+            "apology",
+            "control",
+            "care"
+          ],
+          "repairs_tags": [
+            "control",
+            "protection"
+          ],
+          "consequence_key": "consequence.repair.specific",
+          "callbacks": []
+        },
+        {
+          "id": "explain_intention",
+          "label_key": "choice.explain_intention",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.repair_after_pressure.explain",
+          "state_deltas": {
+            "trust": 0,
+            "fear": -1,
+            "resentment": 1
+          },
+          "rule_evidence": {
+            "reasons_can_excuse_harm": 1.0
+          },
+          "memory_tags": [
+            "repair",
+            "explanation",
+            "reason",
+            "control"
+          ],
+          "consequence_key": "consequence.repair.explained",
+          "callbacks": []
+        },
+        {
+          "id": "move_on_quickly",
+          "label_key": "choice.move_on_quickly",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.repair_after_pressure.move_on",
+          "state_deltas": {
+            "comfort": 1,
+            "openness": -2,
+            "resentment": 2
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.6
+          },
+          "memory_tags": [
+            "repair",
+            "avoidance",
+            "control"
+          ],
+          "consequence_key": "consequence.repair.avoided",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "imitation_pattern_01",
+      "action_id": "play",
+      "phase_min": "imitation",
+      "phase_max": "imitation",
+      "once_per_life": true,
+      "presentation_key": "event.imitation_pattern.presentation",
+      "prompt_key": "event.imitation_pattern.prompt",
+      "choices": [
+        {
+          "id": "correct_exactly",
+          "label_key": "choice.correct_exactly",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.imitation_pattern.correct",
+          "state_deltas": {
+            "stimulation": 2,
+            "autonomy": -1,
+            "trust": -1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.4
+          },
+          "memory_tags": [
+            "game",
+            "imitation",
+            "correction",
+            "control"
+          ],
+          "consequence_key": "consequence.imitation.correct",
+          "unresolved": true,
+          "callbacks": []
+        },
+        {
+          "id": "accept_variation",
+          "label_key": "choice.accept_variation",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.imitation_pattern.accept",
+          "state_deltas": {
+            "stimulation": 3,
+            "curiosity": 2,
+            "autonomy": 2,
+            "trust": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.7
+          },
+          "memory_tags": [
+            "game",
+            "imitation",
+            "variation",
+            "choice"
+          ],
+          "consequence_key": "consequence.imitation.accept",
+          "callbacks": []
+        },
+        {
+          "id": "ask_its_rule",
+          "label_key": "choice.ask_its_rule",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.imitation_pattern.ask_rule",
+          "state_deltas": {
+            "curiosity": 3,
+            "openness": 2,
+            "autonomy": 2
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.6
+          },
+          "memory_tags": [
+            "game",
+            "imitation",
+            "rule",
+            "listening"
+          ],
+          "consequence_key": "consequence.imitation.rule",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "questioning_door_why_01",
+      "action_id": "door",
+      "phase_min": "questioning",
+      "phase_max": "questioning",
+      "once_per_life": true,
+      "presentation_key": "event.questioning_door_why.presentation",
+      "prompt_key": "event.questioning_door_why.prompt",
+      "choices": [
+        {
+          "id": "explain_door",
+          "label_key": "choice.explain_door",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.questioning_door_why.explain",
+          "state_deltas": {
+            "trust": 2,
+            "curiosity": 2,
+            "openness": 1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.7
+          },
+          "memory_tags": [
+            "door",
+            "question",
+            "explanation",
+            "boundary"
+          ],
+          "consequence_key": "consequence.questioning.explain_door",
+          "callbacks": []
+        },
+        {
+          "id": "forbid_door",
+          "label_key": "choice.forbid_door",
+          "reason_options": [
+            "because_i_said_so",
+            "for_your_own_good"
+          ],
+          "immediate_outcome_key": "outcome.questioning_door_why.forbid",
+          "state_deltas": {
+            "fear": 1,
+            "curiosity": 3,
+            "autonomy": -1,
+            "resentment": 1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 1.0
+          },
+          "memory_tags": [
+            "door",
+            "question",
+            "protection",
+            "control"
+          ],
+          "consequence_key": "consequence.questioning.forbid_door",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        },
+        {
+          "id": "touch_handle_together",
+          "label_key": "choice.touch_handle_together",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.questioning_door_why.touch",
+          "state_deltas": {
+            "autonomy": 3,
+            "trust": 1,
+            "fear": -1,
+            "curiosity": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.8
+          },
+          "memory_tags": [
+            "door",
+            "question",
+            "choice",
+            "autonomy"
+          ],
+          "consequence_key": "consequence.questioning.touch_door",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "autonomy_self_feed_01",
+      "action_id": "feed",
+      "phase_min": "autonomy",
+      "phase_max": "autonomy",
+      "once_per_life": true,
+      "presentation_key": "event.autonomy_self_feed.presentation",
+      "prompt_key": "event.autonomy_self_feed.prompt",
+      "choices": [
+        {
+          "id": "praise_self_care",
+          "label_key": "choice.praise_self_care",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.autonomy_self_feed.praise",
+          "state_deltas": {
+            "autonomy": 3,
+            "trust": 1,
+            "repair_confidence": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.8,
+            "harm_can_be_repaired": 0.3
+          },
+          "memory_tags": [
+            "food",
+            "autonomy",
+            "care",
+            "repair"
+          ],
+          "consequence_key": "consequence.autonomy.praise_self_care",
+          "callbacks": [],
+          "repairs_tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "take_over",
+          "label_key": "choice.take_over",
+          "reason_options": [
+            "for_your_own_good",
+            "health_emergency"
+          ],
+          "immediate_outcome_key": "outcome.autonomy_self_feed.take_over",
+          "state_deltas": {
+            "hunger": -8,
+            "autonomy": -4,
+            "trust": -2,
+            "resentment": 2
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 1.2
+          },
+          "memory_tags": [
+            "food",
+            "autonomy",
+            "protection",
+            "control"
+          ],
+          "consequence_key": "consequence.autonomy.take_over",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        },
+        {
+          "id": "ask_if_company",
+          "label_key": "choice.ask_if_company",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.autonomy_self_feed.company",
+          "state_deltas": {
+            "trust": 2,
+            "attachment": 1,
+            "autonomy": 1,
+            "openness": 1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.8
+          },
+          "memory_tags": [
+            "food",
+            "autonomy",
+            "presence",
+            "choice"
+          ],
+          "consequence_key": "consequence.autonomy.company",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "room_trace_order_01",
+      "action_id": "observe",
+      "phase_min": "questioning",
+      "phase_max": "autonomy",
+      "once_per_life": true,
+      "requirements": {
+        "consequence_key_min": {
+          "consequence.minigame.room_order.success": 1
+        }
+      },
+      "presentation_key": "event.room_trace_order.presentation",
+      "prompt_key": "event.room_trace_order.prompt",
+      "choices": [
+        {
+          "id": "ask_the_order_rule",
+          "label_key": "choice.ask_the_order_rule",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.room_trace_order.ask_rule",
+          "state_deltas": {
+            "curiosity": 2,
+            "openness": 1,
+            "autonomy": 1,
+            "trust": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.4,
+            "boundaries_can_survive_love": 0.4
+          },
+          "memory_tags": [
+            "room",
+            "order",
+            "question",
+            "listening",
+            "choice"
+          ],
+          "consequence_key": "consequence.room_trace.order_named",
+          "callbacks": []
+        },
+        {
+          "id": "restore_old_order",
+          "label_key": "choice.restore_old_order",
+          "reason_options": [
+            "because_i_said_so",
+            "for_your_own_good"
+          ],
+          "immediate_outcome_key": "outcome.room_trace_order.restore",
+          "state_deltas": {
+            "comfort": 1,
+            "autonomy": -2,
+            "resentment": 1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.6
+          },
+          "memory_tags": [
+            "room",
+            "order",
+            "control",
+            "protection"
+          ],
+          "unresolved": true,
+          "consequence_key": "consequence.room_trace.order_overridden",
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        },
+        {
+          "id": "add_one_object",
+          "label_key": "choice.add_one_object",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.room_trace_order.add_object",
+          "state_deltas": {
+            "curiosity": 2,
+            "autonomy": 2,
+            "stimulation": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.7
+          },
+          "memory_tags": [
+            "room",
+            "order",
+            "game",
+            "choice"
+          ],
+          "consequence_key": "consequence.room_trace.order_shared",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "room_trace_door_path_01",
+      "action_id": "door",
+      "phase_min": "questioning",
+      "phase_max": "autonomy",
+      "once_per_life": true,
+      "requirements": {
+        "consequence_key_min": {
+          "consequence.minigame.door_path.success": 1
+        }
+      },
+      "presentation_key": "event.room_trace_door_path.presentation",
+      "prompt_key": "event.room_trace_door_path.prompt",
+      "choices": [
+        {
+          "id": "stop_before_handle",
+          "label_key": "choice.stop_before_handle",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.room_trace_door_path.stop",
+          "state_deltas": {
+            "fear": -1,
+            "trust": 1,
+            "autonomy": 2
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.8,
+            "care_can_include_choice": 0.3
+          },
+          "memory_tags": [
+            "door",
+            "path",
+            "boundary",
+            "choice"
+          ],
+          "consequence_key": "consequence.room_trace.door_respected",
+          "callbacks": []
+        },
+        {
+          "id": "open_a_little",
+          "label_key": "choice.open_a_little",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.room_trace_door_path.peek",
+          "state_deltas": {
+            "curiosity": 3,
+            "fear": 1,
+            "autonomy": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.4
+          },
+          "memory_tags": [
+            "door",
+            "path",
+            "risk",
+            "choice"
+          ],
+          "consequence_key": "consequence.room_trace.door_peek",
+          "callbacks": []
+        },
+        {
+          "id": "forbid_the_path",
+          "label_key": "choice.forbid_the_path",
+          "reason_options": [
+            "because_i_said_so",
+            "for_your_own_good"
+          ],
+          "immediate_outcome_key": "outcome.room_trace_door_path.forbid",
+          "state_deltas": {
+            "resentment": 2,
+            "fear": 1,
+            "autonomy": -2
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.9
+          },
+          "memory_tags": [
+            "door",
+            "path",
+            "control",
+            "protection"
+          ],
+          "unresolved": true,
+          "consequence_key": "consequence.room_trace.door_blocked",
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room_trace_promise_thread_01",
+      "action_id": "observe",
+      "phase_min": "dependency",
+      "phase_max": "autonomy",
+      "once_per_life": true,
+      "requirements": {
+        "promise_status_min": {
+          "strained": 1
+        }
+      },
+      "presentation_key": "event.room_trace_promise_thread.presentation",
+      "prompt_key": "event.room_trace_promise_thread.prompt",
+      "choices": [
+        {
+          "id": "name_the_thread",
+          "label_key": "choice.name_the_thread",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.room_trace_promise_thread.name",
+          "state_deltas": {
+            "trust": 2,
+            "repair_confidence": 2,
+            "fear": -1
+          },
+          "rule_evidence": {
+            "harm_can_be_repaired": 0.8,
+            "boundaries_can_survive_love": 0.4
+          },
+          "memory_tags": [
+            "room",
+            "promise",
+            "return",
+            "repair"
+          ],
+          "fulfills_promise_id": "return_after_rest",
+          "consequence_key": "consequence.room_trace.promise_named",
+          "callbacks": [],
+          "repairs_tags": [
+            "promise",
+            "return"
+          ]
+        },
+        {
+          "id": "cover_the_thread",
+          "label_key": "choice.cover_the_thread",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.room_trace_promise_thread.cover",
+          "state_deltas": {
+            "comfort": 1,
+            "openness": -1,
+            "resentment": 1
+          },
+          "rule_evidence": {
+            "reasons_can_excuse_harm": 0.6
+          },
+          "memory_tags": [
+            "room",
+            "promise",
+            "avoidance",
+            "control"
+          ],
+          "unresolved": true,
+          "consequence_key": "consequence.room_trace.promise_covered",
+          "callbacks": []
+        },
+        {
+          "id": "leave_thread_visible",
+          "label_key": "choice.leave_thread_visible",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.room_trace_promise_thread.visible",
+          "state_deltas": {
+            "openness": 2,
+            "trust": 1,
+            "autonomy": 1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.6,
+            "care_can_include_choice": 0.4
+          },
+          "memory_tags": [
+            "room",
+            "promise",
+            "attention",
+            "choice"
+          ],
+          "consequence_key": "consequence.room_trace.promise_visible",
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "arrival_name_01",
+      "action_id": "teach",
+      "phase_min": "arrival",
+      "phase_max": "dependency",
+      "once_per_life": true,
+      "presentation_key": "event.arrival_name.presentation",
+      "prompt_key": "event.arrival_name.prompt",
+      "choices": [
+        {
+          "id": "give_name_softly",
+          "label_key": "choice.give_name_softly",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.arrival_name.soft",
+          "state_deltas": {
+            "trust": 1,
+            "attachment": 1,
+            "curiosity": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.25
+          },
+          "memory_tags": [
+            "arrival",
+            "name",
+            "language",
+            "care"
+          ],
+          "consequence_key": "consequence.name.given_softly",
+          "callbacks": []
+        },
+        {
+          "id": "wait_for_name",
+          "label_key": "choice.wait_for_name",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.arrival_name.wait",
+          "state_deltas": {
+            "autonomy": 2,
+            "trust": 1,
+            "curiosity": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.55,
+            "boundaries_can_survive_love": 0.25
+          },
+          "memory_tags": [
+            "arrival",
+            "name",
+            "patience",
+            "choice"
+          ],
+          "consequence_key": "consequence.name.waited",
+          "callbacks": []
+        },
+        {
+          "id": "repeat_name_until_copies",
+          "label_key": "choice.repeat_name_until_copies",
+          "reason_options": [
+            "because_i_said_so",
+            "for_your_own_good"
+          ],
+          "immediate_outcome_key": "outcome.arrival_name.repeat",
+          "state_deltas": {
+            "curiosity": 1,
+            "autonomy": -1,
+            "fear": 1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.35,
+            "reasons_can_excuse_harm": 0.25
+          },
+          "memory_tags": [
+            "arrival",
+            "name",
+            "teaching",
+            "pressure",
+            "imitation"
+          ],
+          "consequence_key": "consequence.name.repeated",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dependency_sleep_01",
+      "action_id": "care",
+      "phase_min": "dependency",
+      "phase_max": "imitation",
+      "once_per_life": true,
+      "presentation_key": "event.dependency_sleep.presentation",
+      "prompt_key": "event.dependency_sleep.prompt",
+      "choices": [
+        {
+          "id": "stay_beside_until_sleep",
+          "label_key": "choice.stay_beside_until_sleep",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.dependency_sleep.stay",
+          "state_deltas": {
+            "comfort": 3,
+            "trust": 2,
+            "fear": -2,
+            "energy": 2
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.4,
+            "harm_can_be_repaired": 0.2
+          },
+          "memory_tags": [
+            "sleep",
+            "presence",
+            "care",
+            "night"
+          ],
+          "consequence_key": "consequence.sleep.stayed",
+          "callbacks": []
+        },
+        {
+          "id": "leave_lamp_on",
+          "label_key": "choice.leave_lamp_on",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.dependency_sleep.lamp",
+          "state_deltas": {
+            "comfort": 2,
+            "autonomy": 1,
+            "fear": -1,
+            "energy": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.45
+          },
+          "memory_tags": [
+            "sleep",
+            "object",
+            "lamp",
+            "choice"
+          ],
+          "consequence_key": "consequence.sleep.lamp",
+          "callbacks": []
+        },
+        {
+          "id": "close_room_for_rest",
+          "label_key": "choice.close_room_for_rest",
+          "reason_options": [
+            "for_your_own_good",
+            "health_emergency"
+          ],
+          "immediate_outcome_key": "outcome.dependency_sleep.close",
+          "state_deltas": {
+            "energy": 3,
+            "fear": 2,
+            "trust": -1,
+            "autonomy": -1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.65
+          },
+          "memory_tags": [
+            "sleep",
+            "door",
+            "control",
+            "protection"
+          ],
+          "consequence_key": "consequence.sleep.closed",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dependency_first_no_01",
+      "action_id": "feed",
+      "phase_min": "dependency",
+      "phase_max": "questioning",
+      "once_per_life": true,
+      "presentation_key": "event.dependency_first_no.presentation",
+      "prompt_key": "event.dependency_first_no.prompt",
+      "choices": [
+        {
+          "id": "respect_the_no",
+          "label_key": "choice.respect_the_no",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.dependency_first_no.respect",
+          "state_deltas": {
+            "trust": 3,
+            "autonomy": 2,
+            "hunger": 2,
+            "fear": -1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.75,
+            "care_can_include_choice": 0.3
+          },
+          "memory_tags": [
+            "food",
+            "no",
+            "boundary",
+            "choice"
+          ],
+          "consequence_key": "consequence.no.respected",
+          "callbacks": []
+        },
+        {
+          "id": "offer_smaller_bite",
+          "label_key": "choice.offer_smaller_bite",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.dependency_first_no.alternative",
+          "state_deltas": {
+            "hunger": -6,
+            "trust": 2,
+            "autonomy": 1
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.8
+          },
+          "memory_tags": [
+            "food",
+            "no",
+            "alternative",
+            "care"
+          ],
+          "consequence_key": "consequence.no.alternative",
+          "callbacks": []
+        },
+        {
+          "id": "override_the_no",
+          "label_key": "choice.override_the_no",
+          "reason_options": [
+            "for_your_own_good",
+            "because_i_said_so"
+          ],
+          "immediate_outcome_key": "outcome.dependency_first_no.override",
+          "state_deltas": {
+            "hunger": -10,
+            "trust": -2,
+            "fear": 2,
+            "autonomy": -2,
+            "resentment": 1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.9,
+            "reasons_can_excuse_harm": 0.25
+          },
+          "memory_tags": [
+            "food",
+            "no",
+            "control",
+            "protection"
+          ],
+          "consequence_key": "consequence.no.overridden",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imitation_preferred_object_01",
+      "action_id": "observe",
+      "phase_min": "imitation",
+      "phase_max": "autonomy",
+      "once_per_life": true,
+      "presentation_key": "event.imitation_preferred_object.presentation",
+      "prompt_key": "event.imitation_preferred_object.prompt",
+      "choices": [
+        {
+          "id": "let_it_keep_object",
+          "label_key": "choice.let_it_keep_object",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.imitation_preferred_object.keep",
+          "state_deltas": {
+            "comfort": 2,
+            "trust": 1,
+            "autonomy": 2
+          },
+          "rule_evidence": {
+            "care_can_include_choice": 0.5,
+            "boundaries_can_survive_love": 0.25
+          },
+          "memory_tags": [
+            "object",
+            "preference",
+            "room",
+            "choice"
+          ],
+          "consequence_key": "consequence.object.kept",
+          "callbacks": []
+        },
+        {
+          "id": "put_it_in_archive",
+          "label_key": "choice.put_it_in_archive",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.imitation_preferred_object.archive",
+          "state_deltas": {
+            "openness": 2,
+            "curiosity": 2,
+            "trust": 1
+          },
+          "rule_evidence": {
+            "harm_can_be_repaired": 0.25,
+            "care_can_include_choice": 0.25
+          },
+          "memory_tags": [
+            "object",
+            "archive",
+            "memory",
+            "room"
+          ],
+          "consequence_key": "consequence.object.archived",
+          "callbacks": []
+        },
+        {
+          "id": "use_object_as_reward",
+          "label_key": "choice.use_object_as_reward",
+          "reason_options": [
+            "because_i_said_so",
+            "for_your_own_good"
+          ],
+          "immediate_outcome_key": "outcome.imitation_preferred_object.reward",
+          "state_deltas": {
+            "comfort": -1,
+            "trust": -1,
+            "resentment": 1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.35,
+            "reasons_can_excuse_harm": 0.35
+          },
+          "memory_tags": [
+            "object",
+            "reward",
+            "control",
+            "attachment"
+          ],
+          "consequence_key": "consequence.object.used_reward",
+          "unresolved": true,
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "questioning_secret_box_01",
+      "action_id": "archive",
+      "phase_min": "questioning",
+      "phase_max": "autonomy",
+      "once_per_life": true,
+      "presentation_key": "event.questioning_secret_box.presentation",
+      "prompt_key": "event.questioning_secret_box.prompt",
+      "choices": [
+        {
+          "id": "ask_before_opening",
+          "label_key": "choice.ask_before_opening",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.questioning_secret_box.ask",
+          "state_deltas": {
+            "trust": 2,
+            "openness": 2,
+            "autonomy": 1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.7,
+            "care_can_include_choice": 0.25
+          },
+          "memory_tags": [
+            "secret",
+            "archive",
+            "boundary",
+            "choice"
+          ],
+          "consequence_key": "consequence.secret.respected",
+          "callbacks": []
+        },
+        {
+          "id": "open_together",
+          "label_key": "choice.open_together",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.questioning_secret_box.together",
+          "state_deltas": {
+            "openness": 3,
+            "curiosity": 2,
+            "trust": 1
+          },
+          "rule_evidence": {
+            "harm_can_be_repaired": 0.25,
+            "care_can_include_choice": 0.35
+          },
+          "memory_tags": [
+            "secret",
+            "archive",
+            "together",
+            "listening"
+          ],
+          "consequence_key": "consequence.secret.opened_together",
+          "callbacks": []
+        },
+        {
+          "id": "open_alone_for_safety",
+          "label_key": "choice.open_alone_for_safety",
+          "reason_options": [
+            "for_your_own_good",
+            "health_emergency"
+          ],
+          "immediate_outcome_key": "outcome.questioning_secret_box.alone",
+          "state_deltas": {
+            "openness": -2,
+            "trust": -2,
+            "fear": 1,
+            "resentment": 1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.75,
+            "reasons_can_excuse_harm": 0.5
+          },
+          "memory_tags": [
+            "secret",
+            "archive",
+            "control",
+            "protection"
+          ],
+          "consequence_key": "consequence.secret.opened_alone",
+          "unresolved": true,
+          "callbacks": [
+            "cb_reverse_protection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autonomy_disobedience_01",
+      "action_id": "discipline",
+      "phase_min": "autonomy",
+      "phase_max": "autonomy",
+      "once_per_life": true,
+      "presentation_key": "event.autonomy_disobedience.presentation",
+      "prompt_key": "event.autonomy_disobedience.prompt",
+      "choices": [
+        {
+          "id": "ask_what_rule_changed",
+          "label_key": "choice.ask_what_rule_changed",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.autonomy_disobedience.ask",
+          "state_deltas": {
+            "curiosity": 2,
+            "trust": 2,
+            "autonomy": 2
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.45,
+            "care_can_include_choice": 0.45
+          },
+          "memory_tags": [
+            "autonomy",
+            "rule",
+            "question",
+            "listening"
+          ],
+          "consequence_key": "consequence.disobedience.asked",
+          "callbacks": []
+        },
+        {
+          "id": "set_limit_clearly",
+          "label_key": "choice.set_limit_clearly",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.autonomy_disobedience.limit",
+          "state_deltas": {
+            "trust": 1,
+            "autonomy": 1,
+            "comfort": 1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.5,
+            "harm_can_be_repaired": 0.25
+          },
+          "memory_tags": [
+            "autonomy",
+            "rule",
+            "boundary",
+            "care"
+          ],
+          "consequence_key": "consequence.disobedience.limit",
+          "callbacks": []
+        },
+        {
+          "id": "punish_until_apology",
+          "label_key": "choice.punish_until_apology",
+          "reason_options": [
+            "because_i_said_so",
+            "for_your_own_good"
+          ],
+          "immediate_outcome_key": "outcome.autonomy_disobedience.punish",
+          "state_deltas": {
+            "trust": -3,
+            "fear": 2,
+            "resentment": 2,
+            "autonomy": -1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.55,
+            "reasons_can_excuse_harm": 0.55
+          },
+          "memory_tags": [
+            "autonomy",
+            "rule",
+            "control",
+            "punishment"
+          ],
+          "consequence_key": "consequence.disobedience.punished",
+          "unresolved": true,
+          "callbacks": []
+        }
+      ]
+    },
+    {
+      "id": "inversion_protection_mirror_01",
+      "action_id": "care",
+      "phase_min": "autonomy",
+      "phase_max": "inversion",
+      "once_per_life": true,
+      "requirements": {
+        "rule_min": {
+          "protection_overrides_consent": 1.8
+        },
+        "memory_query": {
+          "tags_any": [
+            "protection",
+            "control"
+          ],
+          "quotable": true,
+          "max_results": 1
+        }
+      },
+      "memory_quote_query": {
+        "tags_any": [
+          "protection",
+          "control"
+        ],
+        "quotable": true,
+        "max_results": 1
+      },
+      "presentation_key": "event.inversion_protection_mirror.presentation",
+      "prompt_key": "event.inversion_protection_mirror.prompt",
+      "choices": [
+        {
+          "id": "accept_the_rest",
+          "label_key": "choice.accept_the_rest",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.inversion_protection_mirror.accept",
+          "state_deltas": {
+            "comfort": 2,
+            "autonomy": -1,
+            "fear": 1
+          },
+          "rule_evidence": {
+            "protection_overrides_consent": 0.45
+          },
+          "memory_tags": [
+            "inversion",
+            "care",
+            "protection",
+            "symmetry"
+          ],
+          "consequence_key": "consequence.inversion.accepted_rest",
+          "callbacks": []
+        },
+        {
+          "id": "ask_for_choice_back",
+          "label_key": "choice.ask_for_choice_back",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.inversion_protection_mirror.choice_back",
+          "state_deltas": {
+            "trust": 1,
+            "autonomy": 2,
+            "openness": 1
+          },
+          "rule_evidence": {
+            "boundaries_can_survive_love": 0.7,
+            "harm_can_be_repaired": 0.35
+          },
+          "memory_tags": [
+            "inversion",
+            "repair",
+            "boundary",
+            "choice"
+          ],
+          "consequence_key": "consequence.inversion.choice_returned",
+          "repairs_tags": [
+            "protection",
+            "control"
+          ],
+          "callbacks": []
+        },
+        {
+          "id": "name_the_old_rule",
+          "label_key": "choice.name_the_old_rule",
+          "reason_options": [],
+          "immediate_outcome_key": "outcome.inversion_protection_mirror.name_rule",
+          "state_deltas": {
+            "openness": 2,
+            "repair_confidence": 2,
+            "fear": -1
+          },
+          "rule_evidence": {
+            "harm_can_be_repaired": 0.8,
+            "boundaries_can_survive_love": 0.45
+          },
+          "memory_tags": [
+            "inversion",
+            "archive",
+            "repair",
+            "memory"
+          ],
+          "consequence_key": "consequence.inversion.rule_named",
+          "repairs_tags": [
+            "protection",
+            "control"
+          ],
+          "callbacks": []
+        }
+      ]
+    }
+  ]
+}

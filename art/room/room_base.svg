@@ -1,0 +1,9 @@
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160" shape-rendering="crispEdges">
+  <rect width="320" height="160" fill="#10151a"/>
+  <rect x="8" y="10" width="304" height="120" fill="#151e24"/>
+  <rect x="8" y="116" width="304" height="34" fill="#1b2a2d"/>
+  <path d="M8 116H312M24 116V150M56 116V150M88 116V150M120 116V150M152 116V150M184 116V150M216 116V150M248 116V150M280 116V150" stroke="#2b5555" stroke-width="1"/>
+  <path d="M16 22H304M16 44H304M16 66H304M16 88H304" stroke="#20313a" stroke-width="1"/>
+  <rect x="14" y="16" width="292" height="132" fill="none" stroke="#6fb7a8" stroke-width="1"/>
+</svg>

@@ -1,0 +1,15 @@
+*.gd text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.tscn text eol=lf
+*.godot text eol=lf
+*.cfg text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.desktop text eol=lf
+*.xml text eol=lf
+
+*.png binary
+*.ico binary
+*.icns binary
+*.ctex binary

@@ -1,0 +1,16 @@
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="none"/>
+  <rect x="18" y="30" width="28" height="24" fill="#9ed9c6"/>
+  <rect x="14" y="34" width="36" height="16" fill="#bfe6d4"/>
+  <rect x="20" y="18" width="24" height="22" fill="#d7fff0"/>
+  <rect x="16" y="14" width="8" height="8" fill="#bfe6d4"/>
+  <rect x="40" y="14" width="8" height="8" fill="#bfe6d4"/>
+  <rect x="24" y="25" width="4" height="4" fill="#14171d"/>
+  <rect x="36" y="25" width="4" height="4" fill="#14171d"/>
+  <rect x="30" y="34" width="4" height="2" fill="#14171d"/>
+  <rect x="13" y="35" width="4" height="4" fill="#f49d9d"/>
+  <rect x="47" y="35" width="4" height="4" fill="#f49d9d"/>
+  <rect x="20" y="54" width="8" height="4" fill="#7dbfae"/>
+  <rect x="36" y="54" width="8" height="4" fill="#7dbfae"/>
+</svg>

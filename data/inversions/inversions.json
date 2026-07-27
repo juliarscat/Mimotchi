@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "_comment": "Inversions: Mimotchi aplica al jugador una regla que li va ensenyar ell. Cada entrada està lligada a una regla REAL del sistema de memòria; si aquella regla no s'ha après durant la partida, la inversió no pot sortir. La inversió no és sempre negativa: una criatura ben cuidada també retorna respecte, escolta i reparació.",
+  "inversions": [
+    {
+      "id": "inversion_locked_door",
+      "rule_id": "protection_overrides_consent",
+      "min_confidence": 0.45,
+      "phase_min": "questioning",
+      "autonomy_min": 35,
+      "mimotchi_action": "locked_door",
+      "presentation_key": "inversion.locked_door.presentation",
+      "prompt_key": "inversion.locked_door.prompt",
+      "quote_query": {"tags_any": ["protection", "control", "consent"], "quotable": true, "max_results": 2},
+      "responses": [
+        {
+          "id": "accept_it",
+          "label_key": "inversion.response.accept_it",
+          "outcome_key": "inversion.locked_door.outcome.accept",
+          "rule_delta": 0.6,
+          "reciprocity_result": "player_accepted_rule_when_applied_to_self",
+          "state_deltas": {"trust": 2, "autonomy": -2, "reciprocity": 3},
+          "memory_tags": ["inversion", "protection", "acceptance"],
+          "consequence_key": "consequence.inversion.accepted"
+        },
+        {
+          "id": "point_contradiction",
+          "label_key": "inversion.response.point_contradiction",
+          "outcome_key": "inversion.locked_door.outcome.contradiction",
+          "rule_delta": -0.8,
+          "reciprocity_result": "player_rejected_rule_when_applied_to_self",
+          "meta_rule_evidence": {"rules_change_when_applied_to_player": 1.0},
+          "state_deltas": {"openness": 4, "reciprocity": -2, "resentment": 2},
+          "memory_tags": ["inversion", "protection", "double_standard"],
+          "consequence_key": "consequence.inversion.contradiction"
+        },
+        {
+          "id": "justify_the_difference",
+          "label_key": "inversion.response.justify_the_difference",
+          "outcome_key": "inversion.locked_door.outcome.justify",
+          "rule_delta": -0.2,
+          "reciprocity_result": "player_claimed_context_was_different",
+          "rule_evidence": {"reasons_can_excuse_harm": 0.8},
+          "meta_rule_evidence": {"rules_change_when_applied_to_player": 0.5},
+          "state_deltas": {"resentment": 3, "trust": -2},
+          "memory_tags": ["inversion", "reason", "explanation", "double_standard"],
+          "consequence_key": "consequence.inversion.justified",
+          "unresolved": true
+        },
+        {
+          "id": "ask_to_stop",
+          "label_key": "inversion.response.ask_to_stop",
+          "outcome_key": "inversion.locked_door.outcome.stop",
+          "rule_delta": -0.5,
+          "reciprocity_result": "player_asked_creature_to_stop",
+          "rule_evidence": {"boundaries_can_survive_love": 0.7},
+          "state_deltas": {"trust": 1, "autonomy": 2, "fear": 1},
+          "memory_tags": ["inversion", "boundary", "request"],
+          "consequence_key": "consequence.inversion.stopped"
+        },
+        {
+          "id": "name_it_as_harm",
+          "label_key": "inversion.response.name_it_as_harm",
+          "outcome_key": "inversion.locked_door.outcome.repair",
+          "rule_delta": -0.9,
+          "reciprocity_result": "player_named_the_harm_and_owned_it",
+          "rule_evidence": {"harm_can_be_repaired": 1.0, "boundaries_can_survive_love": 0.4},
+          "repairs_tags": ["protection", "control"],
+          "state_deltas": {"trust": 4, "repair_confidence": 6, "openness": 3},
+          "memory_tags": ["inversion", "repair", "protection"],
+          "consequence_key": "consequence.inversion.repaired"
+        }
+      ]
+    },
+    {
+      "id": "inversion_conditional_affection",
+      "rule_id": "conflict_removes_affection",
+      "min_confidence": 0.4,
+      "phase_min": "questioning",
+      "autonomy_min": 30,
+      "mimotchi_action": "withheld_conversation",
+      "presentation_key": "inversion.conditional_affection.presentation",
+      "prompt_key": "inversion.conditional_affection.prompt",
+      "quote_query": {"tags_any": ["conflict", "withdrawal", "absence"], "quotable": true, "max_results": 2},
+      "responses": [
+        {
+          "id": "accept_it",
+          "label_key": "inversion.response.accept_it",
+          "outcome_key": "inversion.conditional_affection.outcome.accept",
+          "rule_delta": 0.7,
+          "reciprocity_result": "player_accepted_rule_when_applied_to_self",
+          "state_deltas": {"attachment": -3, "reciprocity": 2},
+          "memory_tags": ["inversion", "withdrawal", "acceptance"],
+          "consequence_key": "consequence.inversion.accepted"
+        },
+        {
+          "id": "point_contradiction",
+          "label_key": "inversion.response.point_contradiction",
+          "outcome_key": "inversion.conditional_affection.outcome.contradiction",
+          "rule_delta": -0.8,
+          "reciprocity_result": "player_rejected_rule_when_applied_to_self",
+          "meta_rule_evidence": {"rules_change_when_applied_to_player": 1.0},
+          "state_deltas": {"openness": 3, "resentment": 2},
+          "memory_tags": ["inversion", "withdrawal", "double_standard"],
+          "consequence_key": "consequence.inversion.contradiction"
+        },
+        {
+          "id": "name_it_as_harm",
+          "label_key": "inversion.response.name_it_as_harm",
+          "outcome_key": "inversion.conditional_affection.outcome.repair",
+          "rule_delta": -1.0,
+          "reciprocity_result": "player_named_the_harm_and_owned_it",
+          "rule_evidence": {"harm_can_be_repaired": 1.0},
+          "repairs_tags": ["conflict", "withdrawal"],
+          "state_deltas": {"trust": 4, "attachment": 3, "repair_confidence": 6},
+          "memory_tags": ["inversion", "repair", "conflict"],
+          "consequence_key": "consequence.inversion.repaired"
+        },
+        {
+          "id": "ask_to_stop",
+          "label_key": "inversion.response.ask_to_stop",
+          "outcome_key": "inversion.conditional_affection.outcome.stop",
+          "rule_delta": -0.4,
+          "reciprocity_result": "player_asked_creature_to_stop",
+          "state_deltas": {"autonomy": 1, "resentment": 1},
+          "memory_tags": ["inversion", "boundary", "request"],
+          "consequence_key": "consequence.inversion.stopped"
+        }
+      ]
+    },
+    {
+      "id": "inversion_absence_lesson",
+      "rule_id": "safer_to_need_no_one",
+      "min_confidence": 0.4,
+      "phase_min": "autonomy",
+      "autonomy_min": 45,
+      "mimotchi_action": "did_not_answer",
+      "presentation_key": "inversion.absence_lesson.presentation",
+      "prompt_key": "inversion.absence_lesson.prompt",
+      "quote_query": {"tags_any": ["absence", "autonomy", "defence"], "quotable": true, "max_results": 2},
+      "responses": [
+        {
+          "id": "accept_it",
+          "label_key": "inversion.response.accept_it",
+          "outcome_key": "inversion.absence_lesson.outcome.accept",
+          "rule_delta": 0.8,
+          "reciprocity_result": "player_accepted_rule_when_applied_to_self",
+          "state_deltas": {"autonomy": 3, "attachment": -3},
+          "memory_tags": ["inversion", "absence", "acceptance"],
+          "consequence_key": "consequence.inversion.accepted"
+        },
+        {
+          "id": "point_contradiction",
+          "label_key": "inversion.response.point_contradiction",
+          "outcome_key": "inversion.absence_lesson.outcome.contradiction",
+          "rule_delta": -0.7,
+          "reciprocity_result": "player_rejected_rule_when_applied_to_self",
+          "meta_rule_evidence": {"rules_change_when_applied_to_player": 1.0},
+          "state_deltas": {"openness": 3, "resentment": 2},
+          "memory_tags": ["inversion", "absence", "double_standard"],
+          "consequence_key": "consequence.inversion.contradiction"
+        },
+        {
+          "id": "name_it_as_harm",
+          "label_key": "inversion.response.name_it_as_harm",
+          "outcome_key": "inversion.absence_lesson.outcome.repair",
+          "rule_delta": -0.9,
+          "reciprocity_result": "player_named_the_harm_and_owned_it",
+          "rule_evidence": {"harm_can_be_repaired": 1.0, "promises_are_reliable": 0.4},
+          "repairs_tags": ["absence", "promise", "return"],
+          "state_deltas": {"trust": 5, "attachment": 3, "repair_confidence": 7},
+          "memory_tags": ["inversion", "repair", "absence"],
+          "consequence_key": "consequence.inversion.repaired"
+        }
+      ]
+    },
+    {
+      "id": "inversion_offered_repair",
+      "rule_id": "harm_can_be_repaired",
+      "min_confidence": 0.45,
+      "phase_min": "questioning",
+      "autonomy_min": 30,
+      "mimotchi_action": "offered_repair",
+      "presentation_key": "inversion.offered_repair.presentation",
+      "prompt_key": "inversion.offered_repair.prompt",
+      "quote_query": {"tags_any": ["repair", "promise"], "quotable": true, "max_results": 2},
+      "responses": [
+        {
+          "id": "accept_repair",
+          "label_key": "inversion.response.accept_repair",
+          "outcome_key": "inversion.offered_repair.outcome.accept",
+          "rule_delta": 0.8,
+          "reciprocity_result": "player_accepted_care_from_creature",
+          "rule_evidence": {"harm_can_be_repaired": 0.6},
+          "state_deltas": {"trust": 4, "reciprocity": 5, "repair_confidence": 5},
+          "memory_tags": ["inversion", "repair", "reciprocity"],
+          "consequence_key": "consequence.inversion.mutual_repair"
+        },
+        {
+          "id": "deflect_it",
+          "label_key": "inversion.response.deflect_it",
+          "outcome_key": "inversion.offered_repair.outcome.deflect",
+          "rule_delta": -0.5,
+          "reciprocity_result": "player_refused_care_from_creature",
+          "state_deltas": {"reciprocity": -4, "openness": -2},
+          "memory_tags": ["inversion", "repair", "avoidance"],
+          "consequence_key": "consequence.inversion.deflected",
+          "unresolved": true
+        },
+        {
+          "id": "ask_what_it_needs",
+          "label_key": "inversion.response.ask_what_it_needs",
+          "outcome_key": "inversion.offered_repair.outcome.ask",
+          "rule_delta": 0.4,
+          "reciprocity_result": "player_returned_the_question",
+          "rule_evidence": {"care_can_include_choice": 0.7, "boundaries_can_survive_love": 0.3},
+          "state_deltas": {"trust": 3, "reciprocity": 4, "openness": 3},
+          "memory_tags": ["inversion", "listening", "reciprocity"],
+          "consequence_key": "consequence.inversion.listened"
+        }
+      ]
+    },
+    {
+      "id": "inversion_respected_limit",
+      "rule_id": "boundaries_can_survive_love",
+      "min_confidence": 0.45,
+      "phase_min": "autonomy",
+      "autonomy_min": 40,
+      "mimotchi_action": "stated_a_limit",
+      "presentation_key": "inversion.respected_limit.presentation",
+      "prompt_key": "inversion.respected_limit.prompt",
+      "quote_query": {"tags_any": ["boundary", "no", "choice"], "quotable": true, "max_results": 2},
+      "responses": [
+        {
+          "id": "accept_the_limit",
+          "label_key": "inversion.response.accept_the_limit",
+          "outcome_key": "inversion.respected_limit.outcome.accept",
+          "rule_delta": 0.8,
+          "reciprocity_result": "player_accepted_creature_limit",
+          "rule_evidence": {"boundaries_can_survive_love": 0.8},
+          "state_deltas": {"trust": 4, "reciprocity": 4, "autonomy": 3},
+          "memory_tags": ["inversion", "boundary", "acceptance"],
+          "consequence_key": "consequence.inversion.limit_accepted"
+        },
+        {
+          "id": "push_past_it",
+          "label_key": "inversion.response.push_past_it",
+          "outcome_key": "inversion.respected_limit.outcome.push",
+          "rule_delta": -0.9,
+          "reciprocity_result": "player_overrode_creature_limit",
+          "rule_evidence": {"protection_overrides_consent": 0.9},
+          "meta_rule_evidence": {"rules_change_when_applied_to_player": 0.8},
+          "state_deltas": {"trust": -5, "fear": 3, "resentment": 4},
+          "memory_tags": ["inversion", "boundary", "control", "double_standard"],
+          "consequence_key": "consequence.inversion.limit_overridden",
+          "unresolved": true
+        },
+        {
+          "id": "ask_what_it_needs",
+          "label_key": "inversion.response.ask_what_it_needs",
+          "outcome_key": "inversion.respected_limit.outcome.ask",
+          "rule_delta": 0.5,
+          "reciprocity_result": "player_returned_the_question",
+          "rule_evidence": {"care_can_include_choice": 0.7},
+          "state_deltas": {"trust": 3, "openness": 3, "reciprocity": 3},
+          "memory_tags": ["inversion", "listening", "boundary"],
+          "consequence_key": "consequence.inversion.listened"
+        }
+      ]
+    }
+  ]
+}

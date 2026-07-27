@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "_comment": "Com interpreta Mimotchi que el jugador hagi marxat. L'absència no és sempre abandonament: el mateix nombre d'hores pot ensenyar coses oposades segons què es va prometre, en quin estat va quedar la criatura i què va passar en tornar. Les interpretacions es proven en ordre i guanya la primera que encaixi, així que van de la més específica a la més general.",
+  "interpretations": [
+    {
+      "id": "space_respected",
+      "_why": "La criatura havia demanat estar sola i el jugador ho va respectar sense castigar-la després.",
+      "conditions": {
+        "creature_requested_space": true,
+        "max_overdue_ratio": 2.0,
+        "recent_conflict": false
+      },
+      "rule_evidence": {
+        "asking_for_space_is_safe": 0.9,
+        "boundaries_can_survive_love": 0.4
+      },
+      "state_deltas": {"trust": 3, "autonomy": 2, "comfort": 2, "fear": -2},
+      "reaction_key": "absence.reaction.space_respected",
+      "consequence_key": "consequence.absence.space_respected",
+      "memory_tags": ["absence", "space", "boundary", "respect"]
+    },
+    {
+      "id": "affection_withdrawn",
+      "_why": "El jugador va marxar just després d'un conflicte i no ho ha reparat.",
+      "conditions": {
+        "recent_conflict": true,
+        "min_hours": 8
+      },
+      "rule_evidence": {
+        "conflict_removes_affection": 1.0,
+        "safer_to_need_no_one": 0.3
+      },
+      "state_deltas": {"trust": -5, "fear": 4, "attachment": -3, "resentment": 4},
+      "reaction_key": "absence.reaction.affection_withdrawn",
+      "consequence_key": "consequence.absence.affection_withdrawn",
+      "memory_tags": ["absence", "conflict", "withdrawal"],
+      "unresolved": true
+    },
+    {
+      "id": "promise_broken",
+      "_why": "Va prometre tornar en un moment concret i ha arribat molt més tard.",
+      "conditions": {
+        "announced": true,
+        "min_overdue_ratio": 2.0
+      },
+      "rule_evidence": {
+        "promises_reassure_not_describe": 1.0,
+        "harm_can_be_repaired": -0.2
+      },
+      "state_deltas": {"trust": -6, "autonomy": 3, "resentment": 3},
+      "reaction_key": "absence.reaction.promise_broken",
+      "consequence_key": "consequence.absence.promise_broken",
+      "memory_tags": ["absence", "promise", "return", "broken"],
+      "unresolved": true
+    },
+    {
+      "id": "reliable_return",
+      "_why": "Va anunciar l'absència, va dir quan tornaria i ha tornat dins d'un marge raonable.",
+      "conditions": {
+        "announced": true,
+        "max_overdue_ratio": 1.35
+      },
+      "rule_evidence": {
+        "promises_are_reliable": 1.0,
+        "harm_can_be_repaired": 0.2
+      },
+      "state_deltas": {"trust": 6, "fear": -4, "comfort": 3, "attachment": 2},
+      "reaction_key": "absence.reaction.reliable_return",
+      "consequence_key": "consequence.absence.reliable_return",
+      "memory_tags": ["absence", "promise", "return", "kept"]
+    },
+    {
+      "id": "asking_does_not_help",
+      "_why": "La criatura havia demanat companyia i el jugador va marxar igualment.",
+      "conditions": {
+        "creature_requested_company": true,
+        "min_hours": 10
+      },
+      "rule_evidence": {
+        "needs_do_not_change_others": 1.0,
+        "safer_to_need_no_one": 0.4
+      },
+      "state_deltas": {"trust": -3, "autonomy": 4, "attachment": -2},
+      "reaction_key": "absence.reaction.asking_does_not_help",
+      "consequence_key": "consequence.absence.asking_does_not_help",
+      "memory_tags": ["absence", "need", "company", "unanswered"],
+      "unresolved": true
+    },
+    {
+      "id": "defensive_independence",
+      "_why": "Absència llarga i imprevista amb poca confiança acumulada: se n'ha sortit sola perquè no li quedava alternativa.",
+      "conditions": {
+        "announced": false,
+        "min_hours": 36,
+        "max_trust": 45
+      },
+      "rule_evidence": {
+        "safer_to_need_no_one": 1.2,
+        "needs_do_not_change_others": 0.3
+      },
+      "state_deltas": {"autonomy": 7, "trust": -4, "attachment": -3},
+      "reaction_key": "absence.reaction.defensive_independence",
+      "consequence_key": "consequence.absence.defensive_independence",
+      "memory_tags": ["absence", "autonomy", "defence"],
+      "unresolved": true
+    },
+    {
+      "id": "safe_autonomy",
+      "_why": "Absència llarga però anunciada, amb prou confiança acumulada: va poder estar sola sense sentir-se abandonada.",
+      "conditions": {
+        "announced": true,
+        "min_hours": 24,
+        "min_trust": 55
+      },
+      "rule_evidence": {
+        "alone_is_not_abandoned": 1.1,
+        "care_can_include_choice": 0.3
+      },
+      "state_deltas": {"autonomy": 6, "trust": 2, "comfort": 1},
+      "reaction_key": "absence.reaction.safe_autonomy",
+      "consequence_key": "consequence.absence.safe_autonomy",
+      "memory_tags": ["absence", "autonomy", "trust"]
+    },
+    {
+      "id": "unannounced_absence",
+      "_why": "Cas per defecte: va marxar sense dir res i ha tornat. Encara no vol dir abandonament.",
+      "conditions": {},
+      "rule_evidence": {
+        "alone_is_not_abandoned": 0.3,
+        "safer_to_need_no_one": 0.3
+      },
+      "state_deltas": {"autonomy": 2, "comfort": -1},
+      "reaction_key": "absence.reaction.unannounced",
+      "consequence_key": "consequence.absence.unannounced",
+      "memory_tags": ["absence", "silence"]
+    }
+  ]
+}

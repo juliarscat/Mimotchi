@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "project_n1.save.schema.json",
+  "title": "Project N1 Save",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "game",
+    "clock",
+    "creature",
+    "memory",
+    "generation"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "game": {
+      "type": "object"
+    },
+    "clock": {
+      "type": "object",
+      "required": [
+        "mode",
+        "last_seen_unix",
+        "last_simulated_unix",
+        "highest_seen_unix"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "REALTIME",
+            "CARTRIDGE",
+            "HYBRID",
+            "DEBUG"
+          ]
+        },
+        "last_seen_unix": {
+          "type": "integer"
+        },
+        "last_simulated_unix": {
+          "type": "integer"
+        },
+        "highest_seen_unix": {
+          "type": "integer"
+        },
+        "clock_anomaly_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "creature": {
+      "type": "object"
+    },
+    "memory": {
+      "type": "object",
+      "required": [
+        "episodes",
+        "learned_rules",
+        "phrases",
+        "promises"
+      ],
+      "properties": {
+        "episodes": {
+          "type": "array"
+        },
+        "learned_rules": {
+          "type": "object"
+        },
+        "phrases": {
+          "type": "array"
+        },
+        "promises": {
+          "type": "array"
+        },
+        "consequences": {
+          "type": "array"
+        }
+      }
+    },
+    "generation": {
+      "type": "object"
+    },
+    "settings": {
+      "type": "object"
+    },
+    "narrative": {
+      "type": "object",
+      "properties": {
+        "seen_events": {
+          "type": "array"
+        },
+        "completed_events": {
+          "type": "array"
+        },
+        "seen_behaviours": {
+          "type": "array"
+        },
+        "last_minigame_id": {
+          "type": "string"
+        },
+        "minigame_counts": {
+          "type": "object"
+        },
+        "phase_flags": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

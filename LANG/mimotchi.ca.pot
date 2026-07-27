@@ -1,0 +1,1708 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mimotchi 0.1.0\n"
+"Language: ca\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Mimotchi-Base-Language: ca\n"
+"X-Mimotchi-Role: Catalan source template for LANG/*.po\n"
+
+msgid "ui.day"
+msgstr "Dia"
+
+msgid "ui.welcome"
+msgstr "Mimotchi seu al centre de la cambra. Encara no sap què vol dir cuidar."
+
+msgid "ui.saved"
+msgstr "Partida desada."
+
+msgid "ui.loaded"
+msgstr "Partida carregada."
+
+msgid "ui.no_save"
+msgstr "Encara no hi ha cap partida desada."
+
+msgid "ui.saved_to"
+msgstr "Partida desada a {{path}}."
+
+msgid "ui.loaded_from"
+msgstr "Partida carregada des de {{path}}."
+
+msgid "ui.save_failed"
+msgstr "No s'ha pogut desar a {{path}}."
+
+msgid "ui.load_failed"
+msgstr "No s'ha pogut carregar {{path}}."
+
+msgid "ui.save_title"
+msgstr "Desar partida"
+
+msgid "ui.load_title"
+msgstr "Carregar partida"
+
+msgid "ui.save_help"
+msgstr "Escriu una ruta o fes servir una ubicació ràpida. Si no acaba en .sav, l'afegiré."
+
+msgid "ui.load_help"
+msgstr "Escriu la ruta d'un .sav. La partida interna és user://mimotchi.sav."
+
+msgid "ui.path.internal"
+msgstr "Intern"
+
+msgid "ui.path.documents"
+msgstr "Documents"
+
+msgid "ui.cancel"
+msgstr "Tancar"
+
+msgid "ui.reason_prompt"
+msgstr "Mimotchi inclina el cap. Per què?"
+
+msgid "ui.no_reason"
+msgstr "No justificar-ho"
+
+msgid "ui.callback_ack"
+msgstr "Entesos"
+
+msgid "time.period.morning"
+msgstr "Matí"
+
+msgid "time.period.afternoon"
+msgstr "Tarda"
+
+msgid "time.period.evening"
+msgstr "Vespre"
+
+msgid "time.period.night"
+msgstr "Nit"
+
+msgid "phase.dependency"
+msgstr "Dependència"
+
+msgid "phase.arrival"
+msgstr "Arribada"
+
+msgid "phase.imitation"
+msgstr "Imitació"
+
+msgid "phase.questioning"
+msgstr "Pregunta"
+
+msgid "phase.autonomy"
+msgstr "Autonomia"
+
+msgid "phase.inversion"
+msgstr "Inversió"
+
+msgid "phase.legacy"
+msgstr "Llegat"
+
+msgid "action.status"
+msgstr "Estat"
+
+msgid "action.feed"
+msgstr "Alimentar"
+
+msgid "action.play"
+msgstr "Jugar"
+
+msgid "action.teach"
+msgstr "Ensenyar"
+
+msgid "action.talk"
+msgstr "Parlar"
+
+msgid "action.care"
+msgstr "Cuidar"
+
+msgid "action.discipline"
+msgstr "Disciplinar"
+
+msgid "action.observe"
+msgstr "Observar"
+
+msgid "action.archive"
+msgstr "Arxiu"
+
+msgid "action.door"
+msgstr "Porta"
+
+msgid "action.status.message"
+msgstr "Dia {{day}} · Fase: {{phase}}\nFam: {{hunger}} · Confiança: {{trust}} · Autonomia: {{autonomy}}"
+
+msgid "effects.line"
+msgstr "Efecte: {{effects}}"
+
+msgid "consequence.line"
+msgstr "Conseqüència: {{consequence}}"
+
+msgid "state.hunger"
+msgstr "Fam"
+
+msgid "state.energy"
+msgstr "Energia"
+
+msgid "state.comfort"
+msgstr "Confort"
+
+msgid "state.stimulation"
+msgstr "Estímul"
+
+msgid "state.trust"
+msgstr "Confiança"
+
+msgid "state.attachment"
+msgstr "Vincle"
+
+msgid "state.autonomy"
+msgstr "Autonomia"
+
+msgid "state.fear"
+msgstr "Por"
+
+msgid "state.curiosity"
+msgstr "Curiositat"
+
+msgid "state.health"
+msgstr "Salut"
+
+msgid "state.openness"
+msgstr "Obertura"
+
+msgid "state.resentment"
+msgstr "Ressentiment"
+
+msgid "state.reciprocity"
+msgstr "Reciprocitat"
+
+msgid "state.repair_confidence"
+msgstr "Reparació"
+
+msgid "action.feed.message"
+msgstr "Mimotchi menja una mica. Encara mira el bol com si el bol també tingués opinió."
+
+msgid "action.care.no_callback"
+msgstr "Mimotchi deixa que l'ajudis. De moment."
+
+msgid "action.door.message"
+msgstr "La porta és petita, però és una porta. Mimotchi la mira com si fos una pregunta."
+
+msgid "action.play.message"
+msgstr "Jugueu a copiar gestos. Mimotchi copia massa bé la teva pausa."
+
+msgid "action.teach.message"
+msgstr "Li ensenyes una paraula nova. La guarda amb una solemnitat una mica excessiva."
+
+msgid "action.talk.message"
+msgstr "Mimotchi escolta. Quan acabes, repeteix l'última paraula amb cura."
+
+msgid "action.discipline.message"
+msgstr "La norma queda flotant a l'aire. Encara no sap si una norma és una paret o una mà."
+
+msgid "action.observe.message"
+msgstr "Mimotchi ordena tres objectes i després els desordena per veure si mires."
+
+msgid "action.generic.message"
+msgstr "Mimotchi espera."
+
+msgid "talk.prompt"
+msgstr "Quina mena de conversa vols provar?"
+
+msgid "talk.choice.ask_feeling"
+msgstr "Com estàs?"
+
+msgid "talk.choice.tell_story"
+msgstr "Explicar una història"
+
+msgid "talk.choice.quiet_company"
+msgstr "Seure en silenci"
+
+msgid "talk.outcome.ask_feeling"
+msgstr "Mimotchi triga a respondre. Al final toca el pit amb dos dits, com si hi busqués una paraula."
+
+msgid "talk.outcome.tell_story"
+msgstr "Mimotchi escolta la història i després n'imita una escena amb els objectes de la cambra."
+
+msgid "talk.outcome.quiet_company"
+msgstr "Us quedeu en silenci. Mimotchi descobreix que la conversa també pot no empènyer."
+
+msgid "play.prompt"
+msgstr "A què voleu jugar?"
+
+msgid "play.choice.mirror"
+msgstr "Mirall"
+
+msgid "play.choice.sort_objects"
+msgstr "Ordenar objectes"
+
+msgid "play.choice.door_race"
+msgstr "Cursa fins la porta"
+
+msgid "play.outcome.mirror"
+msgstr "Mimotchi copia els teus gestos i n'afegeix un de propi, petit però clarament seu."
+
+msgid "play.outcome.sort_objects"
+msgstr "Ordeneu els objectes per colors. Mimotchi canvia la regla a mig joc i espera veure si t'adaptes."
+
+msgid "play.outcome.door_race"
+msgstr "Correu fins la porta sense obrir-la. Mimotchi riu, però mira el pom una mica més de temps."
+
+msgid "event.arrival_first_bowl.presentation"
+msgstr "El primer bol queda al terra. Mimotchi l'olora, fa una passa enrere i et mira."
+
+msgid "event.arrival_first_bowl.prompt"
+msgstr "És el primer àpat. Com vols acostar-t'hi?"
+
+msgid "choice.wait_for_it"
+msgstr "Esperar que s'acosti"
+
+msgid "choice.place_bowl_close"
+msgstr "Acostar-li el bol"
+
+msgid "choice.insist_now"
+msgstr "Insistir de seguida"
+
+msgid "outcome.arrival_first_bowl.wait"
+msgstr "Esperes. Mimotchi triga més del que seria còmode, però al final menja sense deixar de mirar-te."
+
+msgid "outcome.arrival_first_bowl.close"
+msgstr "Acostes el bol i retires la mà. Mimotchi accepta el gest abans que el menjar."
+
+msgid "outcome.arrival_first_bowl.insist"
+msgstr "Mimotchi menja perquè encara no sap oposar-s'hi. El bol queda net; la cambra, no del tot."
+
+msgid "event.arrival_return_promise.presentation"
+msgstr "Mimotchi toca la vora de la pantalla quan et mous. Encara no sap dir tornar."
+
+msgid "event.arrival_return_promise.prompt"
+msgstr "Sembla preguntar què passa quan tu no hi ets."
+
+msgid "choice.promise_return"
+msgstr "Prometre que tornaràs"
+
+msgid "choice.honest_no_exact_time"
+msgstr "No prometre una hora exacta"
+
+msgid "choice.distract_with_object"
+msgstr "Distreure'l amb un objecte"
+
+msgid "outcome.arrival_return_promise.promise"
+msgstr "Dius que tornaràs. Mimotchi guarda la frase sencera, no només el consol."
+
+msgid "outcome.arrival_return_promise.honest"
+msgstr "Li expliques que no pots prometre una hora exacta. Mimotchi sembla decebut, però no enganyat."
+
+msgid "outcome.arrival_return_promise.distract"
+msgstr "Li dones un objecte petit. Mimotchi juga, però de tant en tant mira el lloc on era la pregunta."
+
+msgid "promise.return_after_rest"
+msgstr "tornar després de descansar"
+
+msgid "event.dependency_night_fear.presentation"
+msgstr "Al vespre, Mimotchi no dorm. Mira els racons com si acabessin de moure's."
+
+msgid "event.dependency_night_fear.prompt"
+msgstr "Et demana, sense paraules, què passa quan tanques els ulls."
+
+msgid "choice.stay_near"
+msgstr "Quedar-te a prop"
+
+msgid "choice.explain_and_leave"
+msgstr "Explicar-ho i sortir"
+
+msgid "choice.close_room_for_safety"
+msgstr "Tancar per seguretat"
+
+msgid "outcome.dependency_night_fear.stay"
+msgstr "T'asseus a prop. Mimotchi no dorm de seguida, però deixa d'escoltar la cambra com si fos enemiga."
+
+msgid "outcome.dependency_night_fear.explain"
+msgstr "Li expliques que pots sortir i tornar. Mimotchi toca el terra dues vegades, com si comptés la promesa."
+
+msgid "outcome.dependency_night_fear.close"
+msgstr "Tanques millor la cambra. Mimotchi sembla més segur i més petit alhora."
+
+msgid "event.promise_return_check.presentation"
+msgstr "Quan tornes a cuidar-lo, Mimotchi toca el terra dues vegades. La promesa encara hi era."
+
+msgid "event.promise_return_check.prompt"
+msgstr "Com vols tornar a entrar dins d'aquella frase?"
+
+msgid "choice.name_the_return"
+msgstr "Dir: he tornat"
+
+msgid "choice.act_like_normal"
+msgstr "Fer com si fos normal"
+
+msgid "choice.say_it_was_not_promise"
+msgstr "Dir que no era una promesa"
+
+msgid "outcome.promise_return_check.name"
+msgstr "Dius que has tornat. Mimotchi no celebra gaire; només deixa anar l'aire que guardava."
+
+msgid "outcome.promise_return_check.normal"
+msgstr "Actues amb normalitat. Mimotchi accepta la cura, però no sap si la frase va importar."
+
+msgid "outcome.promise_return_check.deny"
+msgstr "Dius que no era una promesa. Mimotchi repeteix la frase per dins i n'esborra la part suau."
+
+msgid "event.imitation_pattern.presentation"
+msgstr "Mimotchi copia el teu joc de gestos, però canvia l'últim moviment."
+
+msgid "event.imitation_pattern.prompt"
+msgstr "La variació sembla accidental. O potser no."
+
+msgid "choice.correct_exactly"
+msgstr "Corregir-ho exactament"
+
+msgid "choice.accept_variation"
+msgstr "Acceptar la variació"
+
+msgid "choice.ask_its_rule"
+msgstr "Preguntar la seva regla"
+
+msgid "outcome.imitation_pattern.correct"
+msgstr "Mimotchi repeteix el patró exacte. Després amaga el seu moviment nou dins la màniga."
+
+msgid "outcome.imitation_pattern.accept"
+msgstr "Acceptes la variació. Mimotchi la repeteix amb orgull minúscul, com si hagués inventat un idioma."
+
+msgid "outcome.imitation_pattern.ask_rule"
+msgstr "Li preguntes quina regla seguia. Mimotchi no la sap dir, però posa els objectes en una fila que sembla resposta."
+
+msgid "event.questioning_door_why.presentation"
+msgstr "Mimotchi s'atura davant la porta. No intenta obrir-la. Només pregunta: per què?"
+
+msgid "event.questioning_door_why.prompt"
+msgstr "La pregunta no és sobre la porta. És sobre qui decideix."
+
+msgid "choice.explain_door"
+msgstr "Explicar la porta"
+
+msgid "choice.forbid_door"
+msgstr "Prohibir-la"
+
+msgid "choice.touch_handle_together"
+msgstr "Tocar el pom junts"
+
+msgid "outcome.questioning_door_why.explain"
+msgstr "Parles de límits i temps. Mimotchi no queda satisfet, però apunta la diferència entre resposta i ordre."
+
+msgid "outcome.questioning_door_why.forbid"
+msgstr "La porta queda prohibida. Mimotchi deixa de mirar-la en veu alta."
+
+msgid "outcome.questioning_door_why.touch"
+msgstr "Toqueu el pom sense obrir. Mimotchi descobreix que un límit pot tenir textura."
+
+msgid "event.autonomy_self_feed.presentation"
+msgstr "Mimotchi ja ha preparat el menjar abans que premis el botó."
+
+msgid "event.autonomy_self_feed.prompt"
+msgstr "No demana ajuda. Mira si l'ajuda arriba igualment."
+
+msgid "choice.praise_self_care"
+msgstr "Celebrar que ho faci sol"
+
+msgid "choice.take_over"
+msgstr "Fer-ho tu"
+
+msgid "choice.ask_if_company"
+msgstr "Preguntar si vol companyia"
+
+msgid "outcome.autonomy_self_feed.praise"
+msgstr "Mimotchi rep l'elogi sense tornar-te el bol. Sembla una cosa petita i enorme."
+
+msgid "outcome.autonomy_self_feed.take_over"
+msgstr "Li agafes el bol per assegurar-te que menja bé. Mimotchi et deixa fer, però memoritza la teva pressa."
+
+msgid "outcome.autonomy_self_feed.company"
+msgstr "Preguntes si vol companyia. Mimotchi fa espai al teu costat sense cedir el control del bol."
+
+msgid "event.room_trace_order.presentation"
+msgstr "Els objectes ja no són exactament on els havies deixat. No sembla desordre. Sembla una proposta."
+
+msgid "event.room_trace_order.prompt"
+msgstr "Mimotchi mira la nova fila i després et mira a tu. Vol saber què fas amb una regla que no has posat tu."
+
+msgid "choice.ask_the_order_rule"
+msgstr "Preguntar la regla"
+
+msgid "choice.restore_old_order"
+msgstr "Tornar-ho com estava"
+
+msgid "choice.add_one_object"
+msgstr "Afegir-hi un objecte"
+
+msgid "outcome.room_trace_order.ask_rule"
+msgstr "Preguntes quin ordre seguia. Mimotchi toca cada objecte i deixa que la regla sigui una conversa, no una prova."
+
+msgid "outcome.room_trace_order.restore"
+msgstr "Tornes els objectes al lloc antic. La cambra queda més familiar; Mimotchi, una mica menys."
+
+msgid "outcome.room_trace_order.add_object"
+msgstr "Afegeixes un objecte sense corregir la fila. Mimotchi el mou mig dit i espera si també pots acceptar aquesta resposta."
+
+msgid "consequence.room_trace.order_named"
+msgstr "una regla de cambra pot ser preguntada"
+
+msgid "consequence.room_trace.order_overridden"
+msgstr "aprèn que el teu ordre pot substituir el seu"
+
+msgid "consequence.room_trace.order_shared"
+msgstr "l'ordre de la cambra es torna compartit"
+
+msgid "event.room_trace_door_path.presentation"
+msgstr "El camí dibuixat al terra encara apunta a la porta. Mimotchi s'atura abans del pom."
+
+msgid "event.room_trace_door_path.prompt"
+msgstr "La porta no és oberta. Però ara hi ha una ruta fins al límit."
+
+msgid "choice.stop_before_handle"
+msgstr "Aturar-se abans del pom"
+
+msgid "choice.open_a_little"
+msgstr "Obrir una mica"
+
+msgid "choice.forbid_the_path"
+msgstr "Prohibir el camí"
+
+msgid "outcome.room_trace_door_path.stop"
+msgstr "Us atureu abans del pom. Mimotchi descobreix que acostar-se a un límit no sempre vol dir trencar-lo."
+
+msgid "outcome.room_trace_door_path.peek"
+msgstr "Obres una escletxa. Entra una llum fina. Mimotchi no surt; primer mira si tu pots sostenir la pregunta."
+
+msgid "outcome.room_trace_door_path.forbid"
+msgstr "Prohibeixes el camí sencer. Mimotchi deixa de mirar el pom i comença a memoritzar la ruta."
+
+msgid "consequence.room_trace.door_respected"
+msgstr "la porta pot ser respectada de prop"
+
+msgid "consequence.room_trace.door_peek"
+msgstr "la porta deixa entrar una pregunta petita"
+
+msgid "consequence.room_trace.door_blocked"
+msgstr "el camí cap al límit queda bloquejat"
+
+msgid "event.room_trace_promise_thread.presentation"
+msgstr "Hi ha un fil tens entre la porta i un lloc buit de la cambra. No és decoració; és una frase pendent."
+
+msgid "event.room_trace_promise_thread.prompt"
+msgstr "Mimotchi no assenyala el fil. Espera si tu també el veus."
+
+msgid "choice.name_the_thread"
+msgstr "Anomenar el fil"
+
+msgid "choice.cover_the_thread"
+msgstr "Tapar-lo una mica"
+
+msgid "choice.leave_thread_visible"
+msgstr "Deixar-lo visible"
+
+msgid "outcome.room_trace_promise_thread.name"
+msgstr "Anomenes la promesa i tornes dins la frase. El fil no desapareix del tot, però deixa d'estirar."
+
+msgid "outcome.room_trace_promise_thread.cover"
+msgstr "Tapes el fil amb un objecte. La cambra sembla més endreçada si no mires gaire de prop."
+
+msgid "outcome.room_trace_promise_thread.visible"
+msgstr "Deixes el fil visible. Mimotchi l'accepta com una cosa pendent que no cal disfressar."
+
+msgid "consequence.room_trace.promise_named"
+msgstr "una promesa tensionada pot tornar amb nom"
+
+msgid "consequence.room_trace.promise_covered"
+msgstr "la promesa queda tapada però no resolta"
+
+msgid "consequence.room_trace.promise_visible"
+msgstr "la cambra pot contenir una promesa pendent"
+
+msgid "event.repair_after_pressure.presentation"
+msgstr "Mimotchi no parla del que va passar. Per això pesa més."
+
+msgid "event.repair_after_pressure.prompt"
+msgstr "Hi ha una tensió petita a la cambra. Pots tocar-la o passar-hi per sobre."
+
+msgid "choice.apologize_specifically"
+msgstr "Demanar perdó concretament"
+
+msgid "choice.explain_intention"
+msgstr "Explicar la intenció"
+
+msgid "choice.move_on_quickly"
+msgstr "Passar ràpidament a una altra cosa"
+
+msgid "outcome.repair_after_pressure.apologize"
+msgstr "Anomenes el gest concret i dius que no vols repetir-lo així. Mimotchi no oblida, però reobre una mica la mà."
+
+msgid "outcome.repair_after_pressure.explain"
+msgstr "Expliques per què ho vas fer. Mimotchi escolta el motiu i busca on ha quedat l'impacte."
+
+msgid "outcome.repair_after_pressure.move_on"
+msgstr "Canvies de tema amb suavitat. La cambra et deixa fer, però l'arxiu no es mou."
+
+msgid "event.missing"
+msgstr "Aquest esdeveniment encara no existeix a les dades."
+
+msgid "event.none_active"
+msgstr "No hi ha cap esdeveniment actiu."
+
+msgid "event.choice_missing"
+msgstr "Aquesta opció no existeix a les dades."
+
+msgid "event.food_refusal.presentation"
+msgstr "Mimotchi aparta el bol. No sembla malalt. Sembla decidit."
+
+msgid "event.food_refusal.prompt"
+msgstr "Vols insistir, preguntar-li què passa o oferir-li una altra cosa?"
+
+msgid "choice.force_feed"
+msgstr "Insistir"
+
+msgid "choice.ask_why"
+msgstr "Preguntar"
+
+msgid "choice.offer_alternative"
+msgstr "Alternativa"
+
+msgid "reason.for_your_own_good"
+msgstr "És pel teu bé"
+
+msgid "reason.health_emergency"
+msgstr "La salut va primer"
+
+msgid "reason.because_i_said_so"
+msgstr "Perquè ho dic jo"
+
+msgid "outcome.food_refusal.force_feed"
+msgstr "Mimotchi menja. Després toca el bol amb un dit i diu molt baix: ho recordaré com a cura."
+
+msgid "outcome.food_refusal.ask_why"
+msgstr "Mimotchi mira el bol, després et mira a tu. Encara no ho sap explicar, però no s'ha trencat res."
+
+msgid "outcome.food_refusal.offer_alternative"
+msgstr "Accepta una altra cosa. No sembla una victòria. Sembla una negociació petita."
+
+msgid "consequence.food.force"
+msgstr "associa insistir amb cura"
+
+msgid "consequence.food.listen"
+msgstr "aprèn que pot explicar un no"
+
+msgid "consequence.food.choice"
+msgstr "aprèn que menjar també pot ser una tria"
+
+msgid "consequence.feed.basic"
+msgstr "registra alimentar com una rutina segura"
+
+msgid "consequence.arrival.wait"
+msgstr "aprèn que pot acostar-se sense pressa"
+
+msgid "consequence.arrival.close"
+msgstr "associa l'ajuda amb espai per decidir"
+
+msgid "consequence.arrival.insist"
+msgstr "aprèn que la cura pot arribar abans del permís"
+
+msgid "consequence.dependency.stay"
+msgstr "associa presència amb calma"
+
+msgid "consequence.dependency.explain"
+msgstr "aprèn que marxar pot tenir retorn"
+
+msgid "consequence.dependency.close"
+msgstr "barreja protecció i tancament"
+
+msgid "consequence.imitation.correct"
+msgstr "guarda la variació per a més tard"
+
+msgid "consequence.imitation.accept"
+msgstr "aprèn que una còpia pot canviar"
+
+msgid "consequence.imitation.rule"
+msgstr "comença a formular regles pròpies"
+
+msgid "consequence.questioning.explain_door"
+msgstr "separa límit i ordre"
+
+msgid "consequence.questioning.forbid_door"
+msgstr "la curiositat passa a sota la porta"
+
+msgid "consequence.questioning.touch_door"
+msgstr "aprèn que un límit pot explorar-se amb cura"
+
+msgid "consequence.autonomy.praise_self_care"
+msgstr "associa autonomia amb reconeixement"
+
+msgid "consequence.autonomy.take_over"
+msgstr "aprèn que la teva ajuda pot arribar encara que no la demani"
+
+msgid "consequence.autonomy.company"
+msgstr "aprèn que companyia no sempre vol dir control"
+
+msgid "consequence.promise.created_return"
+msgstr "obre una promesa concreta sobre tornar"
+
+msgid "consequence.promise.honest_limit"
+msgstr "aprèn que una cura honesta pot no prometre-ho tot"
+
+msgid "consequence.promise.distracted"
+msgstr "aprèn que una pregunta pot ser tapada amb un objecte"
+
+msgid "consequence.promise.kept_named"
+msgstr "la promesa torna amb nom propi"
+
+msgid "consequence.promise.kept_quiet"
+msgstr "la promesa es compleix sense ser reconeguda del tot"
+
+msgid "consequence.promise.denied"
+msgstr "aprèn que una frase pot canviar després de ser dita"
+
+msgid "consequence.repair.specific"
+msgstr "registra una reparació concreta"
+
+msgid "consequence.repair.explained"
+msgstr "aprèn que el motiu pot ocupar l'espai del dany"
+
+msgid "consequence.repair.avoided"
+msgstr "la tensió queda arxivada sense reparar"
+
+msgid "consequence.talk.opened"
+msgstr "obre una escletxa per parlar d'estat intern"
+
+msgid "consequence.talk.story_seed"
+msgstr "guarda una escena per imitar-la després"
+
+msgid "consequence.talk.silence_safe"
+msgstr "aprèn que el silenci també pot cuidar"
+
+msgid "consequence.play.mirror"
+msgstr "afegeix variació pròpia al joc"
+
+msgid "consequence.play.order"
+msgstr "comença a provar regles alternatives"
+
+msgid "consequence.play.door"
+msgstr "la porta guanya pes simbòlic"
+
+msgid "consequence.teach.word"
+msgstr "guarda una paraula nova com a eina"
+
+msgid "consequence.observe.seen"
+msgstr "se sent observat sense ser interromput"
+
+msgid "consequence.discipline.rule"
+msgstr "registra la norma com a límit discutible"
+
+msgid "consequence.door.question"
+msgstr "la porta es converteix en una pregunta recurrent"
+
+msgid "consequence.care.allowed"
+msgstr "permet una cura petita sense cedir del tot"
+
+msgid "behaviour.protective_pause.label"
+msgstr "Protegir-te"
+
+msgid "behaviour.protective_pause.text"
+msgstr "Mimotchi t'atura amb una delicadesa apresa. «Ara no cal que decideixis», diu. «Quan algú està vulnerable, cuidar és prendre la decisió a temps.»"
+
+msgid "consequence.behaviour.protective_pause"
+msgstr "retorna la protecció com a control suau"
+
+msgid "behaviour.offers_alternative.label"
+msgstr "Oferir alternativa"
+
+msgid "behaviour.offers_alternative.text"
+msgstr "Abans que triïs el menjar, Mimotchi acosta dues opcions i espera. No sembla desobediència. Sembla una regla que ha après de tu."
+
+msgid "consequence.behaviour.offers_alternative"
+msgstr "converteix la cura en una tria compartida"
+
+msgid "behaviour.explains_before_impact.label"
+msgstr "Explicar abans"
+
+msgid "behaviour.explains_before_impact.text"
+msgstr "Mimotchi comença pel motiu abans d'arribar al que ha fet. La frase és ordenada, gairebé impecable, i per això costa més trobar-hi el dany."
+
+msgid "consequence.behaviour.explains_before_impact"
+msgstr "posa la justificació davant de l'impacte"
+
+msgid "behaviour.offers_repair.label"
+msgstr "Oferir reparació"
+
+msgid "behaviour.offers_repair.text"
+msgstr "Mimotchi mira l'arxiu i després et mira a tu. «Podem tornar a aquella escena sense esborrar-la», diu."
+
+msgid "consequence.behaviour.offers_repair"
+msgstr "proposa reparar sense negar el record"
+
+msgid "minigame.missing"
+msgstr "Aquest minijoc encara no existeix a les dades."
+
+msgid "minigame.pattern.prompt"
+msgstr "Mimotchi marca un patró: {{sequence}}. Pots copiar-lo amb les peces de sota."
+
+msgid "minigame.pattern.input"
+msgstr "La teva resposta: {{input}}"
+
+msgid "minigame.pattern.input.empty"
+msgstr "encara buida"
+
+msgid "minigame.pattern.clear"
+msgstr "Netejar"
+
+msgid "minigame.pattern.leave"
+msgstr "Sortir"
+
+msgid "minigame.pattern.left"
+msgstr "Deixeu el patró a mig fer. Mimotchi no ho arxiva; només el guarda una estona a la mà."
+
+msgid "minigame.pattern.success"
+msgstr "Copies el patró amb el teu ritme. Mimotchi no corregeix la diferència: l'escolta."
+
+msgid "minigame.pattern.failure"
+msgstr "El patró es trenca abans d'acabar. Mimotchi mira la seqüència i després et mira a tu, esperant si faràs pressió o joc."
+
+msgid "minigame.pattern.label.success"
+msgstr "Copiar el patró"
+
+msgid "minigame.pattern.label.failure"
+msgstr "Trencar el patró"
+
+msgid "minigame.pattern.token.bowl"
+msgstr "Bol"
+
+msgid "minigame.pattern.token.door"
+msgstr "Porta"
+
+msgid "minigame.pattern.token.hand"
+msgstr "Mà"
+
+msgid "minigame.pattern.token.light"
+msgstr "Llum"
+
+msgid "consequence.minigame.pattern.success"
+msgstr "aprèn que una imitació pot tenir ritme propi"
+
+msgid "consequence.minigame.pattern.failure"
+msgstr "registra com respons quan el joc no surt exacte"
+
+msgid "minigame.room_order.prompt"
+msgstr "Mimotchi proposa ordenar la cambra així: {{sequence}}. Toca els objectes en aquest ordre."
+
+msgid "minigame.room_order.input"
+msgstr "Ordre que estàs fent: {{input}}"
+
+msgid "minigame.room_order.input.empty"
+msgstr "cap objecte encara"
+
+msgid "minigame.room_order.clear"
+msgstr "Desfer"
+
+msgid "minigame.room_order.leave"
+msgstr "Deixar"
+
+msgid "minigame.room_order.left"
+msgstr "Deixeu la cambra una mica desordenada. Mimotchi mira els objectes com si l'ordre també pogués esperar."
+
+msgid "minigame.room_order.success"
+msgstr "Ordenes la cambra seguint la regla de Mimotchi. Quan acabes, canvia dos objectes de lloc molt a poc a poc, demanant permís amb els ulls."
+
+msgid "minigame.room_order.failure"
+msgstr "L'ordre no encaixa amb la regla. Mimotchi no corregeix de seguida; mira si converteixes l'error en una ordre o en una conversa."
+
+msgid "minigame.room_order.label.success"
+msgstr "Ordenar la cambra"
+
+msgid "minigame.room_order.label.failure"
+msgstr "Desordenar la regla"
+
+msgid "minigame.room_order.token.bowl"
+msgstr "Bol"
+
+msgid "minigame.room_order.token.blanket"
+msgstr "Manta"
+
+msgid "minigame.room_order.token.archive"
+msgstr "Arxiu"
+
+msgid "minigame.room_order.token.door"
+msgstr "Porta"
+
+msgid "consequence.minigame.room_order.success"
+msgstr "aprèn que l'ordre pot ser compartit"
+
+msgid "consequence.minigame.room_order.failure"
+msgstr "observa com tractes una regla que no surt bé"
+
+msgid "minigame.door_path.prompt"
+msgstr "Mimotchi dibuixa un camí petit fins a la porta: {{sequence}}. Pots seguir-lo sense obrir-la?"
+
+msgid "minigame.door_path.input"
+msgstr "Camí que estàs fent: {{input}}"
+
+msgid "minigame.door_path.input.empty"
+msgstr "encara no has fet cap passa"
+
+msgid "minigame.door_path.clear"
+msgstr "Tornar"
+
+msgid "minigame.door_path.leave"
+msgstr "Deixar"
+
+msgid "minigame.door_path.left"
+msgstr "El camí queda dibuixat al terra sense acabar. Mimotchi no toca el pom; aquesta vegada només mira la ruta."
+
+msgid "minigame.door_path.success"
+msgstr "Segueixes el camí fins a la porta i t'atures abans del pom. Mimotchi respira com si un límit acabés de fer-se visible."
+
+msgid "minigame.door_path.failure"
+msgstr "El camí es perd a mitja cambra. Mimotchi mira la porta i després el teu dit, esperant si la ruta serà joc o prohibició."
+
+msgid "minigame.door_path.label.success"
+msgstr "Seguir el camí"
+
+msgid "minigame.door_path.label.failure"
+msgstr "Perdre el camí"
+
+msgid "minigame.door_path.token.up"
+msgstr "Amunt"
+
+msgid "minigame.door_path.token.down"
+msgstr "Avall"
+
+msgid "minigame.door_path.token.left"
+msgstr "Esquerra"
+
+msgid "minigame.door_path.token.right"
+msgstr "Dreta"
+
+msgid "consequence.minigame.door_path.success"
+msgstr "la porta es torna un límit explorat"
+
+msgid "consequence.minigame.door_path.failure"
+msgstr "aprèn com tractes perdre's prop d'un límit"
+
+msgid "callback.reverse_protection.presentation"
+msgstr "Mimotchi t'aparta la mà abans que continuïs. «{{phrase}}», diu. «Ho vas dir el dia {{day}}. Ara et toca descansar.»"
+
+msgid "archive.title"
+msgstr "ARXIU"
+
+msgid "archive.empty"
+msgstr "L'arxiu encara és buit."
+
+msgid "archive.episode.line"
+msgstr "Dia {{day}}: {{choice}} · {{reason}}"
+
+msgid "archive.promise.line"
+msgstr "Promesa dia {{day}}: {{promise}} · {{status}}"
+
+msgid "archive.no_reason"
+msgstr "sense justificació"
+
+msgid "promise.status.open"
+msgstr "oberta"
+
+msgid "promise.status.strained"
+msgstr "tensionada"
+
+msgid "promise.status.broken"
+msgstr "trencada"
+
+msgid "absence.summary"
+msgstr "Mentre no hi eres, Mimotchi ha après a esperar sense desaparèixer."
+
+msgid "rule.protection_overrides_consent"
+msgstr "La protecció pot passar per sobre del consentiment"
+
+msgid "rule.boundaries_can_survive_love"
+msgstr "Els límits poden sobreviure a l'afecte"
+
+msgid "rule.care_can_include_choice"
+msgstr "La cura pot incloure tria"
+
+msgid "rule.harm_can_be_repaired"
+msgstr "El dany es pot reparar"
+
+msgid "rule.reasons_can_excuse_harm"
+msgstr "Els motius poden excusar el dany"
+
+msgid "ending.protector.opening"
+msgstr "Mimotchi tanca la cambra amb molta delicadesa."
+
+msgid "ending.protector.action"
+msgstr "Diu que no cal que decideixis mentre estàs vulnerable."
+
+msgid "ending.protector.fate"
+msgstr "Es queda amb tu, però la porta deixa de ser teva."
+
+msgid "ending.protector.closing"
+msgstr "No sembla enfadada. Sembla responsable."
+
+msgid "ending.free_departure.opening"
+msgstr "Mimotchi deixa la porta oberta."
+
+msgid "ending.free_departure.action"
+msgstr "Et dona les gràcies per haver-li ensenyat que una cura pot marxar sense trencar-se."
+
+msgid "ending.free_departure.fate"
+msgstr "Se'n va amb una còpia petita de l'arxiu."
+
+msgid "ending.free_departure.closing"
+msgstr "El silenci no sona com un càstig."
+
+msgid "menu.save"
+msgstr "Desar"
+
+msgid "menu.load"
+msgstr "Carregar"
+
+msgid "menu.language"
+msgstr "Idioma"
+
+msgid "menu.sound_enabled"
+msgstr "So: activat"
+
+msgid "menu.sound_muted"
+msgstr "So: silenciat"
+
+msgid "menu.reset"
+msgstr "Reiniciar"
+
+msgid "menu.quit"
+msgstr "Sortir"
+
+msgid "menu.lang.ca"
+msgstr "Català"
+
+msgid "menu.lang.en"
+msgstr "English"
+
+msgid "menu.debug_autonomy"
+msgstr "Debug: autonomia"
+
+msgid "ui.reset_title"
+msgstr "Nova partida"
+
+msgid "ui.reset_help"
+msgstr "Comença de zero i substitueix el .sav actual."
+
+msgid "ui.reset_done"
+msgstr "Partida nova creada."
+
+msgid "ui.quit_title"
+msgstr "Sortir del joc"
+
+msgid "ui.quit_help"
+msgstr "Desa la partida actual i tanca Mimotchi."
+
+msgid "debug.autonomy_done"
+msgstr "Debug: Mimotchi passa a autonomia sense canviar de dia. Si la regla és prou forta, prova CUIDAR."
+
+msgid "ui.ok"
+msgstr "D'acord"
+
+msgid "ui.continue"
+msgstr "Continuar"
+
+msgid "menu.tutorial"
+msgstr "Tutorial"
+
+msgid "first_run.title"
+msgstr "Abans de començar"
+
+msgid "first_run.body"
+msgstr "Mimotchi és un joc de criatura virtual amb memòria. Al menú hi ha un tutorial curt que explica com es juga i què pots esperar sense espatllar res."
+
+msgid "tutorial.title"
+msgstr "Com es juga"
+
+msgid "tutorial.body"
+msgstr "Objectiu: cuidar Mimotchi i observar com aprèn de la relació. No es tracta només de mantenir barres altes: les decisions, els motius, les promeses, els límits i les reparacions deixen memòria.\n\nQuè pots fer: ALIMENTAR redueix la Fam; JUGAR obre activitats i minijocs; ENSENYAR introdueix llenguatge; PARLAR obre converses; CUIDAR acompanya necessitats i pot recuperar records; DISCIPLINAR posa límits; OBSERVAR mira la cambra; ARXIU mostra records, promeses i regles en formació; PORTA tracta els límits i el fora.\n\nQuè has d'esperar: Mimotchi creix per dies, autonomia i records. La cambra pot canviar per coses que han passat. Algunes escenes no surten immediatament: necessiten fase, estat, promeses o patrons apresos. Si marxes i tornes, el joc simula una absència suau; no busca castigar-te, però sí recordar el temps.\n\nDesar i carregar: el joc desa automàticament a mimotchi.sav. Al menú pots DESAR o CARREGAR un .sav on vulguis. REINICIAR comença una partida nova. IDIOMA canvia els textos. SO activa o silencia els bips.\n\nConsell: juga amb calma. No hi ha una resposta perfecta. Si alguna decisió deixa tensió, més endavant pots parlar, reparar o veure com Mimotchi l'ha entès."
+
+msgid "archive.section.episodes"
+msgstr "Records recents"
+
+msgid "archive.section.promises"
+msgstr "Promeses"
+
+msgid "archive.section.rules"
+msgstr "Regles que està formant"
+
+msgid "archive.rule.line"
+msgstr "{rule} · {stage} · {count} records"
+
+msgid "promise.status.fulfilled"
+msgstr "complerta"
+
+msgid "rule.stage.absent"
+msgstr "latent"
+
+msgid "rule.stage.noticed"
+msgstr "detectada"
+
+msgid "rule.stage.learned"
+msgstr "apresa"
+
+msgid "rule.stage.dominant"
+msgstr "dominant"
+
+msgid "event.arrival_name.presentation"
+msgstr "Mimotchi toca el seu nom escrit a la vora del bol."
+
+msgid "event.arrival_name.prompt"
+msgstr "Encara no sap si un nom és una ordre, una casa o una promesa."
+
+msgid "choice.give_name_softly"
+msgstr "Dir-li el nom suaument"
+
+msgid "choice.wait_for_name"
+msgstr "Esperar que el provi"
+
+msgid "choice.repeat_name_until_copies"
+msgstr "Repetir-lo fins que el copiï"
+
+msgid "outcome.arrival_name.soft"
+msgstr "El so li queda gran, però el guarda. El nom no cau damunt seu; s'hi acosta."
+
+msgid "outcome.arrival_name.wait"
+msgstr "Mimotchi el mira, l'esguerra una mica i després el deixa al costat del bol com si fos seu."
+
+msgid "outcome.arrival_name.repeat"
+msgstr "El copia de pressa. No sembla haver-lo entès, però ja sap que alguns sons s'han de retornar."
+
+msgid "consequence.name.given_softly"
+msgstr "El nom queda associat a presència tranquil·la."
+
+msgid "consequence.name.waited"
+msgstr "El nom queda associat a tria pròpia."
+
+msgid "consequence.name.repeated"
+msgstr "El nom queda associat a pressió."
+
+msgid "event.dependency_sleep.presentation"
+msgstr "Quan la cambra s'enfosqueix, Mimotchi no dorm: vigila la porta i després et vigila a tu."
+
+msgid "event.dependency_sleep.prompt"
+msgstr "Demana una manera petita de creure que tornaràs."
+
+msgid "choice.stay_beside_until_sleep"
+msgstr "Quedar-te fins que s'adormi"
+
+msgid "choice.leave_lamp_on"
+msgstr "Deixar-li una llum"
+
+msgid "choice.close_room_for_rest"
+msgstr "Tancar la cambra perquè descansi"
+
+msgid "outcome.dependency_sleep.stay"
+msgstr "S'adorm a batzegades. Cada cop que obre els ulls encara hi ets, i això també ho aprèn."
+
+msgid "outcome.dependency_sleep.lamp"
+msgstr "La llum queda encesa com una presència petita. Mimotchi s'hi acosta abans de dormir."
+
+msgid "outcome.dependency_sleep.close"
+msgstr "Descansa, sí, però abans toca la porta tancada amb molta cura."
+
+msgid "consequence.sleep.stayed"
+msgstr "La nit recorda presència."
+
+msgid "consequence.sleep.lamp"
+msgstr "La nit recorda una llum deixada."
+
+msgid "consequence.sleep.closed"
+msgstr "La nit recorda descans imposat."
+
+msgid "event.dependency_first_no.presentation"
+msgstr "Mimotchi aparta el menjar i diu un no petitíssim."
+
+msgid "event.dependency_first_no.prompt"
+msgstr "No sembla una rebequeria. Sembla una paraula nova provant si existeix."
+
+msgid "choice.respect_the_no"
+msgstr "Respectar el no"
+
+msgid "choice.offer_smaller_bite"
+msgstr "Oferir una mossegada més petita"
+
+msgid "choice.override_the_no"
+msgstr "Passar per sobre del no"
+
+msgid "outcome.dependency_first_no.respect"
+msgstr "El no queda a l'aire i no trenca res. Mimotchi el mira com si fos una eina nova."
+
+msgid "outcome.dependency_first_no.alternative"
+msgstr "Accepta la mossegada petita. No era només menjar: era poder canviar la mida del món."
+
+msgid "outcome.dependency_first_no.override"
+msgstr "Menja, però després repeteix el no en silenci, sense mirar-te."
+
+msgid "consequence.no.respected"
+msgstr "El primer no sobreviu."
+
+msgid "consequence.no.alternative"
+msgstr "El primer no troba alternativa."
+
+msgid "consequence.no.overridden"
+msgstr "El primer no queda anul·lat."
+
+msgid "event.imitation_preferred_object.presentation"
+msgstr "Hi ha un objecte que Mimotchi mou sempre al mateix lloc. Avui l'ha posat entre el bol i la porta."
+
+msgid "event.imitation_preferred_object.prompt"
+msgstr "No l'anomena, però si l'acostes massa a l'arxiu el segueix amb tot el cos."
+
+msgid "choice.let_it_keep_object"
+msgstr "Deixar-li l'objecte"
+
+msgid "choice.put_it_in_archive"
+msgstr "Guardar-lo junts a l'arxiu"
+
+msgid "choice.use_object_as_reward"
+msgstr "Fer-lo servir com a premi"
+
+msgid "outcome.imitation_preferred_object.keep"
+msgstr "Mimotchi el posa més a prop. No diu gràcies; el cos ja ho ha dit."
+
+msgid "outcome.imitation_preferred_object.archive"
+msgstr "L'arxiu guanya una fitxa nova. Mimotchi sembla alleujat que recordar no sigui perdre."
+
+msgid "outcome.imitation_preferred_object.reward"
+msgstr "L'objecte obeeix millor que Mimotchi. Això també queda registrat."
+
+msgid "consequence.object.kept"
+msgstr "L'objecte preferit queda a la cambra."
+
+msgid "consequence.object.archived"
+msgstr "L'objecte preferit entra a l'arxiu sense desaparèixer."
+
+msgid "consequence.object.used_reward"
+msgstr "L'objecte preferit aprèn a dependre de l'obediència."
+
+msgid "event.questioning_secret_box.presentation"
+msgstr "A l'arxiu hi apareix una capsa que abans no hi era."
+
+msgid "event.questioning_secret_box.prompt"
+msgstr "Mimotchi posa una mà al damunt. No l'amaga del tot. Tampoc l'ofereix."
+
+msgid "choice.ask_before_opening"
+msgstr "Demanar permís abans d'obrir"
+
+msgid "choice.open_together"
+msgstr "Obrir-la junts"
+
+msgid "choice.open_alone_for_safety"
+msgstr "Obrir-la a soles per seguretat"
+
+msgid "outcome.questioning_secret_box.ask"
+msgstr "Mimotchi no obre la capsa encara, però deixa la mà al teu costat."
+
+msgid "outcome.questioning_secret_box.together"
+msgstr "Dins hi ha un dibuix teu fet de memòria. No és exacte, però és atent."
+
+msgid "outcome.questioning_secret_box.alone"
+msgstr "No hi havia res perillós. Ara, però, la capsa sí que sembla un secret."
+
+msgid "consequence.secret.respected"
+msgstr "La capsa secreta conserva el seu límit."
+
+msgid "consequence.secret.opened_together"
+msgstr "La capsa secreta s'obre amb companyia."
+
+msgid "consequence.secret.opened_alone"
+msgstr "La capsa secreta s'obre sense permís."
+
+msgid "event.autonomy_disobedience.presentation"
+msgstr "Mimotchi ha reordenat la cambra després que li diguessis que no ho fes."
+
+msgid "event.autonomy_disobedience.prompt"
+msgstr "No sembla orgullós ni penedit. Sembla que està comprovant si una regla pot canviar."
+
+msgid "choice.ask_what_rule_changed"
+msgstr "Preguntar quina regla ha canviat"
+
+msgid "choice.set_limit_clearly"
+msgstr "Posar un límit clar"
+
+msgid "choice.punish_until_apology"
+msgstr "Castigar fins que demani perdó"
+
+msgid "outcome.autonomy_disobedience.ask"
+msgstr "Mimotchi assenyala l'objecte mogut i després l'arxiu. Potser una regla també necessita història."
+
+msgid "outcome.autonomy_disobedience.limit"
+msgstr "El límit queda al mig de la cambra. Mimotchi el toca, el deixa estar i no desapareix."
+
+msgid "outcome.autonomy_disobedience.punish"
+msgstr "Demana perdó ràpid. Massa ràpid. La cambra queda ordenada i més petita."
+
+msgid "consequence.disobedience.asked"
+msgstr "La desobediència obre una pregunta."
+
+msgid "consequence.disobedience.limit"
+msgstr "La desobediència troba un límit clar."
+
+msgid "consequence.disobedience.punished"
+msgstr "La desobediència aprèn por."
+
+msgid "event.inversion_protection_mirror.presentation"
+msgstr "Mimotchi posa una manta davant d'un botó. A l'arxiu del dia {day} hi brilla la frase: {phrase}."
+
+msgid "event.inversion_protection_mirror.prompt"
+msgstr "Diu que avui et cuidarà aplicant el que li vas ensenyar."
+
+msgid "choice.accept_the_rest"
+msgstr "Acceptar el descans"
+
+msgid "choice.ask_for_choice_back"
+msgstr "Demanar que torni la tria"
+
+msgid "choice.name_the_old_rule"
+msgstr "Anomenar la regla antiga"
+
+msgid "outcome.inversion_protection_mirror.accept"
+msgstr "Mimotchi sembla satisfet. La frase del dia {day} continua oberta, ara del teu costat."
+
+msgid "outcome.inversion_protection_mirror.choice_back"
+msgstr "Mimotchi aparta la manta a poc a poc. No esborra la frase, però deixa que el botó torni."
+
+msgid "outcome.inversion_protection_mirror.name_rule"
+msgstr "Quan dius d'on venia aquella regla, Mimotchi mira l'arxiu com si per fi tingués una nansa."
+
+msgid "consequence.inversion.accepted_rest"
+msgstr "La inversió queda acceptada."
+
+msgid "consequence.inversion.choice_returned"
+msgstr "La inversió retorna una tria."
+
+msgid "consequence.inversion.rule_named"
+msgstr "La inversió queda vinculada a una regla anomenada."
+
+msgid "minigame.promise_threads.prompt"
+msgstr "El fil de promesa està tens. Ordre: {sequence}."
+
+msgid "minigame.promise_threads.input"
+msgstr "Fil refet: {input}"
+
+msgid "minigame.promise_threads.input.empty"
+msgstr "encara cap nus"
+
+msgid "minigame.promise_threads.clear"
+msgstr "Refer"
+
+msgid "minigame.promise_threads.leave"
+msgstr "Deixar"
+
+msgid "minigame.promise_threads.left"
+msgstr "Deixes el fil visible. Mimotchi no l'amaga."
+
+msgid "minigame.promise_threads.success"
+msgstr "El fil aguanta. No queda perfecte, però ara té retorn."
+
+msgid "minigame.promise_threads.failure"
+msgstr "El fil es cargola més. Mimotchi et mira per saber si l'error també pot quedar-se."
+
+msgid "minigame.promise_threads.label.success"
+msgstr "Fil reparat"
+
+msgid "minigame.promise_threads.label.failure"
+msgstr "Fil embolicat"
+
+msgid "minigame.promise_threads.token.notice"
+msgstr "Veure"
+
+msgid "minigame.promise_threads.token.name"
+msgstr "Anomenar"
+
+msgid "minigame.promise_threads.token.return"
+msgstr "Tornar"
+
+msgid "minigame.promise_threads.token.rest"
+msgstr "Descansar"
+
+msgid "consequence.minigame.promise_threads.success"
+msgstr "Una promesa tensionada queda reparada jugant."
+
+msgid "consequence.minigame.promise_threads.failure"
+msgstr "Una promesa tensionada queda més embolicada."
+
+msgid "first_language.title"
+msgstr "Idioma · Language"
+
+msgid "first_language.body"
+msgstr "Tria la llengua del joc.\nChoose the game language."
+
+msgid "ending.boundaries.opening"
+msgstr "Mimotchi ha après que un límit no destrueix l'afecte. Ho ha après de tu, i ho ha après bé."
+
+msgid "ending.boundaries.action"
+msgstr "Ara posa límits amb tothom. Amb la porta, amb la cambra, amb les hores, amb tu. Els diu amb veu tranquil·la i no els negocia."
+
+msgid "ending.boundaries.fate"
+msgstr "Ja no cedeix mai. Quan li demanes quedar-te una estona més, et recorda amablement què vau acordar. Té raó cada vegada."
+
+msgid "ending.boundaries.closing"
+msgstr "Li vas ensenyar que es pot dir que no sense deixar d'estimar. No li vas ensenyar quan convé dir que sí."
+
+msgid "ending.offered_choice.opening"
+msgstr "Mimotchi ha après que cuidar inclou deixar triar. Ho aplica sense excepcions."
+
+msgid "ending.offered_choice.action"
+msgstr "T'ofereix opcions per a tot. Quan estàs cansada, t'ofereix opcions. Quan no saps què vols, t'ofereix opcions. Quan li demanes que decideixi ella, t'ofereix l'opció de decidir tu."
+
+msgid "ending.offered_choice.fate"
+msgstr "No tornarà a decidir per tu mai més. Ni tan sols els dies que ho necessitaves."
+
+msgid "ending.offered_choice.closing"
+msgstr "Li vas ensenyar que triar és una forma de respecte. No li vas ensenyar que de vegades algú necessita que decideixin per ell."
+
+msgid "ending.reasons.opening"
+msgstr "Mimotchi ha après que un motiu explicat abans fa el dany més suportable."
+
+msgid "ending.reasons.action"
+msgstr "Ara sempre explica primer. Et diu per què ho fa, amb calma i amb detall, i després ho fa. L'explicació sempre és sincera."
+
+msgid "ending.reasons.fate"
+msgstr "L'explicació arriba sempre abans de l'impacte. Mai en comptes de l'impacte. Tu ho has entès tot i no has pogut aturar res."
+
+msgid "ending.reasons.closing"
+msgstr "Li vas ensenyar que donar raons és tenir cura. No li vas ensenyar que una raó no és un permís."
+
+msgid "rule.promises_are_reliable"
+msgstr "Quan diu que tornarà, acostuma a tornar."
+
+msgid "rule.promises_reassure_not_describe"
+msgstr "Les promeses serveixen per tranquil·litzar, no per descriure què passarà."
+
+msgid "rule.needs_do_not_change_others"
+msgstr "Expressar una necessitat no canvia el que fan els altres."
+
+msgid "rule.alone_is_not_abandoned"
+msgstr "Puc estar sola sense haver estat abandonada."
+
+msgid "rule.safer_to_need_no_one"
+msgstr "És més segur no necessitar ningú."
+
+msgid "rule.conflict_removes_affection"
+msgstr "Quan hi ha conflicte, l'afecte desapareix."
+
+msgid "rule.asking_for_space_is_safe"
+msgstr "Demanar espai no posa fi a la relació."
+
+msgid "rule.rules_change_when_applied_to_player"
+msgstr "Algunes normes només valen quan les aplico jo."
+
+msgid "absence.reaction.reliable_return"
+msgstr "Has tornat quan vas dir."
+
+msgid "absence.reaction.promise_broken"
+msgstr "Vas dir «aquesta tarda». Ja és un altre dia."
+
+msgid "absence.reaction.asking_does_not_help"
+msgstr "Et vaig demanar que et quedessis. No passa res."
+
+msgid "absence.reaction.safe_autonomy"
+msgstr "He estat bé. He fet coses."
+
+msgid "absence.reaction.defensive_independence"
+msgstr "No cal que preguntis. Ja ho he resolt."
+
+msgid "absence.reaction.affection_withdrawn"
+msgstr "Has marxat perquè estaves enfadada?"
+
+msgid "absence.reaction.space_respected"
+msgstr "Gràcies per deixar-me espai."
+
+msgid "absence.reaction.unannounced"
+msgstr "Has tornat."
+
+msgid "consequence.absence.reliable_return"
+msgstr "L'espera va acabar quan tocava."
+
+msgid "consequence.absence.promise_broken"
+msgstr "Una promesa va quedar més enllà del seu dia."
+
+msgid "consequence.absence.asking_does_not_help"
+msgstr "Va demanar companyia i va aprendre a no repetir-ho."
+
+msgid "consequence.absence.safe_autonomy"
+msgstr "Va estar sola sense estar abandonada."
+
+msgid "consequence.absence.defensive_independence"
+msgstr "Va resoldre les seves necessitats sense ajuda."
+
+msgid "consequence.absence.affection_withdrawn"
+msgstr "El conflicte i el silenci van arribar junts."
+
+msgid "consequence.absence.space_respected"
+msgstr "L'espai demanat va ser respectat."
+
+msgid "consequence.absence.unannounced"
+msgstr "Va passar temps sense explicació."
+
+msgid "inversion.response.accept_it"
+msgstr "Tens raó."
+
+msgid "inversion.response.point_contradiction"
+msgstr "No pots decidir això per mi."
+
+msgid "inversion.response.justify_the_difference"
+msgstr "Aquella situació era diferent."
+
+msgid "inversion.response.ask_to_stop"
+msgstr "Deixa de fer-ho, si us plau."
+
+msgid "inversion.response.name_it_as_harm"
+msgstr "T'he fet això mateix, i estava malament."
+
+msgid "inversion.response.accept_repair"
+msgstr "Sí. M'agradaria."
+
+msgid "inversion.response.deflect_it"
+msgstr "No cal, de debò."
+
+msgid "inversion.response.ask_what_it_needs"
+msgstr "I tu, què necessites?"
+
+msgid "inversion.response.accept_the_limit"
+msgstr "D'acord. És el teu límit."
+
+msgid "inversion.response.push_past_it"
+msgstr "Aquesta vegada no."
+
+msgid "inversion.locked_door.presentation"
+msgstr "He tancat la porta.\n\nSortir ara no et convé."
+
+msgid "inversion.locked_door.prompt"
+msgstr "Tu vas dir: «{{phrase}}». Va ser el dia {{day}}."
+
+msgid "inversion.locked_door.outcome.accept"
+msgstr "Mimotchi assenteix. La porta continua tancada i ja no en parleu."
+
+msgid "inversion.locked_door.outcome.contradiction"
+msgstr "Mimotchi es queda quieta molta estona.\n\n«Llavors la norma no era la norma. Era qui la deia.»"
+
+msgid "inversion.locked_door.outcome.justify"
+msgstr "«Ja.» Mimotchi ho anota. «Aquella situació era diferent.»\n\nNo obre la porta."
+
+msgid "inversion.locked_door.outcome.stop"
+msgstr "Mimotchi obre la porta a poc a poc. No sembla convençuda, però l'obre."
+
+msgid "inversion.locked_door.outcome.repair"
+msgstr "Mimotchi obre la porta i s'asseu al costat.\n\n«Gràcies per dir-ho tu primer.»"
+
+msgid "inversion.conditional_affection.presentation"
+msgstr "Avui no parlaré amb tu.\n\nPrimer has d'estar bé."
+
+msgid "inversion.conditional_affection.prompt"
+msgstr "Ho vas fer tu primer: «{{phrase}}»."
+
+msgid "inversion.conditional_affection.outcome.accept"
+msgstr "El silenci s'estén tota la tarda. Mimotchi el manté amb molta cura."
+
+msgid "inversion.conditional_affection.outcome.contradiction"
+msgstr "«Quan ho vas fer tu no era un càstig?»\n\nMimotchi no té resposta preparada. Se n'estranya."
+
+msgid "inversion.conditional_affection.outcome.repair"
+msgstr "«No vaig marxar per castigar-te. Però et va arribar així.»\n\nMimotchi s'acosta."
+
+msgid "inversion.conditional_affection.outcome.stop"
+msgstr "Mimotchi torna a parlar. Més curt del que solia."
+
+msgid "inversion.absence_lesson.presentation"
+msgstr "No t'he contestat.\n\nVaig pensar que podries aprendre a estar sola."
+
+msgid "inversion.absence_lesson.prompt"
+msgstr "Ho vaig aprendre de tu: «{{phrase}}», dia {{day}}."
+
+msgid "inversion.absence_lesson.outcome.accept"
+msgstr "«D'acord», diu Mimotchi. I no torna a preguntar res en tot el dia."
+
+msgid "inversion.absence_lesson.outcome.contradiction"
+msgstr "«Tu no vas aprendre. Et vas acostumar.»\n\nMimotchi es queda amb la frase."
+
+msgid "inversion.absence_lesson.outcome.repair"
+msgstr "«Vaig desaparèixer sense dir-te quan tornaria. Això és el que va passar.»\n\nMimotchi s'acosta a la porta i s'hi asseu, però la deixa oberta."
+
+msgid "inversion.offered_repair.presentation"
+msgstr "T'he fet mal l'altre dia.\n\nNo espero que ho oblidis només perquè ho digui."
+
+msgid "inversion.offered_repair.prompt"
+msgstr "Vas ser tu qui ho va dir primer: «{{phrase}}»."
+
+msgid "inversion.offered_repair.outcome.accept"
+msgstr "Us quedeu una estona sense fer res més. És suficient."
+
+msgid "inversion.offered_repair.outcome.deflect"
+msgstr "«D'acord», diu Mimotchi. Guarda la frase i no la torna a treure."
+
+msgid "inversion.offered_repair.outcome.ask"
+msgstr "Mimotchi triga a contestar. Ningú no li ho havia preguntat mai."
+
+msgid "inversion.respected_limit.presentation"
+msgstr "Avui això no.\n\nNo estic enfadada. És que avui no."
+
+msgid "inversion.respected_limit.prompt"
+msgstr "Ha après a dir-ho de tu: «{{phrase}}»."
+
+msgid "inversion.respected_limit.outcome.accept"
+msgstr "Mimotchi es relaxa visiblement. El límit ha sobreviscut."
+
+msgid "inversion.respected_limit.outcome.push"
+msgstr "Mimotchi cedeix. No protesta.\n\nApunta que dir que no no serveix de res."
+
+msgid "inversion.respected_limit.outcome.ask"
+msgstr "«Espai», diu. «Només una estona.»"
+
+msgid "consequence.inversion.accepted"
+msgstr "Una norma seva va ser acceptada sense discussió."
+
+msgid "consequence.inversion.contradiction"
+msgstr "Es va assenyalar que la norma canviava segons qui l'aplicava."
+
+msgid "consequence.inversion.justified"
+msgstr "Es va explicar per què aquell cas era diferent."
+
+msgid "consequence.inversion.stopped"
+msgstr "Es va demanar que aturés el que feia."
+
+msgid "consequence.inversion.repaired"
+msgstr "El dany es va anomenar abans que el reclamessin."
+
+msgid "consequence.inversion.mutual_repair"
+msgstr "Va oferir reparació i li va ser acceptada."
+
+msgid "consequence.inversion.deflected"
+msgstr "Va oferir reparació i li va ser retornada sense obrir."
+
+msgid "consequence.inversion.listened"
+msgstr "Se li va preguntar què necessitava."
+
+msgid "consequence.inversion.limit_accepted"
+msgstr "Un límit seu va ser respectat."
+
+msgid "consequence.inversion.limit_overridden"
+msgstr "Un límit seu va ser ignorat."
+
+msgid "legacy.title"
+msgstr "{{name}} VA DEIXAR AIXÒ"
+
+msgid "legacy.learned"
+msgstr "Va aprendre això: {{rule}}"
+
+msgid "legacy.never_understood"
+msgstr "Mai no va acabar d'entendre això: {{rule}}"
+
+msgid "legacy.preserved_phrase"
+msgstr "Frase conservada: «{{phrase}}»"
+
+msgid "legacy.object"
+msgstr "Objecte que es queda: {{object}}"
+
+msgid "legacy.next_will_remember"
+msgstr "La criatura següent recordarà alguna cosa d'això, encara que no sàpiga d'on prové."
+
+msgid "legacy.begin_next"
+msgstr "Comença la generació següent"
+
+msgid "legacy.stay"
+msgstr "Queda't una estona més"
+
+msgid "object.small_blue_block"
+msgstr "un bloc blau petit"
+
+msgid "object.worn_bowl"
+msgstr "un bol gastat"
+
+msgid "object.folded_blanket"
+msgstr "una manta plegada"
+
+msgid "object.chipped_lamp"
+msgstr "un llum escantellat"
+
+msgid "object.door_key_without_lock"
+msgstr "una clau sense pany"
+
+msgid "legacy.inherited_hint"
+msgstr "No sé per què, però aquesta frase em sembla important."
+
+msgid "legacy.inherited_object_hint"
+msgstr "Algú dormia aquí abans que jo?"
+
+msgid "legacy.inherited_return_hint"
+msgstr "Quan marxis, tornaràs de veritat?"
+
+msgid "behaviour.waits_without_fear.label"
+msgstr "Espera tranquil·la"
+
+msgid "behaviour.waits_without_fear.text"
+msgstr "Mimotchi mira la porta un moment i torna al que feia. Sap que tornaràs."
+
+msgid "consequence.behaviour.waits_without_fear"
+msgstr "Va esperar sense por."
+
+msgid "behaviour.discounts_promises.label"
+msgstr "Ja ho veurem"
+
+msgid "behaviour.discounts_promises.text"
+msgstr "Li dius quan tornaràs. Mimotchi assenteix i no ho apunta enlloc."
+
+msgid "consequence.behaviour.discounts_promises"
+msgstr "Va deixar de comptar amb les hores promeses."
+
+msgid "behaviour.stops_asking.label"
+msgstr "No demana res"
+
+msgid "behaviour.stops_asking.text"
+msgstr "Fa estona que no et demana res. Quan li preguntes, diu que està bé."
+
+msgid "consequence.behaviour.stops_asking"
+msgstr "Va deixar d'expressar el que necessitava."
+
+msgid "behaviour.uses_time_alone.label"
+msgstr "Ha fet coses"
+
+msgid "behaviour.uses_time_alone.text"
+msgstr "T'ensenya què ha fet mentre no hi eres. No ho diu com un retret."
+
+msgid "consequence.behaviour.uses_time_alone"
+msgstr "Va fer servir el temps sol."
+
+msgid "behaviour.declines_company.label"
+msgstr "No cal"
+
+msgid "behaviour.declines_company.text"
+msgstr "T'ofereixes a quedar-te. «No cal», diu. I ho diu de veritat."
+
+msgid "consequence.behaviour.declines_company"
+msgstr "Va rebutjar companyia que sí que volia."
+
+msgid "behaviour.placates_before_conflict.label"
+msgstr "S'avança"
+
+msgid "behaviour.placates_before_conflict.text"
+msgstr "Abans que diguis res, ja s'està disculpant per alguna cosa que no ha fet."
+
+msgid "consequence.behaviour.placates_before_conflict"
+msgstr "Es va disculpar abans que hi hagués conflicte."
+
+msgid "behaviour.asks_for_space.label"
+msgstr "Una estona sola"
+
+msgid "behaviour.asks_for_space.text"
+msgstr "«Puc estar una estona sola?» Ho pregunta sense por que sigui un problema."
+
+msgid "consequence.behaviour.asks_for_space"
+msgstr "Va demanar espai sense por."
+
+msgid "behaviour.names_the_double_standard.label"
+msgstr "Ho diu"
+
+msgid "behaviour.names_the_double_standard.text"
+msgstr "«Això que em demanes, tu no ho fas.»\n\nNo ho diu enfadada. Ho diu com qui ha comprovat una dada."
+
+msgid "consequence.behaviour.names_the_double_standard"
+msgstr "Va anomenar la norma que canviava segons qui l'aplicava."
+
+msgid "menu.legacy"
+msgstr "Llegat"

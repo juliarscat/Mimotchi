@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "endings": [
+    {
+      "id": "ending_protector",
+      "priority": 100,
+      "requirements": {
+        "rules_min": {
+          "protection_overrides_consent": 6.0
+        },
+        "state_min": {
+          "attachment": 55
+        }
+      },
+      "components": {
+        "opening_key": "ending.protector.opening",
+        "action_key": "ending.protector.action",
+        "fate_key": "ending.protector.fate",
+        "closing_key": "ending.protector.closing"
+      },
+      "required_memory_tags": [
+        "protection",
+        "consent"
+      ],
+      "minimum_quoted_episodes": 2
+    },
+    {
+      "id": "ending_free_departure",
+      "priority": 90,
+      "requirements": {
+        "rules_min": {
+          "harm_can_be_repaired": 3.0
+        },
+        "state_min": {
+          "autonomy": 65,
+          "repair_confidence": 60
+        }
+      },
+      "components": {
+        "opening_key": "ending.free_departure.opening",
+        "action_key": "ending.free_departure.action",
+        "fate_key": "ending.free_departure.fate",
+        "closing_key": "ending.free_departure.closing"
+      },
+      "required_memory_tags": [
+        "autonomy",
+        "repair"
+      ],
+      "minimum_quoted_episodes": 1
+    },
+    {
+      "id": "ending_boundaries",
+      "priority": 85,
+      "requirements": {
+        "rules_min": {
+          "boundaries_can_survive_love": 5.5
+        },
+        "state_min": {
+          "autonomy": 45
+        }
+      },
+      "components": {
+        "opening_key": "ending.boundaries.opening",
+        "action_key": "ending.boundaries.action",
+        "fate_key": "ending.boundaries.fate",
+        "closing_key": "ending.boundaries.closing"
+      },
+      "required_memory_tags": [
+        "boundary",
+        "choice"
+      ],
+      "minimum_quoted_episodes": 2
+    },
+    {
+      "id": "ending_offered_choice",
+      "priority": 80,
+      "requirements": {
+        "rules_min": {
+          "care_can_include_choice": 5.0
+        },
+        "state_min": {
+          "trust": 45
+        }
+      },
+      "components": {
+        "opening_key": "ending.offered_choice.opening",
+        "action_key": "ending.offered_choice.action",
+        "fate_key": "ending.offered_choice.fate",
+        "closing_key": "ending.offered_choice.closing"
+      },
+      "required_memory_tags": [
+        "choice",
+        "care"
+      ],
+      "minimum_quoted_episodes": 2
+    },
+    {
+      "id": "ending_reasons",
+      "priority": 95,
+      "requirements": {
+        "rules_min": {
+          "reasons_can_excuse_harm": 2.6
+        },
+        "state_min": {
+          "attachment": 40
+        }
+      },
+      "components": {
+        "opening_key": "ending.reasons.opening",
+        "action_key": "ending.reasons.action",
+        "fate_key": "ending.reasons.fate",
+        "closing_key": "ending.reasons.closing"
+      },
+      "required_memory_tags": [
+        "reason",
+        "explanation"
+      ],
+      "minimum_quoted_episodes": 2
+    }
+  ]
+}

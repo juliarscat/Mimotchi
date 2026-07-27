@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project_id": "project_n1",
+  "display_name": "Mimotchi",
+  "default_locale": "ca",
+  "time_mode": "HYBRID",
+  "phase_order": [
+    "arrival",
+    "dependency",
+    "imitation",
+    "questioning",
+    "autonomy",
+    "inversion",
+    "legacy"
+  ],
+  "save_path": "user://mimotchi.sav",
+  "max_full_episodes": 300,
+  "offline_detailed_episode_limit": 4,
+  "default_generation_days": 14,
+  "allow_literal_death": false,
+  "enable_notifications": false,
+  "enable_telemetry": false
+}

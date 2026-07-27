@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "callbacks": [
+    {
+      "id": "cb_reverse_protection",
+      "trigger": {
+        "phase_min": "autonomy",
+        "rule_min": {
+          "protection_overrides_consent": 3.0
+        }
+      },
+      "source_memory_query": {
+        "tags_any": [
+          "protection",
+          "consent"
+        ],
+        "quotable": true,
+        "max_results": 2
+      },
+      "presentation_key": "callback.reverse_protection.presentation",
+      "blocked_action_id": "continue_activity",
+      "reused_phrase_strategy": "highest_emotional_weight"
+    }
+  ]
+}
